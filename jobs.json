@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 17
+    "got": 12
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 11
+    "got": 12
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 12
+    "got": 13
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 26
+    "got": 21
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 867,
-   "excluded": 176,
-   "kept": 27,
-   "too big": 15,
-   "not english": 8,
-   "old": 2
+   "too big": 23,
+   "off-topic": 883,
+   "excluded": 156,
+   "kept": 24,
+   "not english": 7,
+   "old": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 11,
+   "ok": 9,
    "fail": 0,
    "lastError": null,
-   "dropped": 11
+   "dropped": 9
   }
  },
- "updated": "2026-11-28T19:59:10.049Z",
+ "updated": "2026-11-29T07:23:35.932Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -235,7 +235,7 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 6,
+  "wf": 5,
   "cv": 4,
   "ig": 6
  },
@@ -248,7 +248,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 167,
+    "bids": 174,
     "posted": "2026-11-28T06:49:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Posts-Posters-Designer",
@@ -282,7 +282,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-11-27T15:13:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Modern-Cafe-Wall-Menu-Design",
@@ -314,7 +314,7 @@
     "title": "Logo Refinement and Marketing Material Design",
     "brief": "I'm looking for a designer to refine my existing real estate logo and create cohesive business cards and marketing materials. Requirements: - Logo: Tweak text, spelling, or font for clarity while maintaining the current look. - Business Cards: Design to match the updated logo. - Marketing Materials: Flyers, brochures, etc., keeping a consistent brand image. Ideal Skills: - Graphic Design expertise - Experience in real estate branding - Attention to detail - Strong typography skills Please provide samples of previous work.",
     "min": 175,
-    "max": 526,
+    "max": 525,
     "cur": "USD",
     "bids": 204,
     "posted": "2026-11-27T00:17:10.000Z",
@@ -384,7 +384,7 @@
     "min": 13,
     "max": 65,
     "cur": "USD",
-    "bids": 150,
+    "bids": 151,
     "posted": "2026-11-23T13:48:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Modern-Company-Brochure-Design",
@@ -409,40 +409,6 @@
     "lesson": "wf4",
     "skill": "Briefing the client: finding the real goal behind the request",
     "pitch": "Hi, I read your brief for a modern company brochure. I'll design a clean, professional layout covering your story, past jobs, services and contact details, with print-ready files. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40829466",
-    "title": "Event Graphics Design Specialist",
-    "brief": "I am looking for a graphic designer to design a poster for an upcoming performance. Our director did a mockup using ChatGPT, but I would like to hire a human to make the artwork. Must NOT use AI to generate your design. Looking to have the attached image recreated in your own style. Please provide a portfolio showcasing similar work.",
-    "min": 100,
-    "max": 150,
-    "cur": "USD",
-    "bids": 159,
-    "posted": "2026-11-21T23:46:31.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Event-Graphics-Design-Specialist",
-    "beginner": false,
-    "summary": "Client wants a human-designed event poster, recreating an attached mockup in the designer's own style, no AI-generated art.",
-    "practice": {
-     "q": "The client says 'recreate the attached image in your own style.' What is the client really asking for?",
-     "options": [
-      "Copy the mockup pixel for pixel",
-      "Rebuild the same layout with your own design choices",
-      "Generate a new poster with an AI tool"
-     ],
-     "right": 1,
-     "why": "They want the mockup's layout and message kept, but the artwork drawn and styled by you. Copying exactly or using AI both miss the point.",
-     "need": "I'll rebuild your poster by hand in my own style, keeping your mockup's layout and key info.",
-     "keys": [
-      "poster",
-      "own style",
-      "human"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: clarifying what 'recreate' means",
-    "pitch": "Hi, I can design your performance poster by hand, keeping the layout and key details from your mockup while giving it my own clean style. I'll send you a first draft within two days for feedback. Would you like to share the event date, venue, and any brand colours?",
     "ai": true
    }
   ],
@@ -626,7 +592,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 77,
+    "bids": 79,
     "posted": "2026-11-26T06:55:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Graphic-designer-for-designing-digital",
