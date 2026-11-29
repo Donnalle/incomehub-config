@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 12
+    "got": 10
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 13
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 13
+    "got": 15
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 21
+    "got": 28
    },
    {
     "svc": "ig",
@@ -172,11 +172,11 @@
    ]
   },
   "reasons": {
-   "too big": 23,
-   "off-topic": 883,
    "excluded": 156,
-   "kept": 24,
-   "not english": 7,
+   "too big": 24,
+   "off-topic": 876,
+   "kept": 25,
+   "not english": 11,
    "old": 1
   },
   "ownerKeys": null,
@@ -219,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 9,
+   "ok": 10,
    "fail": 0,
    "lastError": null,
-   "dropped": 9
+   "dropped": 7
   }
  },
- "updated": "2026-11-29T07:23:35.932Z",
+ "updated": "2026-11-29T20:29:17.417Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,8 +236,8 @@
  },
  "counts": {
   "wf": 5,
-  "cv": 4,
-  "ig": 6
+  "cv": 5,
+  "ig": 8
  },
  "services": {
   "wf": [
@@ -248,7 +248,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 174,
+    "bids": 192,
     "posted": "2026-11-28T06:49:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Posts-Posters-Designer",
@@ -282,7 +282,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 58,
+    "bids": 59,
     "posted": "2026-11-27T15:13:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Modern-Cafe-Wall-Menu-Design",
@@ -313,8 +313,8 @@
     "id": "40837829",
     "title": "Logo Refinement and Marketing Material Design",
     "brief": "I'm looking for a designer to refine my existing real estate logo and create cohesive business cards and marketing materials. Requirements: - Logo: Tweak text, spelling, or font for clarity while maintaining the current look. - Business Cards: Design to match the updated logo. - Marketing Materials: Flyers, brochures, etc., keeping a consistent brand image. Ideal Skills: - Graphic Design expertise - Experience in real estate branding - Attention to detail - Strong typography skills Please provide samples of previous work.",
-    "min": 175,
-    "max": 525,
+    "min": 176,
+    "max": 527,
     "cur": "USD",
     "bids": 204,
     "posted": "2026-11-27T00:17:10.000Z",
@@ -382,7 +382,7 @@
     "title": "Modern Company Brochure Design",
     "brief": "I'm looking for a modern and professional brochure to introduce my company and its services. The brochure will be shared with potential clients at meetings or events. The brochure should include: - Company story - Past jobs - Services - Contact details Ideal skills and experience: - Strong graphic design skills - Experience with brochure layouts - Ability to convey information clearly and attractively - Portfolio showcasing modern and professional designs Please provide samples of similar work.",
     "min": 13,
-    "max": 65,
+    "max": 66,
     "cur": "USD",
     "bids": 151,
     "posted": "2026-11-23T13:48:42.000Z",
@@ -414,13 +414,47 @@
   ],
   "cv": [
    {
+    "id": "40841339",
+    "title": "LinkedIn Profile & Content Specialist",
+    "brief": "I'm looking for an experienced LinkedIn manager and content creator to help build my personal brand. Key Responsibilities: - Curate and create engaging content - Focus on professional skills, career stories, and industry insights - Write practical tips and personal career stories Ideal Skills: - Strong LinkedIn expertise - Excellent writing and storytelling skills - Ability to craft a personal brand",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 74,
+    "posted": "2026-11-29T11:07:59.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/LinkedIn-Profile-Content-Specialist",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a LinkedIn specialist to create engaging posts on professional skills, career stories and industry insights to build their personal brand.",
+    "lesson": "cv4",
+    "skill": "Reading what the client really wants",
+    "pitch": "Hi, I read your brief and I understand you want LinkedIn posts that build your personal brand through career stories and practical industry tips. I can draft a week of posts in your voice, each with a clear takeaway. Would a sample post on one of your recent projects be a good start?",
+    "practice": {
+     "q": "Which content does the client actually want: company promotion, or posts that build their personal reputation?",
+     "options": [
+      "Promote the company's products and services",
+      "Share their own career stories and industry insights",
+      "Post daily job openings to attract applicants"
+     ],
+     "right": 1,
+     "why": "The brief stresses personal brand, career stories and insights, so the posts should sound like the person, not an advert. Focus on their voice and experience.",
+     "need": "I'll write LinkedIn posts that share your career stories and practical industry tips in your own voice.",
+     "keys": [
+      "personal brand",
+      "career stories",
+      "industry insights"
+     ]
+    }
+   },
+   {
     "id": "40836133",
     "title": "Tech Resume and CV Enhancement",
     "brief": "My current resume and separate CV need a full professional refresh so they stand out for technology / engineering positions. The content is all there, but it requires sharper wording, stronger achievement-focused bullet points, and an intuitive structure that reads well for both hiring managers and applicant-tracking systems. Here’s what I need: • A rewritten resume (two pages max) and an expanded CV, each tailored specifically to technology or engineering roles. • Consistent formatting, modern layout, and crystal-clear section hierarchy. • Tight, active language that highlights technical skills, quantifies results, and incorporates industry-specific keywords naturally. • Clean, error-free c",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 95,
+    "bids": 97,
     "posted": "2026-11-26T01:08:09.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Tech-Resume-Enhancement",
@@ -454,7 +488,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 55,
+    "bids": 57,
     "posted": "2026-11-25T15:36:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/administrative-support/Administrative-Supervisor-Cover-Letter",
@@ -552,13 +586,81 @@
   ],
   "ig": [
    {
+    "id": "40841879",
+    "title": "B2B Facebook Content Creation",
+    "brief": "I need five concise, engaging Facebook posts that speak directly to other businesses and motivate them to reach out for more information. Each post should use clear, professional language, reflect a consistent brand voice, and open with a headline that grabs attention while still feeling trustworthy. I will supply basic background notes on our services and target B2B audience; you will turn that into ready-to-publish copy. I care about quality and punctual delivery, so please manage your time well and polish every detail. Deliverables: • 5 short Facebook posts crafted for a B2B audience • A catchy, on-brand headline for each post • Final copy organised in a Word document or Google Doc, forma",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 34,
+    "posted": "2026-11-29T19:18:03.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/brand-management/Facebook-Content-Creation",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants 5 short B2B Facebook posts with catchy on-brand headlines, delivered as a polished Word or Google Doc.",
+    "lesson": "ig5",
+    "skill": "Writing posts that sell to other businesses",
+    "pitch": "Hi, I'd love to write your five B2B Facebook posts. I'll craft each one with a catchy, on-brand headline and clear, professional copy that invites businesses to reach out, delivered in a tidy document on time. Would you like to see a sample post first?",
+    "practice": {
+     "q": "What does the client really need from this job?",
+     "options": [
+      "Five ready-to-publish B2B Facebook posts with headlines",
+      "A full social media strategy and ad campaign",
+      "Video content filmed for their Facebook page"
+     ],
+     "right": 0,
+     "why": "The brief asks for copy, not strategy or video. Read the deliverables list: five short posts, one headline each, organised in a document. Stay in that scope and you'll deliver exactly what they want.",
+     "need": "I'll write five concise B2B Facebook posts with headlines in your brand voice, delivered in a clean doc.",
+     "keys": [
+      "b2b",
+      "facebook",
+      "headline"
+     ]
+    }
+   },
+   {
+    "id": "40841520",
+    "title": "Engaging Instagram Content Copywriter",
+    "brief": "Every week I need a fresh batch of Instagram post ideas, copies and captions that spark conversation, teach something useful, and ride the latest trends. My single goal is to deepen engagement—more comments, shares, saves, and genuine back-and-forth with the community. You’ll draw on three content styles: • Questions, polls and other conversation starters • Short educational tips or actionable advice • Fun, relatable, trend-based angles that feel native to Instagram culture For each weekly delivery, hand me a neatly organised document (Google Doc or similar) with: 1. Post idea or hook 2. Scroll-stopping caption, complete with suggested emojis and hashtags 3. A quick creative note if a visual",
+    "min": 134,
+    "max": 403,
+    "cur": "USD",
+    "bids": 44,
+    "posted": "2026-11-29T13:56:33.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Content-Copywriter",
+    "beginner": false,
+    "ai": true,
+    "summary": "Weekly batch of Instagram post ideas, captions with emojis and hashtags, and visual notes to boost comments, shares, saves and community conversation.",
+    "lesson": "ig5",
+    "skill": "Writing captions that start conversations",
+    "pitch": "I can deliver a weekly Instagram batch of post ideas, scroll-stopping captions with emojis and hashtags, and simple visual notes, all designed to get your community commenting, sharing and saving. Each post will use a question, poll or quick tip to invite replies.",
+    "practice": {
+     "q": "What is the single goal the client wants these Instagram posts to achieve?",
+     "options": [
+      "Gain as many new followers as possible",
+      "Deepen engagement through comments, shares, saves and back-and-forth",
+      "Drive direct product sales from every post"
+     ],
+     "right": 1,
+     "why": "The brief says the one goal is deeper engagement: comments, shares, saves and real conversation. Follower counts and sales are different targets, so focus your captions on prompting replies.",
+     "need": "I'll deliver a weekly Instagram content batch with hooks, captions and visual notes built to spark comments and saves.",
+     "keys": [
+      "engagement",
+      "weekly",
+      "captions"
+     ]
+    }
+   },
+   {
     "id": "40838150",
     "title": "Facebook Reels Scheduling Assistant",
     "brief": "### Facebook Reels Scheduling Assistant – 30 Days I'm looking for a reliable freelancer to manage the scheduling and basic preparation of Facebook Reels for my Facebook Page for 30 days. This is a simple, ongoing task. I will provide the video content, and your responsibility will be to prepare and schedule it correctly. **Daily responsibilities:** - Schedule 5 Facebook Reels per day. - Use the videos provided by me. - Make simple edits when required, such as trimming, basic captions, or minor adjustments. - Keep the original video quality. - Follow the exact posting schedule below. - Check that all Reels are scheduled correctly. - Avoid uploading or publishing multiple Reels together. **Dai",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 22,
+    "bids": 21,
     "posted": "2026-11-27T05:43:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Facebook-Reels-Scheduling-Assistant",
@@ -592,7 +694,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 79,
+    "bids": 83,
     "posted": "2026-11-26T06:55:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Graphic-designer-for-designing-digital",
@@ -658,9 +760,9 @@
     "title": "Google & Instagram Profile Makeover",
     "brief": "We have recently renovated our restaurant and would like to update our online presence to reflect its new appearance and atmosphere. 1. Google Business Profile Remove all old photos uploaded by the business. Replace them with our new professional photos. Food and beverage photos uploaded by customers can remain. All new photos will be provided by us. 2. Instagram Account Remove all existing photos and posts. Upload the new photos provided by us. Create a fresh, modern and consistent appearance that reflects the newly renovated restaurant. Project Objective The goal is to refresh both platforms and ensure that our online presence accurately represents the restaurant's new design, atmosphere a",
     "min": 33,
-    "max": 274,
+    "max": 273,
     "cur": "USD",
-    "bids": 146,
+    "bids": 149,
     "posted": "2026-11-25T08:23:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Google-Instagram-Profile-Makeover",
