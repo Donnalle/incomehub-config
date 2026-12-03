@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 27
+    "got": 33
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 13
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 18
+    "got": 21
    },
    {
     "svc": "cv",
@@ -172,13 +172,13 @@
    ]
   },
   "reasons": {
-   "excluded": 193,
-   "not english": 10,
-   "off-topic": 861,
-   "kept": 32,
-   "too big": 23,
-   "scam": 2,
-   "old": 1
+   "kept": 37,
+   "excluded": 176,
+   "too big": 13,
+   "off-topic": 867,
+   "not english": 7,
+   "old": 6,
+   "scam": 3
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 16,
+   "ok": 23,
    "fail": 0,
    "lastError": null,
-   "dropped": 11
+   "dropped": 12
   }
  },
- "updated": "2026-12-02T02:22:01.896Z",
+ "updated": "2026-12-03T07:13:22.750Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,123 +236,55 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 9,
-  "cv": 5,
+  "wf": 14,
+  "cv": 4,
   "ig": 7
  },
  "services": {
   "wf": [
    {
-    "id": "40844523",
-    "title": "Dark Classy Comedy Show Flyer",
-    "brief": "I need two, single-page flyers designed in Canva that feels dark, classy, and a little mysterious. At the top and center I want a clean, stock-image silhouette (I am picturing a white silhouette on a dark background) of a pair of eyebrows positioned at the top. Under the eyebrows will be the show's name, \"Highbrow Comedy.\" In smaller font beneath the title it should read \"hosted by _______\" The first flyer will serve the function as a general flyer that I, the producer, will post. I will post it monthly and it should feature the show date, time, venue, ticket price and 2-drink minimum requirement, and comedian names (about 5-7). I will insert these monthly, so please put placeholders on the ",
-    "min": 30,
-    "max": 250,
+    "id": "40848120",
+    "title": "Instagram Product Poster Design",
+    "brief": "I’m looking for a designer who can create a striking poster specifically for Instagram to advertise a product or service I’m launching. The goal is to stop users mid-scroll, communicate the core benefit in a split second, and motivate them to click through. Please keep the layout native-friendly to Instagram’s feed (1080 × 1350 px preferred) and make sure any text stays safely inside the platform’s cropping zones. Brand colours, fonts, the product photo, and the tagline will be supplied once we start; I’m open to your creative direction on overall style so long as it feels modern, clean, and sales-oriented. Deliverables • Final artwork in high-resolution PNG/JPG for immediate upload • Editab",
+    "min": 134,
+    "max": 403,
     "cur": "USD",
-    "bids": 188,
-    "posted": "2026-12-01T07:48:05.000Z",
+    "bids": 42,
+    "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Dark-Classy-Comedy-Show-Flyer",
+    "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
     "beginner": false,
     "ai": true,
-    "summary": "Client wants two Canva flyers for 'Highbrow Comedy': dark, classy style with white eyebrow silhouette, monthly placeholders for show details.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: separating fixed design from monthly details",
-    "pitch": "Hi, I'd love to design your Highbrow Comedy flyers. I'll create a dark, classy Canva layout with the white eyebrow silhouette and clearly marked fields for monthly dates, venue, prices, and comedians. Would you like the general flyer and the second one in the same style?",
-    "practice": {
-     "q": "What must the general flyer include beyond the design, and what should stay as editable placeholders?",
-     "options": [
-      "Only the eyebrow graphic and title",
-      "Date, time, venue, price, 2-drink minimum, and 5-7 comedians as placeholders",
-      "A full marketing plan for ticket sales"
-     ],
-     "right": 1,
-     "why": "The client reposts monthly, so every changing detail needs a clearly marked placeholder. Get the fixed design and the swappable info right, and the flyer stays reusable.",
-     "need": "I'll build both Canva flyers with a dark, classy look and clear monthly placeholders for your show details.",
-     "keys": [
-      "dark classy",
-      "monthly placeholders",
-      "two flyers"
-     ]
-    }
-   },
-   {
-    "id": "40844098",
-    "title": "This is Showkath ani help msg me",
-    "brief": "I’m building a new line of gaming merchandise and the hero product will be a set of thumbnail-style posters rendered in a bold retro/pixel-art aesthetic. The goal is to create eye-catching, nostalgia-driven artwork that collectors will want to buy and display. Here’s what I need: • A small series of original, print-ready poster files (300 dpi, CMYK, minimum A3 size) that read well even when shown as tiny thumbnails in my store listings. • Each design should lean fully into classic pixel-art techniques—limited colour palettes, crisp 8-bit or 16-bit shading, and that unmistakable blocky charm. • Visual subjects are open as long as they feel instantly “gamey” (characters, landscapes, UI mock-up",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 16,
-    "posted": "2026-12-01T02:31:20.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/pixel-art/This-Showkath-ani-help-msg",
-    "beginner": false,
-    "ai": true,
-    "summary": "Client wants a small series of print-ready 300 dpi CMYK pixel-art posters (A3+) that stay legible as thumbnails.",
+    "summary": "Client wants a scroll-stopping 1080x1350 Instagram poster for a product launch, with clear core benefit and a click-through prompt.",
     "lesson": "wf5",
-    "skill": "Making the artwork read instantly at thumbnail size",
-    "pitch": "Hi, I can help with your pixel-art poster series. I'll design original, limited-palette 16-bit style pieces that stay bold and readable as thumbnails, delivered as 300 dpi CMYK files at A3 or larger. Would you like to see a sample direction first?",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your Instagram product poster. I'll create a clean, bold 1080x1350 layout with your tagline and product photo front and centre, with text kept inside the safe zones. Would you like to share your brand colours and tagline so I can start?",
     "practice": {
-     "q": "What does the client REALLY need from these posters to sell well online?",
+     "q": "What is the single most important thing this Instagram poster must do in the first split second?",
      "options": [
-      "Detailed, photo-realistic artwork at large size",
-      "Bold, instantly readable pixel art that works as a thumbnail",
-      "Text-heavy posters with full game descriptions"
+      "Show every product feature in full detail",
+      "Stop the scroll and communicate the core benefit fast",
+      "Fill the space with the brand's history and story"
      ],
      "right": 1,
-     "why": "The brief stresses thumbnails and instant 'gamey' recognition. Bold shapes and limited palettes read at tiny sizes, while fine detail disappears. Print specs matter too, but readability at small sizes is the core need.",
-     "need": "I'll create bold, thumbnail-readable pixel-art posters in 300 dpi CMYK, A3 ready, for your gaming line.",
+     "why": "Instagram posts compete with everything else in the feed, so the poster must grab attention and show the benefit at a glance. Feature lists and backstory get skipped mid-scroll. Clarity beats detail here.",
+     "need": "I'll design a bold 1080x1350 Instagram poster that stops the scroll and sells your launch benefit fast.",
      "keys": [
-      "thumbnail",
-      "pixel",
-      "print"
-     ]
-    }
-   },
-   {
-    "id": "40844034",
-    "title": "Ancient Temple Poster Design",
-    "brief": "I need a striking poster (also suitable to print as a flyer) that places a single portrait front-and-center against a mystical, ancient-temple backdrop. Think dramatic stone architecture lit by subtle shafts of light, finished with warm golden glow accents, tasteful borders, and just enough depth and shadow to feel otherworldly yet elegant. You’re welcome to move between Adobe Photoshop, Canva, or an AI image generator to build the composite. Remove or replace any existing background cleanly, blend the subject into the temple scene, and polish the piece with stylish fonts, golden frames, and nuanced light-and-shadow work so everything feels cohesive and premium when printed at full size. Del",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 51,
-    "posted": "2026-12-01T02:22:16.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Ancient-Temple-Poster-Design",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants a striking print-ready poster: one central portrait on a mystical ancient-temple backdrop with golden glow, borders and elegant fonts.",
-    "lesson": "wf5",
-    "skill": "Designing a print-ready composite that feels cohesive",
-    "pitch": "I can create this temple poster for you, with the portrait cleanly separated and blended into the stone scene, warm golden light accents, and a print-ready file at full size. Would you like to send the portrait and any text you want included?",
-    "practice": {
-     "q": "What does the client REALLY need the poster to achieve when printed?",
-     "options": [
-      "Just a pretty picture to hang on a wall",
-      "A cohesive, premium-looking piece that works at full print size",
-      "A cheap generic flyer with the background swapped out"
-     ],
-     "right": 1,
-     "why": "Clients buying premium print work want the whole piece to feel cohesive at full size, not just a cool image. Check print size, edges and readability before you start.",
-     "need": "I'll build a cohesive, print-ready temple poster with clean subject blending and golden light accents.",
-     "keys": [
-      "portrait",
-      "temple",
-      "print"
+      "instagram",
+      "core benefit",
+      "click through"
      ]
     }
    },
    {
     "id": "40843991",
     "title": "Cinematic Movie Poster Designer Needed",
-    "brief": "GRAPHIC DESIGNER WANTED I'm looking for a talented graphic designer to create a cinematic movie poster for an independent short film. -Film genre: Coming-of-age psychological and spiritual drama exploring African spirituality. Creative Direction: -Cinematic, minimalist and atmospheric aesthetic. -Simple text: A Film By, Movie Title, Tagline -Female protagonist prominently featured in the foreground. -Atlanta cityscape as the backdrop. -Deep red and purple tones inspired by the Orishas Shango and Oya. -Photographs swirling around the protagonist in a whirlwind-like formation, symbolizing memories of the past resurfacing. -Subtle mystical elements and layered visual storytelling. Overall aesth",
+    "brief": "GRAPHIC DESIGNER WANTED I'm looking for a talented graphic designer to create a cinematic movie poster for an independent short film. -Film genre: Coming-of-age psychological and spiritual drama exploring African spirituality. Creative Direction: -Cinematic, minimalist, and atmospheric aesthetic. -Simple text: A Film By, Movie Title, Tagline. -Female protagonist prominently featured in the foreground. -Atlanta cityscape as the backdrop. -Deep red and purple tones inspired by the Orishas Shango and Oya. -Photographs swirling around the protagonist in a whirlwind-like formation, symbolizing memories of the past resurfacing. -Subtle mystical elements and layered visual storytelling. Overall aes",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 114,
-    "posted": "2026-12-01T00:50:14.000Z",
+    "bids": 148,
+    "posted": "2026-12-03T06:27:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
     "beginner": false,
@@ -379,13 +311,251 @@
     "ai": true
    },
    {
+    "id": "40846852",
+    "title": "Cozy Cafe Promo Poster Design",
+    "brief": "I’m rolling out a limited-time discount on selected menu items and want a single poster that looks as inviting as a fresh cup of coffee. The vibe should feel warm, cozy, and earthy—think cream and deep browns that echo our café’s interior. Clear, readable typography is crucial so that the promotion title, each item name, and its new discounted price pop at first glance. Please leave room for: • our logo (I’ll supply a PNG) • mouth-watering product photos—use either my shots or high-quality stock coffee and pastry images that match the palette • footer details: valid dates, address, and social handles Deliverables I need within 3 days: • Print-ready A4 PDF at 300 DPI • Social-media version (1",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 96,
+    "posted": "2026-12-02T13:25:07.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Cafe wants a warm, cozy A4 promo poster for discounted menu items with logo, photos, and footer details.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can create a warm cream-and-brown A4 poster where your promo title and discounted prices stand out first, with clear item names and room for your logo and photos. I'll deliver a 300 DPI print PDF plus a social version within 3 days. Would you like to share your logo and menu items to start?",
+    "practice": {
+     "q": "What must stand out first at a glance on this poster?",
+     "options": [
+      "The logo and café address",
+      "The promotion title and discounted prices",
+      "The social media handles"
+     ],
+     "right": 1,
+     "why": "The client wants the promo title, item names, and new discounted prices to pop immediately. Those are the sales hook. Logo and footer matter, but they support the offer rather than leading it.",
+     "need": "I'll design a warm, readable promo poster that makes your discounted prices impossible to miss.",
+     "keys": [
+      "discounted",
+      "poster",
+      "readable"
+     ]
+    }
+   },
+   {
+    "id": "40846843",
+    "title": "Cozy Café BOGO Poster Design",
+    "brief": "I’m preparing a “buy one drink, get one free” coffee-only promotion and need a graphic designer who can translate that message into a warm, appetising poster. The look I have in mind echoes our café’s earth-tone palette—creamy beiges, rich browns, and other muted neutrals that instantly feel cosy and inviting. Clear, legible typography is essential because the poster must showcase the promotion title, menu items, individual prices, valid dates, our location, and social media handles without crowding the layout. Please leave dedicated room for our café logo and a product photo area. If I don’t supply images in time, feel free to use high-quality stock visuals of coffee and pastries that match",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 90,
+    "posted": "2026-12-02T13:23:01.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a warm earth-toned BOGO coffee poster with clear text, logo space, and photo area.",
+    "lesson": "wf4",
+    "skill": "Turning a client's brief into a clear poster layout",
+    "pitch": "Hi, I can design your Buy One Drink Get One Free coffee poster in warm beige and brown tones. I'll make the promotion title, prices, dates, and social handles easy to read, with clear space for your logo and product photo. Would you like me to send a rough layout first?",
+    "practice": {
+     "q": "Which element must stay clearly legible and uncrowded above all else?",
+     "options": [
+      "The café logo colors",
+      "Promotion title, prices, dates, and handles",
+      "The stock photo style"
+     ],
+     "right": 1,
+     "why": "The offer details must be instantly readable, and the cozy palette is secondary. Plan the layout around the text hierarchy first, then add the warm colors and reserved logo and photo spaces.",
+     "need": "I'll create a warm earth-tone BOGO coffee poster with clear text and reserved logo and photo areas.",
+     "keys": [
+      "bogo",
+      "coffee",
+      "legible"
+     ]
+    }
+   },
+   {
+    "id": "40846576",
+    "title": "Product Advertising Brochure Designg",
+    "brief": "I have a product line ready to hit the market and I need a striking brochure (or flyer/poster—whichever suits the concept best) that instantly communicates why customers should care. The goal is to advertise the product or service clearly, persuasively, and with a look that feels fresh yet professional. I’ll supply the copy, brand colors, and any reference images you might need. From you I’m looking for creative direction, layout, typography, and image treatment that elevate the material. Please keep scalability in mind—I may want to adapt the final artwork for social media later. Deliverables: • Print-ready PDF at 300 dpi with bleed and crop marks • Editable source file (AI, PSD, or InDesig",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 42,
+    "posted": "2026-12-02T10:28:42.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client needs a striking print brochure/flyer for a new product line, with copy, colors, and images supplied, scalable for social media.",
+    "lesson": "wf4",
+    "skill": "Briefing the client",
+    "pitch": "Hi, I'd love to help launch your product line. I'll deliver a print-ready 300 dpi PDF with bleed and crop marks, plus an editable source file you can adapt for social media. Could you share your brand colors and the key message you want customers to remember?",
+    "practice": {
+     "q": "What does the client REALLY need from this job, beyond just making it look pretty?",
+     "options": [
+      "Pretty artwork with no clear message",
+      "A clear, persuasive piece that makes customers care fast",
+      "Video ads for social media platforms"
+     ],
+     "right": 1,
+     "why": "The brief asks for a piece that instantly tells customers why to care. Look nice matters, but the design has to make the product's value obvious at a glance. Start by asking what the single key message is.",
+     "need": "I'll create a clear, eye-catching brochure that makes your product's value instantly obvious.",
+     "keys": [
+      "product",
+      "customers",
+      "scalable"
+     ]
+    }
+   },
+   {
+    "id": "40846540",
+    "title": "Poster Role Player",
+    "brief": "I’m looking for someone who can take full ownership of my Instagram feed—everything from planning the image concepts to writing captions and hitting “publish” on schedule. Your focus will be on crafting original, eye-catching posts that fit my brand’s look and tone. Here’s what I need from you: • Develop a simple content calendar so we both know what’s coming up. • Design or source high-quality visuals, then pair them with concise, engaging captions and relevant hashtags. • Post consistently at the agreed-upon times, tagging the correct accounts and locations when needed. • Track basic performance metrics (likes, comments, reach) and let me know what’s working so we can refine the approach. ",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 54,
+    "posted": "2026-12-02T09:45:10.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Poster-Role-Player",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants full ownership of their Instagram: content calendar, visuals, captions, scheduled posting, and basic performance tracking.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and delivering to their goals",
+    "pitch": "Hi, I'd love to take over your Instagram. I'll build a simple content calendar, create on-brand visuals with captions and hashtags, and post on schedule with a short report on likes, comments, and reach. Would you like to see a sample calendar for your brand first?",
+    "practice": {
+     "q": "What does the client REALLY need from you beyond just making pretty posts?",
+     "options": [
+      "Posts that look good but stay random",
+      "A consistent, on-brand feed that gets results",
+      "Only captions, with someone else doing visuals"
+     ],
+     "right": 1,
+     "why": "Good work here means a steady, recognizable feed on schedule, not one-off pretty images. The client wants a plan, consistency, and feedback on what works. Think like a manager of their presence, not just a designer.",
+     "need": "I'll plan your content calendar, design on-brand posts, and post on schedule with tracked results.",
+     "keys": [
+      "instagram",
+      "calendar",
+      "metrics"
+     ]
+    }
+   },
+   {
+    "id": "40844523",
+    "title": "Dark Classy Comedy Show Flyer",
+    "brief": "I need two, single-page flyers designed in Canva that feels dark, classy, and a little mysterious. At the top and center I want a clean, stock-image silhouette (I am picturing a white silhouette on a dark background) of a pair of eyebrows positioned at the top. Under the eyebrows will be the show's name, \"Highbrow Comedy.\" In smaller font beneath the title it should read \"hosted by _______\" The first flyer will serve the function as a general flyer that I, the producer, will post. I will post it monthly and it should feature the show date, time, venue, ticket price and 2-drink minimum requirement, and comedian names (about 5-7). I will insert these monthly, so please put placeholders on the ",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 190,
+    "posted": "2026-12-01T07:48:05.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Dark-Classy-Comedy-Show-Flyer",
+    "beginner": false,
+    "summary": "Client wants two Canva flyers for 'Highbrow Comedy': dark, classy style with white eyebrow silhouette, monthly placeholders for show details.",
+    "practice": {
+     "q": "What must the general flyer include beyond the design, and what should stay as editable placeholders?",
+     "options": [
+      "Only the eyebrow graphic and title",
+      "Date, time, venue, price, 2-drink minimum, and 5-7 comedians as placeholders",
+      "A full marketing plan for ticket sales"
+     ],
+     "right": 1,
+     "why": "The client reposts monthly, so every changing detail needs a clearly marked placeholder. Get the fixed design and the swappable info right, and the flyer stays reusable.",
+     "need": "I'll build both Canva flyers with a dark, classy look and clear monthly placeholders for your show details.",
+     "keys": [
+      "dark classy",
+      "monthly placeholders",
+      "two flyers"
+     ]
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: separating fixed design from monthly details",
+    "pitch": "Hi, I'd love to design your Highbrow Comedy flyers. I'll create a dark, classy Canva layout with the white eyebrow silhouette and clearly marked fields for monthly dates, venue, prices, and comedians. Would you like the general flyer and the second one in the same style?",
+    "ai": true
+   },
+   {
+    "id": "40844098",
+    "title": "This is Showkath ani help msg me",
+    "brief": "I’m building a new line of gaming merchandise and the hero product will be a set of thumbnail-style posters rendered in a bold retro/pixel-art aesthetic. The goal is to create eye-catching, nostalgia-driven artwork that collectors will want to buy and display. Here’s what I need: • A small series of original, print-ready poster files (300 dpi, CMYK, minimum A3 size) that read well even when shown as tiny thumbnails in my store listings. • Each design should lean fully into classic pixel-art techniques—limited colour palettes, crisp 8-bit or 16-bit shading, and that unmistakable blocky charm. • Visual subjects are open as long as they feel instantly “gamey” (characters, landscapes, UI mock-up",
+    "min": 134,
+    "max": 403,
+    "cur": "USD",
+    "bids": 17,
+    "posted": "2026-12-01T02:31:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/pixel-art/This-Showkath-ani-help-msg",
+    "beginner": false,
+    "summary": "Client wants a small series of print-ready 300 dpi CMYK pixel-art posters (A3+) that stay legible as thumbnails.",
+    "practice": {
+     "q": "What does the client REALLY need from these posters to sell well online?",
+     "options": [
+      "Detailed, photo-realistic artwork at large size",
+      "Bold, instantly readable pixel art that works as a thumbnail",
+      "Text-heavy posters with full game descriptions"
+     ],
+     "right": 1,
+     "why": "The brief stresses thumbnails and instant 'gamey' recognition. Bold shapes and limited palettes read at tiny sizes, while fine detail disappears. Print specs matter too, but readability at small sizes is the core need.",
+     "need": "I'll create bold, thumbnail-readable pixel-art posters in 300 dpi CMYK, A3 ready, for your gaming line.",
+     "keys": [
+      "thumbnail",
+      "pixel",
+      "print"
+     ]
+    },
+    "lesson": "wf5",
+    "skill": "Making the artwork read instantly at thumbnail size",
+    "pitch": "Hi, I can help with your pixel-art poster series. I'll design original, limited-palette 16-bit style pieces that stay bold and readable as thumbnails, delivered as 300 dpi CMYK files at A3 or larger. Would you like to see a sample direction first?",
+    "ai": true
+   },
+   {
+    "id": "40844034",
+    "title": "Ancient Temple Poster Design",
+    "brief": "I need a striking poster (also suitable to print as a flyer) that places a single portrait front-and-center against a mystical, ancient-temple backdrop. Think dramatic stone architecture lit by subtle shafts of light, finished with warm golden glow accents, tasteful borders, and just enough depth and shadow to feel otherworldly yet elegant. You’re welcome to move between Adobe Photoshop, Canva, or an AI image generator to build the composite. Remove or replace any existing background cleanly, blend the subject into the temple scene, and polish the piece with stylish fonts, golden frames, and nuanced light-and-shadow work so everything feels cohesive and premium when printed at full size. Del",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 55,
+    "posted": "2026-12-01T02:22:16.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Ancient-Temple-Poster-Design",
+    "beginner": true,
+    "summary": "Client wants a striking print-ready poster: one central portrait on a mystical ancient-temple backdrop with golden glow, borders and elegant fonts.",
+    "practice": {
+     "q": "What does the client REALLY need the poster to achieve when printed?",
+     "options": [
+      "Just a pretty picture to hang on a wall",
+      "A cohesive, premium-looking piece that works at full print size",
+      "A cheap generic flyer with the background swapped out"
+     ],
+     "right": 1,
+     "why": "Clients buying premium print work want the whole piece to feel cohesive at full size, not just a cool image. Check print size, edges and readability before you start.",
+     "need": "I'll build a cohesive, print-ready temple poster with clean subject blending and golden light accents.",
+     "keys": [
+      "portrait",
+      "temple",
+      "print"
+     ]
+    },
+    "lesson": "wf5",
+    "skill": "Designing a print-ready composite that feels cohesive",
+    "pitch": "I can create this temple poster for you, with the portrait cleanly separated and blended into the stone scene, warm golden light accents, and a print-ready file at full size. Would you like to send the portrait and any text you want included?",
+    "ai": true
+   },
+   {
     "id": "40843559",
     "title": "Image Expansion for Flyer",
     "brief": "I need an image expanded to create a more complete scene for a portrait-oriented flyer. Requirements: - Add more of the subject to the top and bottom of the image. - Maintain the original image's quality and color consistency. - Provide the final image in high resolution suitable for print. Ideal Skills: - Proficiency in image editing software (e.g., Photoshop). - Experience with background matching and scene expansion. - Attention to detail and design consistency.",
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 120,
+    "bids": 122,
     "posted": "2026-11-30T17:58:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Image-Expansion-for-Flyer",
@@ -419,7 +589,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 157,
+    "bids": 160,
     "posted": "2026-11-30T16:49:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Just-Listed-Postcard-Design",
@@ -453,7 +623,7 @@
     "min": 21,
     "max": 175,
     "cur": "USD",
-    "bids": 190,
+    "bids": 191,
     "posted": "2026-11-30T00:04:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/marketing/Reproductive-Mental-Health-Flyer-Design",
@@ -484,10 +654,10 @@
     "id": "40836412",
     "title": "Canva Posts & Posters Designer",
     "brief": "Seeking an experienced Canva designer skilled in creating high-quality, professional Instagram posts and promotional posters. Designs should feature: - Clean and balanced layouts - Eye-catching typography - A cohesive brand identity Most tasks will focus on these formats: 1. Instagram Posts: Square 1080×1080 2. Posters: Versatile for both digital use and print Deliverables include: - Editable Canva links - High-resolution PNG/JPG files - Print-ready PDFs (for posters) Delivery timeline will be flexible depending on the project scope. This is an ongoing collaboration with opportunities for fresh creative ideas while staying true to brand guidelines.",
-    "min": 135,
-    "max": 405,
+    "min": 134,
+    "max": 403,
     "cur": "USD",
-    "bids": 213,
+    "bids": 216,
     "posted": "2026-11-28T06:49:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Posts-Posters-Designer",
@@ -521,7 +691,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 64,
+    "bids": 67,
     "posted": "2026-11-27T15:13:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Modern-Cafe-Wall-Menu-Design",
@@ -551,22 +721,87 @@
   ],
   "cv": [
    {
+    "id": "40847741",
+    "title": "Polished Cover Letter Writing",
+    "brief": "I need a compelling cover letter that clearly communicates my value to prospective employers. I can supply my current résumé and a short list of roles I’m targeting; from there I’d like you to craft a concise, achievement-focused letter that aligns my experience with those positions and mirrors the tone of modern hiring standards. Please use engaging yet professional language, integrate relevant keywords naturally, and keep the length to one page. Once complete, deliver the file in Word and PDF formats so I can make quick edits if needed. A brief explanation of any major structural or phrasing choices will help me tailor future versions on my own.",
+    "min": 134,
+    "max": 403,
+    "cur": "USD",
+    "bids": 55,
+    "posted": "2026-12-03T02:09:37.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/business-writing/Polished-Cover-Letter-Writing",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a one-page, achievement-focused cover letter tailored to target roles, delivered as Word and PDF.",
+    "lesson": "cv3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can write a one-page cover letter that ties your experience to each role you're targeting, with clear achievements the employer can spot fast. You'll get it in Word and PDF so edits are easy, plus a short note on the structure. Would you like to send over your résumé and target roles?",
+    "practice": {
+     "q": "What does the client most need from this job, beyond just a document?",
+     "options": [
+      "A generic CV template to reuse",
+      "A one-page letter that proves fit for target roles",
+      "Help applying to the jobs for them"
+     ],
+     "right": 1,
+     "why": "Good catch. The client asked for a tailored, one-page letter that links their experience to specific roles. Focus on matching achievements to each target job, not on templates or applying for them.",
+     "need": "I'll write a one-page, achievement-focused cover letter tailored to your target roles, delivered in Word and PDF.",
+     "keys": [
+      "cover",
+      "letter",
+      "roles"
+     ]
+    }
+   },
+   {
+    "id": "40846404",
+    "title": "Canadian Civil Tech Resume Build",
+    "brief": "I need a sharp, Canadian-style résumé that will get past ATS filters and speak directly to hiring managers recruiting entry-level or recent-graduate Civil Engineering Technicians. The focus has to be on drafting and design roles, so I want my hands-on familiarity with AutoCAD, Civil 3D, and Revit to stand out right away alongside my coursework and any practical project work I can supply you. You will take the basic information I provide—education, placements, volunteer or capstone projects, and software skills—and turn it into a clean, one-page document that follows common Canadian formatting conventions, uses metric terminology, and sprinkles in the right keywords for public- and private-se",
+    "min": 7,
+    "max": 21,
+    "cur": "USD",
+    "bids": 22,
+    "posted": "2026-12-02T08:13:12.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/revit/Canadian-Civil-Tech-Resume-Build",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a one-page Canadian-style CV for entry-level civil engineering technician roles, focused on AutoCAD, Civil 3D and Revit.",
+    "lesson": "cv3",
+    "skill": "Structuring a one-page CV that passes ATS filters",
+    "pitch": "Hi, I can turn your coursework and software skills into a clean one-page Canadian CV for civil technician roles. I'll use metric terms and ATS-friendly keywords for AutoCAD, Civil 3D and Revit, so your drafting skills stand out right away.",
+    "practice": {
+     "q": "Which document format must the CV follow to get past ATS filters and suit Canadian employers?",
+     "options": [
+      "Long multi-page academic CV with photo",
+      "One-page, ATS-friendly, metric, keyword-rich CV",
+      "Creative infographic with skill charts"
+     ],
+     "right": 1,
+     "why": "Good read. The client needs a clean one-page CV that passes ATS scans and uses Canadian conventions and metric terms. Keep keywords natural and tied to real coursework.",
+     "need": "I'll build your one-page Canadian CV with metric units and ATS-friendly keywords for civil tech roles.",
+     "keys": [
+      "one-page",
+      "ats",
+      "civil",
+      "autocad"
+     ]
+    }
+   },
+   {
     "id": "40845041",
     "title": "Polished Resume in Word",
     "brief": "I’m looking for a detail-oriented Word specialist who can turn my career information into a compelling, well-formatted job application package. The core of the project is creating or refining a resume in Microsoft Word; if you’re comfortable adding subtle design touches in CorelDRAW X7 to improve visual appeal, that’s a plus but not a must. Here’s how I picture the collaboration: • You’ll receive my existing work history and any notes I supply. • You’ll structure the content, tighten the language where needed, and apply modern, ATS-friendly formatting directly in Word. • Once the resume looks sharp, you’ll export a clean PDF and hand back the editable.docx file. • If we decide a matching cov",
-    "min": 135,
-    "max": 405,
+    "min": 134,
+    "max": 403,
     "cur": "USD",
-    "bids": 25,
+    "bids": 28,
     "posted": "2026-12-01T14:10:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Polished-Resume-Word",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a polished, ATS-friendly resume in Word from their work history, exported as PDF plus editable .docx.",
-    "lesson": "cv3",
-    "skill": "Delivering exactly the files the client asked for",
-    "pitch": "Hi, I'd be glad to help. I'll turn your work history into a clean, ATS-friendly resume in Word, then send you a PDF plus the editable .docx. Could you share your work history and the roles you're targeting?",
     "practice": {
      "q": "What does the client really need delivered?",
      "options": [
@@ -582,7 +817,11 @@
       "word",
       "editable"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Delivering exactly the files the client asked for",
+    "pitch": "Hi, I'd be glad to help. I'll turn your work history into a clean, ATS-friendly resume in Word, then send you a PDF plus the editable .docx. Could you share your work history and the roles you're targeting?",
+    "ai": true
    },
    {
     "id": "40841339",
@@ -591,7 +830,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 88,
+    "bids": 87,
     "posted": "2026-11-29T11:07:59.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/LinkedIn-Profile-Content-Specialist",
@@ -617,142 +856,108 @@
     "skill": "Reading what the client really wants",
     "pitch": "Hi, I read your brief and I understand you want LinkedIn posts that build your personal brand through career stories and practical industry tips. I can draft a week of posts in your voice, each with a clear takeaway. Would a sample post on one of your recent projects be a good start?",
     "ai": true
-   },
-   {
-    "id": "40835475",
-    "title": "Administrative Supervisor CV & Cover Letter",
-    "brief": "I’m looking for a skilled résumé writer who can create a compelling CV and cover letter that will position me for an Administrative Officer Supervisor post. This will be my first step into a formal supervisory role, so the documents have to emphasise transferable strengths, leadership potential, and any administrative tasks I have already handled, while also showing how those skills translate to managing an office team. Because I’m eyeing openings across corporate environments—particularly banks and IT-heavy organisations—please weave in language and keywords that speak to compliance, customer service, data accuracy, and basic tech literacy so the file is ready for standard ATS scans. Delive",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 64,
-    "posted": "2026-11-25T15:36:19.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/administrative-support/Administrative-Supervisor-Cover-Letter",
-    "beginner": false,
-    "summary": "Client wants a CV and cover letter for a first supervisory role as Administrative Officer Supervisor, ATS-ready for banks and IT firms.",
-    "practice": {
-     "q": "Which detail matters most for this client's ATS-scanned CV in banking and IT?",
-     "options": [
-      "Bold colours and a photo",
-      "Keywords on compliance, accuracy and customer service",
-      "A long list of hobbies"
-     ],
-     "right": 1,
-     "why": "Good call. ATS filters scan for role keywords, so compliance, customer service, data accuracy and tech literacy must appear naturally in the text. Show transferable admin wins, not just duties.",
-     "need": "I'll write an ATS-ready CV and cover letter that positions you for your first supervisory role.",
-     "keys": [
-      "cv",
-      "cover letter",
-      "supervisor"
-     ]
-    },
-    "lesson": "cv4",
-    "skill": "Interviewing your client to surface transferable wins",
-    "pitch": "Hi, I read your brief for an Administrative Officer Supervisor CV and cover letter, and I can help you make the leap into your first supervisory role.",
-    "ai": true
-   },
-   {
-    "id": "40835389",
-    "title": "Online Job Application Assistant Needed -- 2",
-    "brief": "looking for somone to help me appply for jobs on line must be english literate apply for jobs and also search for jobs for me.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 23,
-    "posted": "2026-11-25T14:34:30.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/proofreading/Online-Job-Application-Assistant-Needed",
-    "beginner": true,
-    "summary": "Client wants someone to apply for jobs online for them and also search for jobs on their behalf.",
-    "practice": {
-     "q": "Which part of this brief is the real job the client needs done?",
-     "options": [
-      "Write a new CV from scratch",
-      "Apply to jobs and find listings for them",
-      "Interview them for a career plan"
-     ],
-     "right": 1,
-     "why": "The client wants two linked tasks: finding suitable listings and submitting applications. Read the whole brief and name both before pitching. A clear pitch shows you can handle both.",
-     "need": "I'll search job boards for you and submit tailored applications.",
-     "keys": [
-      "apply",
-      "search",
-      "jobs"
-     ]
-    },
-    "lesson": "cv2",
-    "skill": "Reading the full brief before you bid",
-    "pitch": "Hi, I can help with this. I'll search job boards for roles that fit your background and submit tailored applications for each one. I'll send you a short list every week so you can see what went out. Which kinds of roles and locations should I focus on?",
-    "ai": true
-   },
-   {
-    "id": "40835384",
-    "title": "Online Job Application Assistant Needed",
-    "brief": "looking for somone to help me appply for jobs on line must be english literate apply for jobs and also search for jobs for me.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 22,
-    "posted": "2026-11-25T14:31:26.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/writing/Online-Job-Application-Assistant-Needed",
-    "beginner": true,
-    "summary": "Client wants someone to apply for jobs online for them and also search for jobs on their behalf.",
-    "practice": {
-     "q": "What does this client really need: someone to find and apply for jobs on their behalf, or someone to teach them to do it?",
-     "options": [
-      "Find and apply for jobs for them",
-      "Teach them how to search and apply",
-      "Write a company's job advert"
-     ],
-     "right": 0,
-     "why": "Read the brief closely: they want a person who searches and applies on their behalf. Teaching or advertising jobs would miss the point. Confirm the scope before you bid.",
-     "need": "I'll search for relevant jobs and submit tailored online applications for you.",
-     "keys": [
-      "apply",
-      "jobs",
-      "search"
-     ]
-    },
-    "lesson": "cv4",
-    "skill": "Interviewing your client to confirm the real scope",
-    "pitch": "Hi, I can help with this. I'll search for jobs that match your skills each week and send tailored online applications on your behalf, keeping you updated on every one. Which types of roles and locations are you aiming for?",
-    "ai": true
    }
   ],
   "ig": [
    {
-    "id": "40845493",
-    "title": "Script & Story Writer for Instagram Reels (Comedy + Aesthetic Vlogs)",
-    "brief": "Hi! I'm an Instagram creator (@unoffcial.areeb) making comedy skits and aesthetic vlogs. I'm looking for a creative writer who can help me turn ideas into reels people want to watch and share. What you'll do Write 8–12 short reel scripts a month (15–45 seconds each) Come up with relatable comedy ideas, punchlines and strong hooks for the first 2 seconds Write voiceover or narration for aesthetic vlogs, plus on-screen text and captions Suggest trending formats and audio I can adapt What I need Strong sense of humour, and an understanding of Indian internet culture and trends Ability to write in [English / Hindi / Hinglish] Samples of scripts, skits, captions or reels you've written (or a shor",
-    "min": 6,
-    "max": 16,
+    "id": "40847718",
+    "title": "Instagram Facebook Promotional Post Designs",
+    "brief": "I need a set of striking social-media visuals that will directly promote my products and services on Instagram and Facebook. Each image has to stop the scroll, deliver the offer in seconds, and stay fully consistent with my existing brand colours, fonts, and tone of voice. Static feed posts and ad creatives are the priority; if you’re comfortable adapting the same concepts into stories later, we can discuss that as an optional extension. Final artwork should be ready to upload in platform-specific sizes (1080 × 1080 for Instagram, 1200 × 628 for Facebook) and supplied both as optimised PNG/JPG files and editable source files (PSD or AI). Deliverables • 5 eye-catching square posts that promot",
+    "min": 16,
+    "max": 134,
     "cur": "USD",
-    "bids": 1,
-    "posted": "2026-12-01T19:53:48.000Z",
+    "bids": 42,
+    "posted": "2026-12-03T01:50:50.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/comedy-writing/Script-Story-Writer-for-Instagram",
-    "beginner": true,
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Facebook-Promotional-Post",
+    "beginner": false,
     "ai": true,
-    "summary": "Writer needed for 8-12 Instagram Reel scripts monthly: comedy skits and aesthetic vlog voiceovers, Indian internet culture, English/Hinglish.",
+    "summary": "Client wants 5 scroll-stopping square Instagram/Facebook promo posts matching brand, sized and delivered as PNG/JPG plus editable PSD/AI.",
     "lesson": "ig5",
-    "skill": "Writing hooks that stop the scroll in 2 seconds",
-    "pitch": "Hi! I can write short Reel scripts with a strong first-2-second hook, relatable comedy punchlines, and captions in English or Hinglish. I'll also suggest trending formats and audio you can adapt. Would you like a sample script for one of your skit ideas?",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can create your 5 Instagram and Facebook promo posts in your brand colours and fonts, with each offer readable in seconds. You'll get the 1080x1080 and 1200x628 files plus editable PSD or AI sources. Would you like to share your brand fonts and colour codes to start?",
     "practice": {
-     "q": "What does this client REALLY need from a writer for their Reels?",
+     "q": "What does the client REALLY need most from these posts?",
      "options": [
-      "Long blog posts about Instagram trends",
-      "Hooky short scripts that hold attention fast",
-      "Filming and editing the Reels for them"
+      "Pretty visuals that match the brand look",
+      "Offers understood within seconds of scrolling",
+      "Long captions explaining every product detail"
      ],
      "right": 1,
-     "why": "The client wants punchy 15-45 second scripts with strong 2-second hooks, relatable comedy and captions. Filming and long-form writing are outside this job.",
-     "need": "I'll write hook-first comedy Reel scripts in Hinglish that match Indian internet culture.",
+     "why": "Stopping the scroll only matters if the offer lands in seconds. Pretty alone won't sell, so design every post around one clear, instantly readable offer.",
+     "need": "I'll design 5 scroll-stopping posts that get your offer across in seconds.",
      "keys": [
-      "reel",
-      "hook",
-      "hinglish"
+      "scroll-stopping",
+      "brand",
+      "offer"
+     ]
+    }
+   },
+   {
+    "id": "40847482",
+    "title": "Bold Event Social Media Graphics",
+    "brief": "I’m gearing up to promote an upcoming Houston-based event and want eye-catching, bold, and energetic graphics that feel custom-made for the feeds they appear on. The job covers square and vertical flyers, story posters, and header banners sized for Instagram, Facebook, TikTok, and X. Here’s what I’ll need from you: • One master visual concept carried across all platforms, keeping color, type, and imagery consistent. • Platform-ready files (PNG/JPG) plus editable source files (PSD or AI). • Correct dimensions for: Instagram posts & stories, Facebook posts & covers, TikTok vertical videos/thumbs, and X headers & posts. • Fast turnaround with two rounds of revisions so everything goes live on s",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 99,
+    "posted": "2026-12-02T21:42:32.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Bold-Event-Social-Media-Graphics",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants bold, consistent event graphics for a Houston event, sized for Instagram, Facebook, TikTok and X, with editable source files.",
+    "lesson": "ig2",
+    "skill": "Carrying one bold concept across every platform",
+    "pitch": "I'll create one bold Houston event look and adapt it to Instagram, Facebook, TikTok and X, with the right sizes and editable PSD or AI files. You'll get two rounds of revisions so everything is ready before launch. Would you like to share your event details and colors?",
+    "practice": {
+     "q": "What does the client REALLY need beyond pretty graphics?",
+     "options": [
+      "One consistent look sized for each platform",
+      "Only one flyer for Instagram",
+      "Video editing and filming for TikTok"
+     ],
+     "right": 0,
+     "why": "The brief asks for one master concept reused across platforms in correct sizes, plus editable files. Consistency and correct dimensions matter more than a single standout image.",
+     "need": "I'll build one bold master look for your Houston event, sized for every platform.",
+     "keys": [
+      "houston",
+      "event",
+      "consistent"
+     ]
+    }
+   },
+   {
+    "id": "40846204",
+    "title": "Grow Social Reach with Creative Content",
+    "brief": "I need support keeping my Instagram, Facebook, and TikTok accounts buzzing so they bring in fresh eyes and steady follower growth. The priority is simple: boost reach and grow the audience. Here’s what I’m after: • A balanced content plan built around short videos, eye-catching photos, and engaging stories. • Consistent scheduling that fits each platform’s rhythm—no long silences. • Captions, hashtags, and sounds that feel on-brand and spark conversation. • Timely engagement with comments and DMs to keep momentum rolling. I’ll supply brand guidelines, raw footage, and any past posts you need. You handle editing, graphic creation, and posting through native apps or tools like Creator Studio o",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 85,
+    "posted": "2026-12-02T06:10:12.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Grow-Social-Reach-with-Creative",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a balanced Instagram, Facebook, and TikTok content plan with consistent posting, on-brand captions, and timely engagement to grow reach.",
+    "lesson": "ig2",
+    "skill": "Keeping the goal of reach and growth in focus",
+    "pitch": "Hi, I'd love to help grow your reach across Instagram, Facebook, and TikTok. I'll build a consistent posting schedule with short videos, photos, and stories, plus on-brand captions that start conversations. Would you like me to send a sample week of content first?",
+    "practice": {
+     "q": "What is the client's real priority for these three accounts?",
+     "options": [
+      "Making the posts look as pretty as possible",
+      "Growing reach and follower count steadily",
+      "Running paid ads to sell products fast"
+     ],
+     "right": 1,
+     "why": "The brief says the priority is simple: boost reach and grow the audience. Beauty and ads are secondary, so judge every post by whether it brings in fresh eyes.",
+     "need": "I'll plan, edit, and schedule posts that grow your reach across Instagram, Facebook, and TikTok.",
+     "keys": [
+      "reach",
+      "audience",
+      "engagement"
      ]
     }
    },
@@ -763,7 +968,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 58,
+    "bids": 59,
     "posted": "2026-11-30T14:27:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Facebook-Post-Designs",
@@ -791,47 +996,13 @@
     "ai": true
    },
    {
-    "id": "40843100",
-    "title": "Design Four Engaging Instagram Posts",
-    "brief": "We are looking for a creative and talented Graphic Designer to design 4 attractive and professional Instagram social media posts for our brand. The designer should have a good understanding of social media trends, modern design styles, and Instagram content aesthetics. Requirements: Design 4 high-quality Instagram posts. Create eye-catching, creative, and professional designs. Follow our brand guidelines, colors, and style. Ensure designs are visually appealing and engaging. Provide high-resolution final designs. Share editable source files (PSD, AI, or Canva). Be open to revisions if needed. Deliverables: 4 Instagram post designs. Size: 1080 × 1350 px. High-quality PNG/JPG files. Editable s",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 70,
-    "posted": "2026-11-30T12:37:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Design-Four-Engaging-Instagram-Posts",
-    "beginner": true,
-    "summary": "Client wants 4 professional, on-brand Instagram post designs at 1080x1350 with editable source files and revisions.",
-    "practice": {
-     "q": "What does the client REALLY need from these 4 posts to justify the job?",
-     "options": [
-      "Four pretty designs that look nice",
-      "Four on-brand, editable posts that match their style",
-      "Four posts that go viral overnight"
-     ],
-     "right": 1,
-     "why": "The brief stresses brand guidelines, colours and style, plus editable files and revisions. Consistency with the brand and easy future edits matter more than pure prettiness or viral promises.",
-     "need": "I'll design 4 on-brand 1080x1350 posts with editable source files and included revisions.",
-     "keys": [
-      "brand",
-      "editable",
-      "revisions"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal: matching the brand and staying editable",
-    "pitch": "I can design four 1080x1350 Instagram posts that follow your brand colours and style closely, and I'll send editable Canva files so your team can reuse them. I'm happy to make revisions until they feel right. Could you share your brand guidelines and a few past posts you like?",
-    "ai": true
-   },
-   {
     "id": "40842807",
     "title": "Design Two Engaging Social Media Posts",
     "brief": "Project Title: Social Media Post Design for [Your Brand/Business Name] (2 Posts) Project Description: We are looking for a creative freelancer to design 2 eye-catching social media posts for our [Instagram / Facebook / LinkedIn]. What You'll Do: Design 2 high-quality, engaging social media posts Create visuals that match our brand style, colors, and tone Write a short, catchy caption or headline for each post (if needed) Deliver files in the correct size for the platform (e.g., 1080x1080 px) Requirements: Proven experience in social media design Proficiency in Canva, Photoshop, Illustrator, or similar tools Strong sense of layout, typography, and color Ability to follow brand guidelines and ",
-    "min": 135,
-    "max": 405,
+    "min": 134,
+    "max": 403,
     "cur": "USD",
-    "bids": 74,
+    "bids": 78,
     "posted": "2026-11-30T09:04:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Engaging-Social-Media",
@@ -857,6 +1028,40 @@
     "skill": "Matching visuals to a brand and platform size",
     "pitch": "Hi, I'd love to design your 2 social posts. I'll match your brand colours and tone, deliver each at the correct platform size, and write a short caption for each. Which platform are you posting to first?",
     "ai": true
+   },
+   {
+    "id": "40841731",
+    "title": "Social Ad Posting & Consultation Leads",
+    "brief": "My team designs every visual, caption, and ad creative—we simply need a skilled hand to publish them on Facebook, Instagram, and LinkedIn, then steer us toward stronger results. Here’s the flow I have in mind: I’ll drop approved content into a shared folder or scheduler; you handle timely posting, optimise basic settings (targeting, hashtags, scheduling windows), and keep an eye on incoming comments and DMs so that we can quickly turn them into quote-oriented enquiries. I’m especially interested in tactics that nudge visitors to hit the “Request a Consultation” button or send a direct message. A short weekly check-in report is essential. Note what performed, what fell flat, and practical twe",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 13,
+    "posted": "2026-11-29T16:47:39.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Social-Posting-Consultation-Leads",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client's team makes all creative; wants a poster to publish on FB/IG/LinkedIn, optimize settings, watch comments/DMs, and push consultation leads.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can publish your approved posts on Facebook, Instagram, and LinkedIn on schedule, and check comments and DMs so interested people reach your Request a Consultation button quickly. I'll send a short weekly report on what worked and what didn't. Would you like to start with a two-week trial?",
+    "practice": {
+     "q": "Which part of this job is the freelancer really being hired for?",
+     "options": [
+      "Designing the visuals and captions",
+      "Publishing, optimizing, and turning replies into leads",
+      "Writing the weekly strategy plan from scratch"
+     ],
+     "right": 1,
+     "why": "The team already makes the content. Your value is timely posting, sensible settings, and converting replies into enquiries. Design and strategy are not part of this brief.",
+     "need": "I'll publish your approved posts on time and turn comments and DMs into consultation requests.",
+     "keys": [
+      "publish",
+      "consultation",
+      "weekly"
+     ]
+    }
    },
    {
     "id": "40838150",
@@ -890,74 +1095,6 @@
     "lesson": "ig5",
     "skill": "Following a precise plan without skipping steps",
     "pitch": "Hi, I read your brief for 30 days of Reels scheduling. I'll schedule your 5 daily Reels exactly on your posting plan, keep the original quality intact, and make sure none go out together. Would you like a sample schedule from me first?",
-    "ai": true
-   },
-   {
-    "id": "40835040",
-    "title": "Create Social Media Canva Templates for Pediatric Occupational Therapy",
-    "brief": "Looking to design 15–20 editable Canva templates for Instagram and Facebook. The templates will include 2–3 layout/color variations per post, covering sensory tips, fine motor activities, developmental milestones, and clinic promotion posts. The goal is to create clean, engaging, and informative designs that help parents and clinics share valuable content while attracting engagement. Use soft pastel colors like sage green, warm cream, soft coral, and gentle mustard yellow with rounded shapes and playful yet clear typography. Include a bold headline area for 'Sensory Tip' or 'Fine Motor Activity', a clean bulleted or short text section for practical home activities, space for a friendly illus",
-    "min": 43,
-    "max": 86,
-    "cur": "USD",
-    "bids": 46,
-    "posted": "2026-11-25T10:24:00.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Create-Social-Media-Canva-Templates",
-    "beginner": false,
-    "summary": "Client wants 15-20 editable Canva templates for pediatric OT Instagram/Facebook posts, pastel colors, 2-3 variations each.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Just pretty pastel graphics to post",
-      "Editable, on-brand templates clinics and parents can reuse",
-      "One-off custom designs for each post"
-     ],
-     "right": 1,
-     "why": "The brief asks for reusable, editable templates with variations, so the value is a flexible system clinics can reuse, not one-off art. Pretty alone misses the point. Check the editable requirement first.",
-     "need": "I'll build 15-20 editable Canva templates in your pastel palette, each with color variations.",
-     "keys": [
-      "editable",
-      "templates",
-      "variations"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Designing reusable templates that solve a real client need",
-    "pitch": "I'd love to create your 15-20 editable Canva templates for pediatric OT posts, in your soft sage, cream, coral and mustard palette. Each design will come with 2-3 layout variations so clinics and parents can reuse them easily. Would you like to see a sample template first?",
-    "ai": true
-   },
-   {
-    "id": "40834870",
-    "title": "Google & Instagram Profile Makeover",
-    "brief": "We have recently renovated our restaurant and would like to update our online presence to reflect its new appearance and atmosphere. 1. Google Business Profile Remove all old photos uploaded by the business. Replace them with our new professional photos. Food and beverage photos uploaded by customers can remain. All new photos will be provided by us. 2. Instagram Account Remove all existing photos and posts. Upload the new photos provided by us. Create a fresh, modern and consistent appearance that reflects the newly renovated restaurant. Project Objective The goal is to refresh both platforms and ensure that our online presence accurately represents the restaurant's new design, atmosphere a",
-    "min": 33,
-    "max": 271,
-    "cur": "USD",
-    "bids": 153,
-    "posted": "2026-11-25T08:23:22.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Google-Instagram-Profile-Makeover",
-    "beginner": false,
-    "summary": "Client wants Google Business and Instagram cleared of old photos and refreshed with new restaurant renovation photos.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Write new captions for every old post",
-      "Replace old business photos with theirs, keep customer photos",
-      "Create new menus and run paid ads"
-     ],
-     "right": 1,
-     "why": "Read the brief closely: remove old business photos, keep customer food photos, and upload the client's new photos to both platforms. Sticking to exactly that scope is the job.",
-     "need": "I'll replace your old photos on Google and Instagram with your new renovation shots, keeping a consistent look.",
-     "keys": [
-      "renovated",
-      "google",
-      "instagram"
-     ]
-    },
-    "lesson": "ig4",
-    "skill": "Onboarding a shop properly",
-    "pitch": "Hi, I'd love to refresh your Google and Instagram for the renovation. I'll remove the outdated business photos, keep your customers' food shots, and upload your new photos into a clean, consistent look. Would you like me to start with Google or Instagram first?",
     "ai": true
    }
   ]
