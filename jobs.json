@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 36
+    "got": 32
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 14
+    "got": 12
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 24
+    "got": 26
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 38
+    "got": 35
    },
    {
     "svc": "ig",
@@ -172,13 +172,13 @@
    ]
   },
   "reasons": {
-   "excluded": 186,
-   "off-topic": 878,
-   "kept": 42,
-   "too big": 12,
+   "off-topic": 859,
+   "too big": 17,
+   "kept": 46,
+   "excluded": 167,
    "old": 2,
-   "scam": 3,
-   "not english": 4
+   "not english": 17,
+   "scam": 3
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 22,
+   "ok": 23,
    "fail": 0,
    "lastError": null,
    "dropped": 18
   }
  },
- "updated": "2026-12-04T07:54:43.078Z",
+ "updated": "2026-12-04T20:48:16.358Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +236,114 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 14,
+  "wf": 16,
   "cv": 5,
-  "ig": 5
+  "ig": 7
  },
  "services": {
   "wf": [
+   {
+    "id": "40850421",
+    "title": "Badminton Poster",
+    "brief": "I need a fresh, clean-lined poster that markets the “Shuttlecock Competition” with instant impact. The overall look should be a modern layout built around strong typography and clear icon-style graphics. Visually, I picture one dramatic action shot of a single player smashing the shuttlecock, supported by sleek vector elements such as rackets, shuttlecocks and subtle court markings that frame the content rather than crowd it. Colour is flexible as long as it feels energetic and professional; I’m happy for you to propose a palette that lifts the sporting mood without overpowering the information hierarchy. Please leave a dedicated area where I can later drop in registration details plus a QR ",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 104,
+    "posted": "2026-12-04T14:24:02.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Badminton-Poster",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a clean, energetic badminton flyer with a smash action shot, icon graphics, and space for registration and a QR code.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can create a clean, energetic Shuttlecock Competition flyer with a bold smash shot as the focal point, simple court and racket icons, and a clearly marked space for registration details and your QR code. I'll keep the layout uncluttered so the key info reads instantly.",
+    "practice": {
+     "q": "What must the flyer prioritise so it grabs attention and still lets people register?",
+     "options": [
+      "Dramatic image first, clear info hierarchy, reserved QR area",
+      "Long paragraphs describing the competition rules",
+      "Many colours and fonts to look busy and exciting"
+     ],
+     "right": 0,
+     "why": "Strong visuals only work when the info hierarchy is obvious. Put the action shot and bold headline first, then a clear registration zone with room for the QR code. Clutter kills response.",
+     "need": "I'll design a clean badminton flyer with a bold smash visual and a reserved QR area.",
+     "keys": [
+      "smash action",
+      "registration",
+      "qr code"
+     ]
+    }
+   },
+   {
+    "id": "40850258",
+    "title": "Business Service Promotional Flyer Design",
+    "brief": "I need a fresh, eye-catching poster or flyer to promote my business and highlight the services we offer. The design should be clean, professional, and easy to read at a glance, yet visually engaging enough to stand out whether printed or shared online. Here’s what I’m looking for: • A single-page poster/flyer sized for both A4 and social-media friendly dimensions • Design that reflects a modern, trustworthy brand image (colour palette and sample copy supplied once we start) • Print-ready PDF (300 dpi, CMYK) plus editable source file (AI, PSD, or InDesign) and a web-optimised JPEG/PNG Please include a brief note on your concept approach and a few relevant samples from previous flyer or poster",
+    "min": 134,
+    "max": 403,
+    "cur": "USD",
+    "bids": 64,
+    "posted": "2026-12-04T12:12:49.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Business-Service-Promotional-Flyer",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a clean, modern A4 and social-media flyer promoting their business services, print-ready and editable.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and clarifying what success looks like",
+    "pitch": "Hi, I'd love to design your service flyer. I'll create a clean, modern layout in your colours that reads clearly on A4 and social media, and deliver print-ready PDF, editable source and web JPEG. Would you like to share your copy and brand colours to start?",
+    "practice": {
+     "q": "What does the client really need from this flyer?",
+     "options": [
+      "A flashy design with lots of graphics",
+      "A clear, trustworthy flyer that highlights services",
+      "Just a print file with no editable source"
+     ],
+     "right": 1,
+     "why": "The brief stresses clean, professional and easy to read at a glance, while still standing out. Keep the design simple, make the services obvious, and deliver every format they asked for.",
+     "need": "I'll design a clean, trustworthy flyer that works on A4 and social media.",
+     "keys": [
+      "clean",
+      "services",
+      "social-media"
+     ]
+    }
+   },
+   {
+    "id": "40848517",
+    "title": "Desain Poster Brosur Minimalis Modern",
+    "brief": "Saya ingin mengembangkan rangkaian materi promosi—poster, brosur, dan aset pendukung—dengan gaya modern dan minimalis. Konten ini akan dipakai baik secara digital maupun untuk cetak, jadi saya membutuhkan: • Tata letak yang bersih dan konsisten untuk setiap ukuran poster dan brosur • Pemilihan tipografi dan palet warna yang selaras dengan nuansa minimalis • File final dalam format AI/PSD yang masih bertingkat, plus PDF siap-cetak dan versi JPG/PNG untuk media sosial Saya telah menyiapkan teks utama dan garis besar pesan; Anda membantu menata, menambahkan visual pendukung, dan memastikan keseluruhan tampil profesional. Sertakan portofolio contoh proyek sejenis—khususnya poster atau brosur ber",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 23,
+    "posted": "2026-12-03T11:32:32.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Brosur-Minimalis-Modern",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a modern minimalist set of posters, brochures and social assets, delivered as layered AI/PSD, print-ready PDF and JPG/PNG.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and matching deliverables to the brief",
+    "pitch": "I'd love to design your modern minimalist poster and brochure set. I'll keep the layouts, typography and colour palette consistent across every size, and deliver layered AI/PSD files, print-ready PDFs and social-ready JPG/PNGs. Would you like to share your main text and a size list to start?",
+    "practice": {
+     "q": "What does the client really need from this job, beyond just making pretty posters?",
+     "options": [
+      "Consistent minimalist layouts across all formats, print and digital",
+      "One standalone poster with decorative illustrations",
+      "Writing the promotional copy and marketing strategy"
+     ],
+     "right": 0,
+     "why": "The brief asks for consistent clean layouts, minimalist type and colour, and layered plus print-ready files. Copywriting and strategy are not requested, since the client already has the text and messaging.",
+     "need": "I'll deliver a consistent minimalist poster and brochure set with layered AI/PSD, print-ready PDF and social JPG/PNG files.",
+     "keys": [
+      "minimalis",
+      "poster",
+      "brosur"
+     ]
+    }
+   },
    {
     "id": "40848368",
     "title": "Instagram Service Poster Design",
@@ -249,16 +351,12 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 52,
+    "bids": 56,
     "posted": "2026-12-03T10:04:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a striking 1080x1350 Instagram poster for their service, clean and premium, with copy in safe zones and brand guidelines followed.",
-    "lesson": "wf4",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design your Instagram poster at 1080x1350 with your service name and key benefits front and center, in clean, modern layout with safe text zones. I'll deliver a print-ready PNG/JPG plus an editable file and one revision round. Would you like to share your logo and colour palette to start?",
     "practice": {
      "q": "What does the client REALLY need most from this poster?",
      "options": [
@@ -274,7 +372,11 @@
       "benefits",
       "brand guidelines"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design your Instagram poster at 1080x1350 with your service name and key benefits front and center, in clean, modern layout with safe text zones. I'll deliver a print-ready PNG/JPG plus an editable file and one revision round. Would you like to share your logo and colour palette to start?",
+    "ai": true
    },
    {
     "id": "40848265",
@@ -288,11 +390,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Door-Cabinet-Hardware-Catalog",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a printable PDF catalog of door and cabinet hardware with high-quality product photos, sizes, finishes and item numbers on each page.",
-    "lesson": "wf4",
-    "skill": "Turning a vague brief into exact deliverables",
-    "pitch": "Hi, I'd like to help with your door and cabinet hardware catalog. I'll design a clean, printable PDF with clear photos and every size, finish and item number double-checked against your product list. Could you send me the product data and your preferred brand colours?",
     "practice": {
      "q": "What does the client REALLY need from this job, beyond just laying out pages?",
      "options": [
@@ -308,7 +406,11 @@
       "sizes",
       "finishes"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Turning a vague brief into exact deliverables",
+    "pitch": "Hi, I'd like to help with your door and cabinet hardware catalog. I'll design a clean, printable PDF with clear photos and every size, finish and item number double-checked against your product list. Could you send me the product data and your preferred brand colours?",
+    "ai": true
    },
    {
     "id": "40848120",
@@ -317,7 +419,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 84,
+    "bids": 88,
     "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
@@ -351,7 +453,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 164,
+    "bids": 166,
     "posted": "2026-12-03T06:27:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
@@ -385,7 +487,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 107,
+    "bids": 116,
     "posted": "2026-12-02T13:25:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
@@ -419,7 +521,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 95,
+    "bids": 97,
     "posted": "2026-12-02T13:23:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
@@ -453,7 +555,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 43,
+    "bids": 44,
     "posted": "2026-12-02T10:28:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg",
@@ -487,7 +589,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 54,
+    "bids": 56,
     "posted": "2026-12-02T09:45:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Poster-Role-Player",
@@ -555,7 +657,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 59,
+    "bids": 58,
     "posted": "2026-12-01T02:22:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Ancient-Temple-Poster-Design",
@@ -683,40 +785,6 @@
     "skill": "Briefing the client and matching brand guidelines",
     "pitch": "I'd love to design your Instagram posts and posters in Canva, keeping everything true to your brand colours and logo. For each brief I'll send an editable link plus high-res PNG/JPG files, and a print-ready PDF for posters. Would you like to share a sample brief to start?",
     "ai": true
-   },
-   {
-    "id": "40838899",
-    "title": "Modern Cafe Wall Menu Design",
-    "brief": "I'm looking for a skilled designer to create a modern and clean wall menu board for my cafe. Requirements: - Wall menu board design - Include food and drink names with prices - Modern and clean aesthetic Ideal Skills and Experience: - Graphic design proficiency - Experience with menu board layouts - Ability to create a modern and clean design Please provide samples of previous work.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 69,
-    "posted": "2026-11-27T15:13:14.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/menu-design/Modern-Cafe-Wall-Menu-Design",
-    "beginner": true,
-    "summary": "Client wants a modern, clean wall menu board for their cafe with food and drink names and prices.",
-    "practice": {
-     "q": "What does the client REALLY need from this wall menu board?",
-     "options": [
-      "Fancy artwork with lots of decoration",
-      "Quick-to-read prices and items, clean layout",
-      "A full brand identity and logo redesign"
-     ],
-     "right": 1,
-     "why": "Wall menus get read from a distance in seconds. Clear hierarchy, readable prices, and uncluttered spacing matter more than decoration. Keep the clean look the client asked for.",
-     "need": "I'll design a clean, easy-to-scan wall menu with clear prices and sections for food and drinks.",
-     "keys": [
-      "wall menu",
-      "prices",
-      "clean"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your cafe's wall menu board. I'll create a clean, modern layout where food and drink names and prices are easy to read from across the room. Would you like to see a sample layout before we start?",
-    "ai": true
    }
   ],
   "cv": [
@@ -727,16 +795,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 25,
+    "bids": 26,
     "posted": "2026-12-03T15:54:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Professional-ATS-Resume-Writer-Long",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants ATS-friendly, job-specific resumes tailored to each application, at $1 per resume on a recurring basis.",
-    "lesson": "cv3",
-    "skill": "Tailoring each CV to the job description",
-    "pitch": "Hi, I read your brief and I understand you need a separate, ATS-friendly resume for each job you apply to. I'll review each job description, tailor your summary, skills and experience to it, and flag any missing details I need from you. Would you like to send me a job description to start with?",
     "practice": {
      "q": "What does the client REALLY need from each resume?",
      "options": [
@@ -752,7 +816,11 @@
       "job-specific",
       "customize"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Tailoring each CV to the job description",
+    "pitch": "Hi, I read your brief and I understand you need a separate, ATS-friendly resume for each job you apply to. I'll review each job description, tailor your summary, skills and experience to it, and flag any missing details I need from you. Would you like to send me a job description to start with?",
+    "ai": true
    },
    {
     "id": "40847741",
@@ -761,7 +829,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 69,
+    "bids": 71,
     "posted": "2026-12-03T02:09:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Polished-Cover-Letter-Writing",
@@ -830,7 +898,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 31,
+    "bids": 32,
     "posted": "2026-12-01T14:10:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Polished-Resume-Word",
@@ -864,7 +932,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 88,
+    "bids": 90,
     "posted": "2026-11-29T11:07:59.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/LinkedIn-Profile-Content-Specialist",
@@ -898,18 +966,14 @@
     "title": "Social Media Overhaul",
     "brief": "I am looking for someone who has dealt with successful brand/saas launches to help with my socials, creation, roadmap advice.",
     "min": 16,
-    "max": 134,
+    "max": 135,
     "cur": "USD",
-    "bids": 136,
+    "bids": 137,
     "posted": "2026-12-03T09:54:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Overhaul",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants someone experienced with brand/SaaS launches to create social posts and advise on a content roadmap.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I saw you need help with socials for your brand or SaaS launch. I can map out a simple post roadmap tied to your launch date and create the posts to match. Which launch are you planning first?",
     "practice": {
      "q": "What does the client REALLY need beyond just making posts?",
      "options": [
@@ -925,6 +989,78 @@
       "roadmap",
       "socials"
      ]
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need help with socials for your brand or SaaS launch. I can map out a simple post roadmap tied to your launch date and create the posts to match. Which launch are you planning first?",
+    "ai": true
+   },
+   {
+    "id": "40847277",
+    "title": "ASMR Camping Channel Social Media Management",
+    "brief": "I run a ASMR-style solo-camping channel on YouTube, plus matching Instagram and Facebook pages. My top priority is to boost YouTube subscriber numbers and video views while also keeping the other platforms active and engaging. Here’s what I need help with day-to-day: • Turn my raw camping footage into engaging short-form clips (Reels, Shorts, Stories) that fit each platform’s specs. • Craft compelling titles, captions, and hashtag sets that highlight the relaxing ASMR angle of the content. • Monitor and reply to comments and direct messages so viewers feel heard and encouraged to subscribe. I already film and archive all trips, so you’ll always have fresh material. If you have experience gro",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 23,
+    "posted": "2026-12-02T18:12:03.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/ASMR-Camping-Channel-Social-Media",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants short-form clips, ASMR-style titles/captions/hashtags, and comment/DM replies to grow YouTube subs and views across Instagram and Facebook.",
+    "lesson": "ig5",
+    "skill": "Tying every post to one clear conversion goal",
+    "pitch": "Hi, I'd love to help grow your ASMR camping YouTube channel. I'll cut your footage into calm Reels and Shorts with captions and hashtags that point viewers to subscribe. Would you like me to start with a sample clip from your latest trip?",
+    "practice": {
+     "q": "Which of the client's tasks is the TOP priority that every other task should support?",
+     "options": [
+      "Growing YouTube subscribers and views",
+      "Posting daily on every platform",
+      "Filming new camping trips"
+     ],
+     "right": 0,
+     "why": "The brief ranks YouTube growth first. Clips, captions and replies are tools for that goal, so every choice should point back to subscribers and views.",
+     "need": "I'll turn your camping footage into calm, ASMR-style clips and captions that send viewers to subscribe on YouTube.",
+     "keys": [
+      "youtube",
+      "subscriber",
+      "asmr"
+     ]
+    }
+   },
+   {
+    "id": "40846949",
+    "title": "Design 3 Meta Ad Creatives - All Placement Sizes",
+    "brief": "We need three static ad creatives for a Meta (Facebook and Instagram) campaign promoting Sellable Influencers, a creator network where influencers register for brand deals and ambassadorships. DELIVERABLES - 3 creative concepts - Each one resized to all four Meta ad sizes: 1080x1080 square, 1080x1350 vertical (4:5 feed), 1080x1920 vertical (9:16 Stories and Reels), and 1200x628 landscape - 12 final exports in total, PNG or JPG - Editable source files in Figma or Canva, your choice Each concept must be rebuilt properly for every ratio, not stretched or cropped from a single master. Text and graphics should be repositioned so each size reads well on its own. BRAND Colours: deep orange #C95405,",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 150,
+    "posted": "2026-12-02T14:34:33.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/advertisement-design/Design-Meta-Creatives-All-Placement",
+    "beginner": true,
+    "ai": true,
+    "summary": "Three Meta ad creatives for a creator network, each rebuilt in four sizes (12 exports), editable Figma/Canva files.",
+    "lesson": "ig5",
+    "skill": "Rebuilding one ad concept cleanly across multiple placement ratios",
+    "pitch": "I'll design three Sellable Influencers ad concepts, each rebuilt properly for all four Meta sizes in your brand orange. You'll get 12 exports plus editable Figma or Canva files. Would a particular tone for the creator audience work best for you?",
+    "practice": {
+     "q": "Why must each ad size be rebuilt separately instead of stretched or cropped from one master design?",
+     "options": [
+      "Each ratio needs its own layout so text and graphics read well",
+      "Stretching is faster and clients accept it",
+      "Meta only accepts one size per campaign"
+     ],
+     "right": 0,
+     "why": "Each placement shows the ad in a different shape, so text and visuals must be repositioned for each one. Stretching or cropping breaks readability. Rebuild the layout per ratio, not just resize it.",
+     "need": "I'll build your three Sellable Influencers ad concepts, each rebuilt in all four Meta sizes.",
+     "keys": [
+      "sellable influencers",
+      "four sizes",
+      "figma"
+     ]
     }
    },
    {
@@ -934,7 +1070,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 95,
+    "bids": 94,
     "posted": "2026-12-02T06:10:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Grow-Social-Reach-with-Creative",
@@ -968,7 +1104,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 60,
+    "bids": 61,
     "posted": "2026-11-30T14:27:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Facebook-Post-Designs",
