@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 26
+    "got": 25
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 27
+    "got": 24
    },
    {
     "svc": "cv",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "kept": 38,
-   "excluded": 156,
-   "off-topic": 870,
-   "too big": 21,
-   "not english": 9,
-   "scam": 6,
+   "too big": 20,
+   "kept": 41,
+   "excluded": 142,
+   "off-topic": 871,
+   "not english": 7,
+   "scam": 11,
    "old": 1
   },
   "ownerKeys": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 14,
+   "ok": 19,
    "fail": 0,
    "lastError": null,
-   "dropped": 13
+   "dropped": 14
   }
  },
- "updated": "2026-12-06T07:28:07.328Z",
+ "updated": "2026-12-06T20:28:46.453Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -238,41 +238,41 @@
  "counts": {
   "wf": 14,
   "cv": 4,
-  "ig": 7
+  "ig": 9
  },
  "services": {
   "wf": [
    {
-    "id": "40852543",
-    "title": "A5 Print-Ready Book PDF",
-    "brief": "I have a finished manuscript in Microsoft Word that I want turned into a print-ready PDF at A5 trim size. The interior is purely text. I will supply a separate front-and-back cover file. No other images are needed inside the book. Deliverables • Updated Word file reflecting the final interior layout • One high-resolution, print-ready PDF (A5, cover + interior, fonts embedded, 300 dpi cover, CMYK where required) Acceptance criteria • Page numbers are accurate • Margins, gutter, bleed and overall sizing meet standard A5 POD specifications",
+    "id": "40853239",
+    "title": "Desain Poster Edukasi Publik",
+    "brief": "Saya membutuhkan desain poster edukasi atau informasi untuk masyarakat umum. Poster harus menyampaikan ajakan melakukan sesuatu dengan pesan yang jelas, mudah dipahami, dan menarik secara visual. Buat desain yang komunikatif, rapi, serta mampu menarik perhatian audiens dari berbagai kalangan. Hasil akhir diharapkan siap digunakan untuk kebutuhan publikasi.",
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 42,
-    "posted": "2026-12-06T05:41:37.000Z",
+    "bids": 16,
+    "posted": "2026-12-06T16:26:46.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Print-Ready-Book-PDF",
+    "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
     "beginner": true,
     "ai": true,
-    "summary": "Client wants a finished Word manuscript turned into a print-ready A5 PDF with embedded fonts, correct bleed and margins.",
-    "lesson": "wf4",
-    "skill": "Understanding exact print specs before you start",
-    "pitch": "I can turn your finished Word manuscript into a print-ready A5 PDF with correct margins, gutter, bleed and embedded fonts, ready for your print-on-demand provider. I'll also update the Word file so the page numbers match the final layout. Do you already know which POD printer you're using?",
+    "summary": "Client wants an educational public poster that clearly calls people to take action, easy to understand and visually eye-catching.",
+    "lesson": "wf5",
+    "skill": "Making the call to action impossible to miss",
+    "pitch": "Halo, saya tertarik mengerjakan poster edukasi publik Anda. Saya akan membuat desain yang menonjolkan satu ajakan yang jelas, dengan teks singkat dan visual yang mudah dibaca dari jarak jauh, siap cetak. Apakah ada topik atau warna khusus yang Anda inginkan?",
     "practice": {
-     "q": "What does the client REALLY need delivered for the printer to accept the book?",
+     "q": "What does the client REALLY need from this poster?",
      "options": [
-      "Just a Word file with the text",
-      "A print-ready A5 PDF with bleed, margins, embedded fonts",
-      "A cover design created from scratch"
+      "A clear call to action people can follow",
+      "A decorative poster with lots of artwork",
+      "A long text explaining the full topic"
      ],
-     "right": 1,
-     "why": "The printer needs exact trim size, bleed, safe margins and embedded fonts. Plain text in Word isn't enough; the PDF must meet POD specs before it goes to print.",
-     "need": "I'll turn your Word manuscript into a print-ready A5 PDF with correct bleed and margins.",
+     "right": 0,
+     "why": "A public education poster only works if one clear action stands out in seconds. Lead with the ajakan, keep the text short, and let the visuals support that single message.",
+     "need": "I'll design a clean, eye-catching poster with one clear call to action, ready for print.",
      "keys": [
-      "print-ready",
-      "a5",
-      "pdf"
+      "ajakan",
+      "jelas",
+      "publikasi"
      ]
     }
    },
@@ -283,7 +283,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 73,
+    "bids": 74,
     "posted": "2026-12-04T12:12:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Business-Service-Promotional-Flyer",
@@ -317,7 +317,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 25,
+    "bids": 26,
     "posted": "2026-12-03T11:32:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Brosur-Minimalis-Modern",
@@ -351,7 +351,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 57,
+    "bids": 59,
     "posted": "2026-12-03T10:04:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design",
@@ -419,7 +419,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 96,
+    "bids": 97,
     "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
@@ -487,7 +487,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 121,
+    "bids": 122,
     "posted": "2026-12-02T13:25:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
@@ -521,7 +521,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 103,
+    "bids": 105,
     "posted": "2026-12-02T13:23:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
@@ -555,7 +555,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 47,
+    "bids": 48,
     "posted": "2026-12-02T10:28:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg",
@@ -589,7 +589,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 55,
+    "bids": 56,
     "posted": "2026-12-02T09:45:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Poster-Role-Player",
@@ -623,7 +623,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 17,
+    "bids": 19,
     "posted": "2026-12-01T02:31:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/pixel-art/This-Showkath-ani-help-msg",
@@ -720,6 +720,40 @@
    }
   ],
   "cv": [
+   {
+    "id": "40853179",
+    "title": "Update Resume for Estate Planning Paralegal",
+    "brief": "I need my resume updated as soon as possible for an Estate Planning Paralegal role. I have 18 years of prior experience working as a paralegal for an estate planning attorney, followed by the last 6 years as a Personal Injury Paralegal. Please strengthen the resume with clear, professional bullet points that accurately reflect my experience and make my estate planning background stand out. My estate planning responsibilities included: - Preparing wills, trusts, powers of attorney, and health care documents - Managing probate filings, court documents, and estate administration - Meeting with clients, gathering information, and maintaining legal files My recent personal injury experience shoul",
+    "min": 100,
+    "max": 200,
+    "cur": "USD",
+    "bids": 31,
+    "posted": "2026-12-06T15:40:30.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a resume updated for an Estate Planning Paralegal role, showing 18 years estate planning plus 6 years personal injury experience.",
+    "lesson": "cv5",
+    "skill": "Leading with the experience that matches the role",
+    "pitch": "Hi, I'd be glad to help you update your resume for the Estate Planning Paralegal role. Your 18 years of estate planning work is a strong match, and I'll make it the centerpiece with clear, accurate bullets on wills, trusts, probate, and client intake.",
+    "practice": {
+     "q": "Which background should the resume lead with for this estate planning role, and why?",
+     "options": [
+      "Lead with the 6 years of personal injury work",
+      "Lead with the 18 years of estate planning work",
+      "Remove the estate planning history entirely"
+     ],
+     "right": 1,
+     "why": "Good call. The client's 18 years of estate planning is the strongest match for this role, so it should come first and be most detailed. The personal injury work shows recent, relevant litigation skills, but it should support the estate planning story, not overshadow it.",
+     "need": "I'll rewrite your resume so your 18 years of estate planning work leads the page.",
+     "keys": [
+      "estate planning",
+      "paralegal",
+      "resume"
+     ]
+    }
+   },
    {
     "id": "40848867",
     "title": "Professional ATS Resume & CV Writer – Long-Term Collaboration ($1/Resume)",
@@ -822,49 +856,117 @@
     "skill": "Delivering exactly the files the client asked for",
     "pitch": "Hi, I'd be glad to help. I'll turn your work history into a clean, ATS-friendly resume in Word, then send you a PDF plus the editable .docx. Could you share your work history and the roles you're targeting?",
     "ai": true
-   },
-   {
-    "id": "40841339",
-    "title": "LinkedIn Profile & Content Specialist",
-    "brief": "I'm looking for an experienced LinkedIn manager and content creator to help build my personal brand. Key Responsibilities: - Curate and create engaging content - Focus on professional skills, career stories, and industry insights - Write practical tips and personal career stories Ideal Skills: - Strong LinkedIn expertise - Excellent writing and storytelling skills - Ability to craft a personal brand",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 89,
-    "posted": "2026-11-29T11:07:59.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/LinkedIn-Profile-Content-Specialist",
-    "beginner": false,
-    "summary": "Client wants a LinkedIn specialist to create engaging posts on professional skills, career stories and industry insights to build their personal brand.",
-    "practice": {
-     "q": "Which content does the client actually want: company promotion, or posts that build their personal reputation?",
-     "options": [
-      "Promote the company's products and services",
-      "Share their own career stories and industry insights",
-      "Post daily job openings to attract applicants"
-     ],
-     "right": 1,
-     "why": "The brief stresses personal brand, career stories and insights, so the posts should sound like the person, not an advert. Focus on their voice and experience.",
-     "need": "I'll write LinkedIn posts that share your career stories and practical industry tips in your own voice.",
-     "keys": [
-      "personal brand",
-      "career stories",
-      "industry insights"
-     ]
-    },
-    "lesson": "cv4",
-    "skill": "Reading what the client really wants",
-    "pitch": "Hi, I read your brief and I understand you want LinkedIn posts that build your personal brand through career stories and practical industry tips. I can draft a week of posts in your voice, each with a clear takeaway. Would a sample post on one of your recent projects be a good start?",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40853375",
+    "title": "Instagram Photo Editing",
+    "brief": "I'm looking for a skilled photo editor to enhance my Instagram photos for posts. Requirements: - Edit photos for Instagram posts - Style: Natural and clean - Adjustments needed: - Lighting and colors - Skin and small blemishes - Cropping and straightening Ideal Skills and Experience: - Proficiency in photo editing software (e.g., Adobe Lightroom, Photoshop) - Strong eye for natural aesthetics - Experience with Instagram content is a plus - Attention to detail and ability to meet deadlines",
+    "min": 22,
+    "max": 54,
+    "cur": "USD",
+    "bids": 18,
+    "posted": "2026-12-06T18:34:21.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/image-processing/Instagram-Photo-Editing",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants Instagram photos edited in a natural, clean style: lighting, colors, skin blemishes, cropping and straightening.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi! Natural, clean edits are exactly what makes Instagram feel authentic, and I can deliver that. I'll balance your lighting and colors, soften small blemishes while keeping skin looking real, and crop and straighten every post for a consistent feed. Would you like to send a sample batch first?",
+    "practice": {
+     "q": "What does the client REALLY need from these edits?",
+     "options": [
+      "Heavy filters that make every photo look dramatic",
+      "Natural-looking photos with clean lighting and colors",
+      "New photos shot from scratch for the feed"
+     ],
+     "right": 1,
+     "why": "The brief says natural and clean, so the win is subtle correction, not heavy styling. Keep skin looking real and fix only what distracts. Consistency across the feed matters more than any single dramatic edit.",
+     "need": "I'll deliver clean, natural Instagram edits: balanced light, true colors, and smooth blemishes.",
+     "keys": [
+      "natural",
+      "clean",
+      "instagram"
+     ]
+    }
+   },
+   {
+    "id": "40853220",
+    "title": "Social Media Ads That Convert",
+    "brief": "I need engaging social media posts and ads designed to promote my products or services on Instagram and Facebook. The designs should be visually appealing, align with my brand, and be formatted appropriately for both platforms. I expect polished, ready-to-publish creatives that clearly communicate the offer and encourage audience engagement or action.",
+    "min": 134,
+    "max": 403,
+    "cur": "USD",
+    "bids": 32,
+    "posted": "2026-12-06T16:24:13.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Social-Media-Ads-That-Convert",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants polished Instagram and Facebook ads and posts promoting their products or services, on-brand and formatted for each platform, with a clear offer and call to action.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help promote your products on Instagram and Facebook. I'll create on-brand, platform-sized ad designs that make your offer clear and give people a reason to act now. Could you share your brand colours and the offer you want to push first?",
+    "practice": {
+     "q": "What does the client REALLY need from these posts?",
+     "options": [
+      "Pretty designs that look good on their own",
+      "Creatives that clearly present the offer and prompt action",
+      "Long captions explaining the company history"
+     ],
+     "right": 1,
+     "why": "Beautiful visuals matter, but this brief is about results: the offer must be impossible to miss and the post must push people to act. Pick the option that puts conversion first.",
+     "need": "I'll create on-brand Instagram and Facebook ads with a clear offer and call to action.",
+     "keys": [
+      "instagram",
+      "facebook",
+      "offer"
+     ]
+    }
+   },
+   {
+    "id": "40853025",
+    "title": "Instagram Quote Baaws Text Content Creator Needed For Spiritual Account",
+    "brief": "Looking for an Instagram Content Creator & Designer I'm looking for a creative and reliable freelancer who can manage the creation and posting of 3 Instagram posts per day. What I'm looking for: - Design 3 high-quality Instagram posts daily. - Research trending and viral content within the motivational, inspirational, and manifestation niche. - Identify content styles, topics, and formats that are currently performing well. - Create original, engaging, and shareable content based on research. - Maintain a consistent visual style and quality. - Schedule and publish posts regularly. A few important details: - The content will primarily be text/quote-based, not video or reels. - You should be c",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 30,
+    "posted": "2026-12-06T13:06:12.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Instagram-Quote-Baaws-Text-Content",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a freelancer to design and post 3 quote-based Instagram posts daily for a spiritual/motivational account.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design three consistent quote posts a day for your spiritual account, researched against what's performing in the motivation and manifestation niche. Each one will share a unified visual style and a clear message. Would you like to see a sample set of three first?",
+    "practice": {
+     "q": "What does the client really need from you, based on the brief?",
+     "options": [
+      "Long videos and reels filmed daily",
+      "3 designed quote posts a day, on-trend and consistent",
+      "Running paid ads and building the sales funnel"
+     ],
+     "right": 1,
+     "why": "The brief is clear: text/quote-based posts, three a day, trend-researched and visually consistent. Videos, ads, and strategy are outside the job. Read the brief for the deliverable, not the niche buzzwords.",
+     "need": "I'll design 3 consistent, trend-aware quote posts daily for your spiritual account.",
+     "keys": [
+      "quote",
+      "daily",
+      "consistent"
+     ]
+    }
+   },
    {
     "id": "40848355",
     "title": "Social Media Overhaul",
     "brief": "I am looking for someone who has dealt with successful brand/saas launches to help with my socials, creation, roadmap advice.",
     "min": 16,
-    "max": 134,
+    "max": 135,
     "cur": "USD",
     "bids": 138,
     "posted": "2026-12-03T09:54:16.000Z",
@@ -900,7 +1002,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 24,
+    "bids": 25,
     "posted": "2026-12-02T18:12:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/ASMR-Camping-Channel-Social-Media",
@@ -934,7 +1036,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 151,
+    "bids": 152,
     "posted": "2026-12-02T14:34:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Design-Meta-Creatives-All-Placement",
@@ -1061,40 +1163,6 @@
     "lesson": "ig5",
     "skill": "Matching visuals to a brand and platform size",
     "pitch": "Hi, I'd love to design your 2 social posts. I'll match your brand colours and tone, deliver each at the correct platform size, and write a short caption for each. Which platform are you posting to first?",
-    "ai": true
-   },
-   {
-    "id": "40841731",
-    "title": "Social Ad Posting & Consultation Leads",
-    "brief": "My team designs every visual, caption, and ad creative—we simply need a skilled hand to publish them on Facebook, Instagram, and LinkedIn, then steer us toward stronger results. Here’s the flow I have in mind: I’ll drop approved content into a shared folder or scheduler; you handle timely posting, optimise basic settings (targeting, hashtags, scheduling windows), and keep an eye on incoming comments and DMs so that we can quickly turn them into quote-oriented enquiries. I’m especially interested in tactics that nudge visitors to hit the “Request a Consultation” button or send a direct message. A short weekly check-in report is essential. Note what performed, what fell flat, and practical twe",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 12,
-    "posted": "2026-11-29T16:47:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Social-Posting-Consultation-Leads",
-    "beginner": true,
-    "summary": "Client's team makes all creative; wants a poster to publish on FB/IG/LinkedIn, optimize settings, watch comments/DMs, and push consultation leads.",
-    "practice": {
-     "q": "Which part of this job is the freelancer really being hired for?",
-     "options": [
-      "Designing the visuals and captions",
-      "Publishing, optimizing, and turning replies into leads",
-      "Writing the weekly strategy plan from scratch"
-     ],
-     "right": 1,
-     "why": "The team already makes the content. Your value is timely posting, sensible settings, and converting replies into enquiries. Design and strategy are not part of this brief.",
-     "need": "I'll publish your approved posts on time and turn comments and DMs into consultation requests.",
-     "keys": [
-      "publish",
-      "consultation",
-      "weekly"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "I can publish your approved posts on Facebook, Instagram, and LinkedIn on schedule, and check comments and DMs so interested people reach your Request a Consultation button quickly. I'll send a short weekly report on what worked and what didn't. Would you like to start with a two-week trial?",
     "ai": true
    }
   ]
