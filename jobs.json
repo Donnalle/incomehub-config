@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 25
+    "got": 29
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 24
+    "got": 23
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 14
+    "got": 22
    },
    {
     "svc": "ig",
@@ -172,13 +172,14 @@
    ]
   },
   "reasons": {
-   "too big": 20,
-   "kept": 41,
-   "excluded": 142,
-   "off-topic": 871,
-   "not english": 7,
-   "scam": 11,
-   "old": 1
+   "excluded": 177,
+   "off-topic": 840,
+   "not english": 22,
+   "too big": 11,
+   "kept": 42,
+   "old": 4,
+   "expert": 5,
+   "scam": 6
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 19,
-   "fail": 0,
-   "lastError": null,
-   "dropped": 14
+   "ok": 14,
+   "fail": 1,
+   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011Chn22jYUV83nSAufkEkFZ\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I can't assess this brief because it doesn't include the client's actual content: no business name, product, goal, platform, or target audience. Without those details",
+   "dropped": 13
   }
  },
- "updated": "2026-12-06T20:28:46.453Z",
+ "updated": "2026-12-07T08:03:53.321Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,9 +237,9 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 14,
+  "wf": 15,
   "cv": 4,
-  "ig": 9
+  "ig": 10
  },
  "services": {
   "wf": [
@@ -249,16 +250,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 16,
+    "bids": 18,
     "posted": "2026-12-06T16:26:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants an educational public poster that clearly calls people to take action, easy to understand and visually eye-catching.",
-    "lesson": "wf5",
-    "skill": "Making the call to action impossible to miss",
-    "pitch": "Halo, saya tertarik mengerjakan poster edukasi publik Anda. Saya akan membuat desain yang menonjolkan satu ajakan yang jelas, dengan teks singkat dan visual yang mudah dibaca dari jarak jauh, siap cetak. Apakah ada topik atau warna khusus yang Anda inginkan?",
     "practice": {
      "q": "What does the client REALLY need from this poster?",
      "options": [
@@ -274,14 +271,52 @@
       "jelas",
       "publikasi"
      ]
+    },
+    "lesson": "wf5",
+    "skill": "Making the call to action impossible to miss",
+    "pitch": "Halo, saya tertarik mengerjakan poster edukasi publik Anda. Saya akan membuat desain yang menonjolkan satu ajakan yang jelas, dengan teks singkat dan visual yang mudah dibaca dari jarak jauh, siap cetak. Apakah ada topik atau warna khusus yang Anda inginkan?",
+    "ai": true
+   },
+   {
+    "id": "40852648",
+    "title": "Dark Cinematic Film Poster (READ)",
+    "brief": "Looking for a creative graphic designer to design a theatrical poster for an independent feature film (Sci-Fi Drama). Budget: $50 (fixed project). NON NEGOTIABLE Looking for someone with experience in cinematic movie posters, strong typography, photo manipulation and visual storytelling. Please share your portfolio, specifically movie posters or film key art. This is a one-time project with potential for future collaborations. *****DM with your work samples and availability. Check out previous poster of my films on insta @nilanj.films",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 92,
+    "posted": "2026-12-06T07:17:58.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a dark, theatrical poster for an indie sci-fi drama; $50 fixed, needs cinematic style, typography and photo manipulation.",
+    "lesson": "wf4",
+    "skill": "Reading the brief for the real visual goal",
+    "pitch": "Hi, I read your brief for the sci-fi drama poster and I can create a dark, cinematic key art with strong typography and moody photo edits within your $50 budget. I'd deliver a print-ready layout with two revision rounds. Would you like to see a quick sample concept first?",
+    "practice": {
+     "q": "Which part of this brief matters most to the client, given the $50 fixed budget?",
+     "options": [
+      "Matching the dark, cinematic film-poster style",
+      "Delivering a fast, cheap flyer with any layout",
+      "Adding lots of text and prices to the design"
+     ],
+     "right": 0,
+     "why": "The client is asking for a moody cinematic look, not a generic flyer. Read the brief for the style words and the examples they point to before you quote.",
+     "need": "I'll create a dark, cinematic sci-fi poster with strong type and moody photo edits for your $50 budget.",
+     "keys": [
+      "cinematic",
+      "typography",
+      "poster"
+     ]
     }
    },
    {
     "id": "40850258",
     "title": "Business Service Promotional Flyer Design",
     "brief": "I need a fresh, eye-catching poster or flyer to promote my business and highlight the services we offer. The design should be clean, professional, and easy to read at a glance, yet visually engaging enough to stand out whether printed or shared online. Here’s what I’m looking for: • A single-page poster/flyer sized for both A4 and social-media friendly dimensions • Design that reflects a modern, trustworthy brand image (colour palette and sample copy supplied once we start) • Print-ready PDF (300 dpi, CMYK) plus editable source file (AI, PSD, or InDesign) and a web-optimised JPEG/PNG Please include a brief note on your concept approach and a few relevant samples from previous flyer or poster",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
     "bids": 74,
     "posted": "2026-12-04T12:12:49.000Z",
@@ -348,8 +383,8 @@
     "id": "40848368",
     "title": "Instagram Service Poster Design",
     "brief": "I want a striking Instagram poster (1080 × 1350 px) that advertises my service with a modern, clean look. The design must draw immediate attention, place all copy safely within Instagram’s display zones, and present the service name and its key benefits front-and-center. A fresh colour palette, balanced typography, and thoughtful negative space are essential so the message feels premium yet approachable. Please work strictly within my brand guidelines; once we start I’ll share logos, palette values, and any reference imagery. Deliverables: • Final artwork ready for immediate upload (PNG/JPG, 300 dpi) • Editable source file (PSD, AI, or Figma—use whichever tool you prefer) • One revision roun",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
     "bids": 59,
     "posted": "2026-12-03T10:04:52.000Z",
@@ -383,7 +418,7 @@
     "title": "Door and Cabinet Hardware Catalog",
     "brief": "I'm seeking a professional to create a comprehensive printable PDF catalog for our door and cabinet hardware products. Requirements: - The catalog will feature high-quality photos of each product. - Each product page must include sizes, finishes, and item numbers. Ideal Skills and Experience: - Experience in creating professional product catalogs. - Proficiency in graphic design and layout. - Attention to detail to ensure accuracy in product information.",
     "min": 16,
-    "max": 134,
+    "max": 135,
     "cur": "USD",
     "bids": 56,
     "posted": "2026-12-03T08:51:37.000Z",
@@ -416,10 +451,10 @@
     "id": "40848120",
     "title": "Instagram Product Poster Design",
     "brief": "I’m looking for a designer who can create a striking poster specifically for Instagram to advertise a product or service I’m launching. The goal is to stop users mid-scroll, communicate the core benefit in a split second, and motivate them to click through. Please keep the layout native-friendly to Instagram’s feed (1080 × 1350 px preferred) and make sure any text stays safely inside the platform’s cropping zones. Brand colours, fonts, the product photo, and the tagline will be supplied once we start; I’m open to your creative direction on overall style so long as it feels modern, clean, and sales-oriented. Deliverables • Final artwork in high-resolution PNG/JPG for immediate upload • Editab",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
-    "bids": 97,
+    "bids": 99,
     "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
@@ -487,7 +522,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 122,
+    "bids": 125,
     "posted": "2026-12-02T13:25:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
@@ -521,7 +556,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 105,
+    "bids": 107,
     "posted": "2026-12-02T13:23:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
@@ -620,8 +655,8 @@
     "id": "40844098",
     "title": "This is Showkath ani help msg me",
     "brief": "I’m building a new line of gaming merchandise and the hero product will be a set of thumbnail-style posters rendered in a bold retro/pixel-art aesthetic. The goal is to create eye-catching, nostalgia-driven artwork that collectors will want to buy and display. Here’s what I need: • A small series of original, print-ready poster files (300 dpi, CMYK, minimum A3 size) that read well even when shown as tiny thumbnails in my store listings. • Each design should lean fully into classic pixel-art techniques—limited colour palettes, crisp 8-bit or 16-bit shading, and that unmistakable blocky charm. • Visual subjects are open as long as they feel instantly “gamey” (characters, landscapes, UI mock-up",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
     "bids": 19,
     "posted": "2026-12-01T02:31:20.000Z",
@@ -657,7 +692,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 60,
+    "bids": 61,
     "posted": "2026-12-01T02:22:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Ancient-Temple-Poster-Design",
@@ -727,16 +762,12 @@
     "min": 100,
     "max": 200,
     "cur": "USD",
-    "bids": 31,
+    "bids": 38,
     "posted": "2026-12-06T15:40:30.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a resume updated for an Estate Planning Paralegal role, showing 18 years estate planning plus 6 years personal injury experience.",
-    "lesson": "cv5",
-    "skill": "Leading with the experience that matches the role",
-    "pitch": "Hi, I'd be glad to help you update your resume for the Estate Planning Paralegal role. Your 18 years of estate planning work is a strong match, and I'll make it the centerpiece with clear, accurate bullets on wills, trusts, probate, and client intake.",
     "practice": {
      "q": "Which background should the resume lead with for this estate planning role, and why?",
      "options": [
@@ -752,7 +783,11 @@
       "paralegal",
       "resume"
      ]
-    }
+    },
+    "lesson": "cv5",
+    "skill": "Leading with the experience that matches the role",
+    "pitch": "Hi, I'd be glad to help you update your resume for the Estate Planning Paralegal role. Your 18 years of estate planning work is a strong match, and I'll make it the centerpiece with clear, accurate bullets on wills, trusts, probate, and client intake.",
+    "ai": true
    },
    {
     "id": "40848867",
@@ -827,8 +862,8 @@
     "id": "40845041",
     "title": "Polished Resume in Word",
     "brief": "I’m looking for a detail-oriented Word specialist who can turn my career information into a compelling, well-formatted job application package. The core of the project is creating or refining a resume in Microsoft Word; if you’re comfortable adding subtle design touches in CorelDRAW X7 to improve visual appeal, that’s a plus but not a must. Here’s how I picture the collaboration: • You’ll receive my existing work history and any notes I supply. • You’ll structure the content, tighten the language where needed, and apply modern, ATS-friendly formatting directly in Word. • Once the resume looks sharp, you’ll export a clean PDF and hand back the editable.docx file. • If we decide a matching cov",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
     "bids": 33,
     "posted": "2026-12-01T14:10:26.000Z",
@@ -866,16 +901,12 @@
     "min": 22,
     "max": 54,
     "cur": "USD",
-    "bids": 18,
+    "bids": 27,
     "posted": "2026-12-06T18:34:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/image-processing/Instagram-Photo-Editing",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants Instagram photos edited in a natural, clean style: lighting, colors, skin blemishes, cropping and straightening.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi! Natural, clean edits are exactly what makes Instagram feel authentic, and I can deliver that. I'll balance your lighting and colors, soften small blemishes while keeping skin looking real, and crop and straighten every post for a consistent feed. Would you like to send a sample batch first?",
     "practice": {
      "q": "What does the client REALLY need from these edits?",
      "options": [
@@ -891,25 +922,25 @@
       "clean",
       "instagram"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi! Natural, clean edits are exactly what makes Instagram feel authentic, and I can deliver that. I'll balance your lighting and colors, soften small blemishes while keeping skin looking real, and crop and straighten every post for a consistent feed. Would you like to send a sample batch first?",
+    "ai": true
    },
    {
     "id": "40853220",
     "title": "Social Media Ads That Convert",
     "brief": "I need engaging social media posts and ads designed to promote my products or services on Instagram and Facebook. The designs should be visually appealing, align with my brand, and be formatted appropriately for both platforms. I expect polished, ready-to-publish creatives that clearly communicate the offer and encourage audience engagement or action.",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
-    "bids": 32,
+    "bids": 49,
     "posted": "2026-12-06T16:24:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Social-Media-Ads-That-Convert",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants polished Instagram and Facebook ads and posts promoting their products or services, on-brand and formatted for each platform, with a clear offer and call to action.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help promote your products on Instagram and Facebook. I'll create on-brand, platform-sized ad designs that make your offer clear and give people a reason to act now. Could you share your brand colours and the offer you want to push first?",
     "practice": {
      "q": "What does the client REALLY need from these posts?",
      "options": [
@@ -925,25 +956,56 @@
       "facebook",
       "offer"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help promote your products on Instagram and Facebook. I'll create on-brand, platform-sized ad designs that make your offer clear and give people a reason to act now. Could you share your brand colours and the offer you want to push first?",
+    "ai": true
+   },
+   {
+    "id": "40853183",
+    "title": "Social Media Posts and Ads",
+    "brief": "I need help creating social media posts or ads that are engaging, professional, and aligned with my goals. Please provide polished content and visuals suitable for publishing across relevant social platforms.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 48,
+    "posted": "2026-12-06T15:44:36.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Posts-Ads",
+    "beginner": false,
+    "summary": "Needs help creating social media posts or ads that are engaging, professional, and aligned with my goals.",
+    "practice": {
+     "q": "What should your pitch mention first?",
+     "options": [
+      "Their business and what they post",
+      "Your follower count",
+      "Your lowest price"
+     ],
+     "right": 0,
+     "why": "They want posts that fit their business. Mention it by name in your first line.",
+     "need": "I'll make posts that look like your brand and get noticed.",
+     "keys": [
+      "social",
+      "media"
+     ]
+    },
+    "lesson": "ig5",
+    "skill": ""
    },
    {
     "id": "40853025",
     "title": "Instagram Quote Baaws Text Content Creator Needed For Spiritual Account",
     "brief": "Looking for an Instagram Content Creator & Designer I'm looking for a creative and reliable freelancer who can manage the creation and posting of 3 Instagram posts per day. What I'm looking for: - Design 3 high-quality Instagram posts daily. - Research trending and viral content within the motivational, inspirational, and manifestation niche. - Identify content styles, topics, and formats that are currently performing well. - Create original, engaging, and shareable content based on research. - Maintain a consistent visual style and quality. - Schedule and publish posts regularly. A few important details: - The content will primarily be text/quote-based, not video or reels. - You should be c",
     "min": 16,
-    "max": 134,
+    "max": 135,
     "cur": "USD",
-    "bids": 30,
+    "bids": 31,
     "posted": "2026-12-06T13:06:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Instagram-Quote-Baaws-Text-Content",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a freelancer to design and post 3 quote-based Instagram posts daily for a spiritual/motivational account.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design three consistent quote posts a day for your spiritual account, researched against what's performing in the motivation and manifestation niche. Each one will share a unified visual style and a clear message. Would you like to see a sample set of three first?",
     "practice": {
      "q": "What does the client really need from you, based on the brief?",
      "options": [
@@ -959,7 +1021,11 @@
       "daily",
       "consistent"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design three consistent quote posts a day for your spiritual account, researched against what's performing in the motivation and manifestation niche. Each one will share a unified visual style and a clear message. Would you like to see a sample set of three first?",
+    "ai": true
    },
    {
     "id": "40848355",
@@ -968,7 +1034,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 138,
+    "bids": 139,
     "posted": "2026-12-03T09:54:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Overhaul",
@@ -1000,7 +1066,7 @@
     "title": "ASMR Camping Channel Social Media Management",
     "brief": "I run a ASMR-style solo-camping channel on YouTube, plus matching Instagram and Facebook pages. My top priority is to boost YouTube subscriber numbers and video views while also keeping the other platforms active and engaging. Here’s what I need help with day-to-day: • Turn my raw camping footage into engaging short-form clips (Reels, Shorts, Stories) that fit each platform’s specs. • Craft compelling titles, captions, and hashtag sets that highlight the relaxing ASMR angle of the content. • Monitor and reply to comments and direct messages so viewers feel heard and encouraged to subscribe. I already film and archive all trips, so you’ll always have fresh material. If you have experience gro",
     "min": 16,
-    "max": 134,
+    "max": 135,
     "cur": "USD",
     "bids": 25,
     "posted": "2026-12-02T18:12:03.000Z",
@@ -1104,7 +1170,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 63,
+    "bids": 64,
     "posted": "2026-11-30T14:27:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Facebook-Post-Designs",
@@ -1135,8 +1201,8 @@
     "id": "40842807",
     "title": "Design Two Engaging Social Media Posts",
     "brief": "Project Title: Social Media Post Design for [Your Brand/Business Name] (2 Posts) Project Description: We are looking for a creative freelancer to design 2 eye-catching social media posts for our [Instagram / Facebook / LinkedIn]. What You'll Do: Design 2 high-quality, engaging social media posts Create visuals that match our brand style, colors, and tone Write a short, catchy caption or headline for each post (if needed) Deliver files in the correct size for the platform (e.g., 1080x1080 px) Requirements: Proven experience in social media design Proficiency in Canva, Photoshop, Illustrator, or similar tools Strong sense of layout, typography, and color Ability to follow brand guidelines and ",
-    "min": 134,
-    "max": 403,
+    "min": 135,
+    "max": 404,
     "cur": "USD",
     "bids": 82,
     "posted": "2026-11-30T09:04:39.000Z",
