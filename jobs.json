@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 29
+    "got": 38
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 14
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 22
+    "got": 21
    },
    {
     "svc": "ig",
@@ -172,14 +172,14 @@
    ]
   },
   "reasons": {
-   "excluded": 177,
-   "off-topic": 840,
-   "not english": 22,
-   "too big": 11,
-   "kept": 42,
-   "old": 4,
-   "expert": 5,
-   "scam": 6
+   "kept": 51,
+   "excluded": 157,
+   "not english": 21,
+   "too big": 17,
+   "off-topic": 846,
+   "expert": 4,
+   "scam": 2,
+   "old": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 14,
-   "fail": 1,
-   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011Chn22jYUV83nSAufkEkFZ\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I can't assess this brief because it doesn't include the client's actual content: no business name, product, goal, platform, or target audience. Without those details",
-   "dropped": 13
+   "ok": 26,
+   "fail": 2,
+   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChoRwZ2roBMwjpocW4pbq\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I can't see the client's brief in your message. You've sent the instructions for the JSON format, but there's no actual job description, client request, or brief text",
+   "dropped": 16
   }
  },
- "updated": "2026-12-07T08:03:53.321Z",
+ "updated": "2026-12-08T01:57:34.830Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +237,182 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 15,
-  "cv": 4,
+  "wf": 19,
+  "cv": 6,
   "ig": 10
  },
  "services": {
   "wf": [
+   {
+    "id": "40855294",
+    "title": "Elegant Folded Cocktail Menu Design",
+    "brief": "I need an elegant, upscale folded printed cocktail menu designed urgently. The layout should present each cocktail clearly with its name, description, ingredients, and price while maintaining a polished, premium look. Please provide a print-ready final file, with an editable source file if available.",
+    "min": 33,
+    "max": 272,
+    "cur": "USD",
+    "bids": 168,
+    "posted": "2026-12-07T21:47:19.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Elegant-Folded-Cocktail-Menu-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an urgent, elegant folded cocktail menu with names, descriptions, ingredients and prices, print-ready plus editable source.",
+    "lesson": "wf4",
+    "skill": "Briefing the client before you design",
+    "pitch": "Hi, I can design your elegant folded cocktail menu with each drink's name, description, ingredients and price laid out clearly. I'll deliver a print-ready PDF plus an editable source file within your deadline. Could you send the cocktail list and the paper size you're printing on?",
+    "practice": {
+     "q": "Which deliverable does the client need first to make this job feasible given the urgency?",
+     "options": [
+      "A print-ready file only, no source",
+      "A quick Canva/Word draft in English first",
+      "A full brand identity and logo"
+     ],
+     "right": 1,
+     "why": "Urgent print jobs hinge on getting the layout right fast. Clarify what 'print-ready' and 'editable source' mean, confirm the cocktail list, and offer a quick draft so the client can approve before final export.",
+     "need": "I'll deliver a print-ready folded menu layout and an editable source file within your deadline.",
+     "keys": [
+      "folded",
+      "cocktail",
+      "print-ready"
+     ]
+    }
+   },
+   {
+    "id": "40854903",
+    "title": "Digital Corporate Furniture Catalogs",
+    "brief": "I need 5-6 professional digital catalogs for sharing online, covering our full corporate furniture range with clear product details. I will provide basic product information for each collection. You will need to create the required visuals and develop the catalog content and layout so each catalog is polished, consistent, and easy for potential clients to browse. The final deliverables should be shareable digital catalogs with a cohesive corporate design, well-presented furniture visuals, product names, specifications, and organized collection pages.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 30,
+    "posted": "2026-12-07T16:11:26.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/digital-design/Digital-Corporate-Furniture-Catalogs",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants 5-6 shareable digital catalogs of its corporate furniture range with consistent design, visuals, specs, and organized collection pages.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: pinning down exactly what they need",
+    "pitch": "I can build your 5-6 digital corporate furniture catalogs with a consistent layout, clear product specs, and organized collection pages that are easy to share on WhatsApp. I'll send you a sample page first so you can check the style before I finish the rest.",
+    "practice": {
+     "q": "What does the client REALLY need from these catalogs?",
+     "options": [
+      "Cheap printed flyers for street handouts",
+      "Consistent, browsable digital catalogs clients can scan easily",
+      "One single long video showcasing all furniture"
+     ],
+     "right": 1,
+     "why": "The brief asks for multiple shareable digital catalogs with a cohesive corporate look, clear specs, and easy browsing. Focus on consistency and clarity first, since that is what makes a catalog easy for potential clients to use.",
+     "need": "I'll build your 5-6 corporate furniture catalogs with a consistent, easy-to-browse layout.",
+     "keys": [
+      "corporate furniture",
+      "digital catalogs",
+      "consistent design"
+     ]
+    }
+   },
+   {
+    "id": "40854694",
+    "title": "Apparel Catalog Design",
+    "brief": "I need a comprehensive catalog to showcase our full apparel collection to customers. The catalog should be visually appealing and easy to navigate, highlighting the quality and variety of our products. Requirements: - Showcase full product collection - Provide detailed info for each item: photo, name, description, sizes, colors, price, item code - Deliver in both digital PDF format and print-ready files Ideal Skills and Experience: - Graphic design expertise, especially in catalog design - Experience with both digital and print formats - Strong attention to detail and ability to create visually appealing layouts - Experience in the apparel industry is a plus Looking forward to your creative ",
+    "min": 11,
+    "max": 43,
+    "cur": "USD",
+    "bids": 31,
+    "posted": "2026-12-07T13:32:40.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/catalog-design/Apparel-Catalog-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a full apparel catalog: photos, details, sizes, colors, prices, codes, as PDF and print-ready files.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: finding the real goal behind the request",
+    "pitch": "Hi, I'd like to help with your apparel catalog. I'll lay out your full collection with clear photos, sizes, colors, prices and item codes so customers can find what they want fast. You'll get a PDF plus print-ready files. Would you like to share a few product photos to start?",
+    "practice": {
+     "q": "Beyond a list of products, what does the client really need the catalog to do for their customers?",
+     "options": [
+      "Just list every product in order",
+      "Make it easy to browse and choose items to buy",
+      "Make the pages look as fancy as possible"
+     ],
+     "right": 1,
+     "why": "A catalog is a shopping tool. Clear navigation, consistent product info, and quick scanning matter more than decoration. Organize by category and make prices and codes easy to find.",
+     "need": "I'll design a clean, easy-to-browse catalog for your full apparel range, in both PDF and print-ready files.",
+     "keys": [
+      "full apparel",
+      "print-ready",
+      "pdf"
+     ]
+    }
+   },
+   {
+    "id": "40854558",
+    "title": "Event Services Poster Design",
+    "brief": "I need a professional, eye-catching poster designed for an event or exhibition. The poster should promote our Business or professional services clearly and help us stand out to event attendees. Please create a polished layout with strong visual hierarchy, engaging graphics, and space for our branding and event-specific details. The final design should be suitable for print and provided in an editable source format along with a high-resolution print-ready file.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 77,
+    "posted": "2026-12-07T11:54:01.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/branding/Event-Services-Poster-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an eye-catching, print-ready event poster promoting their services with clear branding and event details.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw your brief for an event poster promoting your services. I'll design a bold, clear layout with strong hierarchy, your branding, and event details, delivered as an editable file plus a print-ready high-resolution version. Would you like me to send a quick concept sketch first?",
+    "practice": {
+     "q": "What does the client REALLY need the poster to achieve at the event?",
+     "options": [
+      "Look pretty so people like the design",
+      "Make attendees notice and remember the services fast",
+      "Fill the space with as much text as possible"
+     ],
+     "right": 1,
+     "why": "Event posters compete with everything around them. Focus on making the service and offer grab attention in seconds, then support it with branding and details.",
+     "need": "I'll design a bold, print-ready poster that makes your services stand out to attendees fast.",
+     "keys": [
+      "event",
+      "services",
+      "print"
+     ]
+    }
+   },
+   {
+    "id": "40854529",
+    "title": "Product Catalogue Design",
+    "brief": "I need a professionally designed product catalogue that presents our offerings clearly and attractively. The layout should be visually engaging, easy to navigate, and suitable for sharing digitally or preparing for print. Please create a polished catalogue design with consistent typography, branding, product sections, and space for product images, descriptions, and key details. The final deliverable should be provided in print-ready PDF format along with the editable source file.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 65,
+    "posted": "2026-12-07T11:34:27.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Product-Catalogue-Design-40854529",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a polished, print-ready product catalogue PDF plus editable source file, with consistent branding and clear product sections.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: reading what they really need",
+    "pitch": "Hi, I'd love to design your product catalogue. I'll create a clean, consistent layout with clear product sections, space for images and details, and a print-ready PDF plus the editable source file. Would you like to share your logo and product list so I can start?",
+    "practice": {
+     "q": "What does the client REALLY need from this catalogue beyond looking pretty?",
+     "options": [
+      "Just a nice-looking cover page",
+      "Products presented clearly and easy to navigate",
+      "The fastest possible turnaround on the file"
+     ],
+     "right": 1,
+     "why": "The brief stresses clarity and navigation, not decoration alone. A catalogue succeeds when a reader can find and understand each product quickly. Lead with that goal in every layout choice.",
+     "need": "I'll design a clear, branded catalogue with easy navigation, ready for print and digital sharing.",
+     "keys": [
+      "catalogue",
+      "print-ready",
+      "navigate"
+     ]
+    }
+   },
    {
     "id": "40853239",
     "title": "Desain Poster Edukasi Publik",
@@ -250,7 +420,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 18,
+    "bids": 19,
     "posted": "2026-12-06T16:26:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
@@ -284,16 +454,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 92,
+    "bids": 99,
     "posted": "2026-12-06T07:17:58.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a dark, theatrical poster for an indie sci-fi drama; $50 fixed, needs cinematic style, typography and photo manipulation.",
-    "lesson": "wf4",
-    "skill": "Reading the brief for the real visual goal",
-    "pitch": "Hi, I read your brief for the sci-fi drama poster and I can create a dark, cinematic key art with strong typography and moody photo edits within your $50 budget. I'd deliver a print-ready layout with two revision rounds. Would you like to see a quick sample concept first?",
     "practice": {
      "q": "Which part of this brief matters most to the client, given the $50 fixed budget?",
      "options": [
@@ -309,7 +475,11 @@
       "typography",
       "poster"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Reading the brief for the real visual goal",
+    "pitch": "Hi, I read your brief for the sci-fi drama poster and I can create a dark, cinematic key art with strong typography and moody photo edits within your $50 budget. I'd deliver a print-ready layout with two revision rounds. Would you like to see a quick sample concept first?",
+    "ai": true
    },
    {
     "id": "40850258",
@@ -318,7 +488,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 74,
+    "bids": 77,
     "posted": "2026-12-04T12:12:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Business-Service-Promotional-Flyer",
@@ -386,7 +556,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 59,
+    "bids": 60,
     "posted": "2026-12-03T10:04:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design",
@@ -420,7 +590,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 56,
+    "bids": 55,
     "posted": "2026-12-03T08:51:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Door-Cabinet-Hardware-Catalog",
@@ -454,7 +624,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 99,
+    "bids": 100,
     "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
@@ -488,7 +658,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 169,
+    "bids": 170,
     "posted": "2026-12-03T06:27:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
@@ -522,7 +692,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 125,
+    "bids": 130,
     "posted": "2026-12-02T13:25:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
@@ -556,7 +726,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 107,
+    "bids": 110,
     "posted": "2026-12-02T13:23:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
@@ -590,7 +760,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-02T10:28:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg",
@@ -692,7 +862,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 61,
+    "bids": 62,
     "posted": "2026-12-01T02:22:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Ancient-Temple-Poster-Design",
@@ -718,43 +888,77 @@
     "skill": "Designing a print-ready composite that feels cohesive",
     "pitch": "I can create this temple poster for you, with the portrait cleanly separated and blended into the stone scene, warm golden light accents, and a print-ready file at full size. Would you like to send the portrait and any text you want included?",
     "ai": true
-   },
-   {
-    "id": "40843463",
-    "title": "Just Listed Postcard Design",
-    "brief": "I need a crisp, modern postcard that spotlights a newly listed property and drives immediate interest. The front should showcase striking photos and a concise list of key features; the reverse will carry the price, full address, and my contact information laid out clearly for quick reference. Print-ready artwork (CMYK, 300 dpi, with bleed) in both PDF and an editable source file is the final deliverable. If you have a preferred standard postcard size, just let me know in your proposal—otherwise I’m happy to follow your recommendation. Clean lines, balanced white space, and easy-to-read typography are essential; please avoid ornate or overly bold treatments. I’ll supply high-resolution images",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 159,
-    "posted": "2026-11-30T16:49:21.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Just-Listed-Postcard-Design",
-    "beginner": true,
-    "summary": "Client wants a crisp print-ready postcard for a newly listed property: photos and key features on front, price, address and contact on back.",
-    "practice": {
-     "q": "What must the postcard's front and back each accomplish for this client?",
-     "options": [
-      "Front sells the look; back holds price and contact",
-      "Front holds price; back shows the photos",
-      "Both sides should show equal amounts of text"
-     ],
-     "right": 0,
-     "why": "Good work. The front is for striking photos and a few key features that stop people. The back is for the facts they act on: price, address, and your number. Keep both sides clean with plenty of white space.",
-     "need": "I'll deliver a clean, print-ready postcard with photos and features on the front and price and contact on the back.",
-     "keys": [
-      "postcard",
-      "print-ready",
-      "contact"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Splitting front and back so each side has one job",
-    "pitch": "I can design your Just Listed postcard with the photos and key features on the front and the price, address and your contact clearly on the back. I'll deliver print-ready CMYK files with bleed, as both PDF and editable source, in clean modern type with plenty of white space.",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40854912",
+    "title": "Simple Data Entry Cover Letter",
+    "brief": "I need a simple and friendly job application cover letter for a data entry job. Please use my background naturally: I am Shaik Sarfaraj from Telangana, India, currently pursuing B.Com 1st Year after completing Intermediate (12th). I have strong computer knowledge and Advanced Excel skills, including Pivot Tables, VLOOKUP, data cleaning, and dashboards. The letter should highlight that I am hardworking, honest, a quick learner, and eager to gain practical experience, improve my skills, and take on new challenges. It should be clear, professional, and ready to submit to employers.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 22,
+    "posted": "2026-12-07T16:21:12.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a simple, friendly, professional cover letter for a data entry job, using Shaik's B.Com background and Excel skills.",
+    "lesson": "cv3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd be glad to help with your data entry cover letter. I'll write a short, professional letter that highlights your Excel skills, including Pivot Tables and VLOOKUP, plus your honesty and quick learning. Would you like it in a formal or friendly tone?",
+    "practice": {
+     "q": "What does the client REALLY need: a long career-story letter, or a short, clear letter that proves the candidate can handle data entry?",
+     "options": [
+      "A long letter listing every skill",
+      "A short, clear letter showing Excel skills and reliability",
+      "A casual letter with no structure"
+     ],
+     "right": 1,
+     "why": "Good call. Employers reading data entry applications want to see clarity and accuracy fast. Keep it short, name your Excel skills, and show honesty and eagerness to learn.",
+     "need": "I'll write a short, professional cover letter that highlights your Excel skills and eagerness to learn.",
+     "keys": [
+      "excel",
+      "cover letter",
+      "data entry"
+     ]
+    }
+   },
+   {
+    "id": "40854445",
+    "title": "Microsoft Word Resume Fix",
+    "brief": "I need help fixing my resume/CV in Microsoft Word. The document needs adjustments in the following areas: - Layout, spacing, fonts, or page numbering - Tables, images, headers, or formatting Ideal skills and experience: - Proficiency in Microsoft Word - Experience in resume/CV formatting and layout - Attention to detail and strong design sense",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 81,
+    "posted": "2026-12-07T10:29:58.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/microsoft-word/Microsoft-Word-Resume-Fix",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants their Word resume fixed: layout, spacing, fonts, page numbers, plus tables, images, headers and formatting.",
+    "lesson": "cv3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can clean up your Word resume so it looks professional. I'll fix the layout, spacing, fonts, headers and page numbers, and make the tables and images sit neatly. Would you like me to start with a quick look at the file?",
+    "practice": {
+     "q": "What does the client actually need delivered?",
+     "options": [
+      "A full rewrite of the resume's content",
+      "A cleaner, consistent Word layout and formatting",
+      "Design a new logo and colour scheme"
+     ],
+     "right": 1,
+     "why": "The brief is about fixing the document's formatting, not rewriting content. Read for the layout problems they listed, and keep the wording as it is.",
+     "need": "I'll fix your Word CV's layout, spacing, fonts and headers so it looks clean.",
+     "keys": [
+      "layout",
+      "spacing",
+      "formatting"
+     ]
+    }
+   },
    {
     "id": "40853179",
     "title": "Update Resume for Estate Planning Paralegal",
@@ -762,7 +966,7 @@
     "min": 100,
     "max": 200,
     "cur": "USD",
-    "bids": 38,
+    "bids": 44,
     "posted": "2026-12-06T15:40:30.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning",
@@ -895,38 +1099,137 @@
   ],
   "ig": [
    {
-    "id": "40853375",
-    "title": "Instagram Photo Editing",
-    "brief": "I'm looking for a skilled photo editor to enhance my Instagram photos for posts. Requirements: - Edit photos for Instagram posts - Style: Natural and clean - Adjustments needed: - Lighting and colors - Skin and small blemishes - Cropping and straightening Ideal Skills and Experience: - Proficiency in photo editing software (e.g., Adobe Lightroom, Photoshop) - Strong eye for natural aesthetics - Experience with Instagram content is a plus - Attention to detail and ability to meet deadlines",
-    "min": 22,
-    "max": 54,
+    "id": "40855391",
+    "title": "Build Brand Trust Through Social Content",
+    "brief": "I need engaging social media content that builds trust and awareness for my brand across Instagram and Facebook. The content should reflect my brand through a balanced mix of: - Educational tips and helpful posts - Behind-the-scenes and brand story posts - Customer stories and testimonials Please create content that feels authentic, consistent, and suited to each platform’s audience and format.",
+    "min": 135,
+    "max": 404,
     "cur": "USD",
-    "bids": 27,
-    "posted": "2026-12-06T18:34:21.000Z",
+    "bids": 18,
+    "posted": "2026-12-07T23:23:10.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/image-processing/Instagram-Photo-Editing",
-    "beginner": true,
-    "summary": "Client wants Instagram photos edited in a natural, clean style: lighting, colors, skin blemishes, cropping and straightening.",
+    "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants Instagram and Facebook content mixing tips, behind-the-scenes brand stories, and customer testimonials to build trust.",
+    "lesson": "ig5",
+    "skill": "Building trust with a balanced content mix",
+    "pitch": "I can build a consistent Instagram and Facebook plan that mixes helpful tips, behind-the-scenes brand stories, and customer testimonials. Each post will suit its platform's format and feel authentic to your brand. Would you like to see a sample week of posts?",
     "practice": {
-     "q": "What does the client REALLY need from these edits?",
+     "q": "What does the client REALLY need from this content mix?",
      "options": [
-      "Heavy filters that make every photo look dramatic",
-      "Natural-looking photos with clean lighting and colors",
-      "New photos shot from scratch for the feed"
+      "Flashy ads pushing hard sales every day",
+      "A balanced, consistent mix that builds trust over time",
+      "Only product photos with prices listed"
      ],
      "right": 1,
-     "why": "The brief says natural and clean, so the win is subtle correction, not heavy styling. Keep skin looking real and fix only what distracts. Consistency across the feed matters more than any single dramatic edit.",
-     "need": "I'll deliver clean, natural Instagram edits: balanced light, true colors, and smooth blemishes.",
+     "why": "Trust comes from variety and consistency. Mixing helpful tips, honest brand stories, and real customer voices works better than constant selling. Match the tone and format to each platform.",
+     "need": "I'll create a balanced mix of tips, brand stories, and testimonials for your Instagram and Facebook.",
      "keys": [
-      "natural",
-      "clean",
-      "instagram"
+      "trust",
+      "consistent",
+      "testimonials"
+     ]
+    }
+   },
+   {
+    "id": "40854698",
+    "title": "Social Media Marketing Graphics",
+    "brief": "I need creative social media or marketing graphics that are visually appealing, on-brand, and ready to use across relevant digital platforms. Please create polished designs with clear messaging, strong visual hierarchy, and suitable dimensions for social media use. I will provide the content, branding details, and any references needed to guide the creative direction.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 63,
+    "posted": "2026-12-07T13:33:27.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/visual-design/Social-Media-Marketing-Graphics",
+    "beginner": false,
+    "summary": "Needs creative social media or marketing graphics that are visually appealing, on-brand, and ready to use across…",
+    "practice": {
+     "q": "What should your pitch mention first?",
+     "options": [
+      "Your lowest price",
+      "Your follower count",
+      "Their business and what they post"
+     ],
+     "right": 2,
+     "why": "They want posts that fit their business. Mention it by name in your first line.",
+     "need": "I'll make posts that look like your brand and get noticed.",
+     "keys": [
+      "social",
+      "media"
      ]
     },
-    "lesson": "ig5",
+    "lesson": "ig4",
+    "skill": ""
+   },
+   {
+    "id": "40854348",
+    "title": "Social Media Business Advertisement",
+    "brief": "I need an engaging advertisement for a food, retail, or beauty business that will help make more people aware of the brand. The final design will be used for social media posts or ads, so it should be visually appealing, clear, and suitable for the relevant platform formats. Please create a polished, attention-grabbing ad that communicates the business identity effectively and is ready for social media use.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 55,
+    "posted": "2026-12-07T09:09:36.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/advertisement-design/Social-Media-Business-Advertisement",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an eye-catching social media ad for a food, retail, or beauty brand to raise awareness, ready for posts or ads.",
+    "lesson": "ig2",
     "skill": "Making the offer impossible to miss",
-    "pitch": "Hi! Natural, clean edits are exactly what makes Instagram feel authentic, and I can deliver that. I'll balance your lighting and colors, soften small blemishes while keeping skin looking real, and crop and straighten every post for a consistent feed. Would you like to send a sample batch first?",
-    "ai": true
+    "pitch": "Hi, I saw you need an eye-catching ad for your brand. I'll design a bold, clean post sized for Instagram feed and stories that shows your identity at a glance. Would you like to share your logo, colours, and the product you want to feature?",
+    "practice": {
+     "q": "What does the client REALLY need from this ad?",
+     "options": [
+      "A pretty image with no clear message",
+      "A clear, attention-grabbing ad that shows the brand identity",
+      "A long video campaign with a full strategy"
+     ],
+     "right": 1,
+     "why": "Good work here is not just pretty. The ad must grab attention fast, show who the brand is, and fit the platform format. Pretty alone won't move people to notice the shop.",
+     "need": "I'll make a bold, on-brand ad sized for your Instagram feed and stories.",
+     "keys": [
+      "social",
+      "media",
+      "brand"
+     ]
+    }
+   },
+   {
+    "id": "40854249",
+    "title": "Monthly Social Media Post Designer Needed",
+    "brief": "Hi! I'm looking for a creative graphic designer to design 10 social media posts every month (Instagram/Facebook) on an ongoing basis. What you'll do: • Design 10 static posts per month (1080×1080 or 1080×1350) • Follow my brand colors, fonts, and style • Deliver clean, eye-catching, ready-to-post designs • Make 1–2 rounds of minor revisions per post What I need from you: • Strong sense of layout, typography, and color • Experience with Canva, Photoshop, Illustrator, or Figma • Turnaround: I'll send content for posts in small batches through the month. Each post should be delivered within 2 days of receiving the content. Minor revisions within 1 day. • Good communication and reliability What ",
+    "min": 16,
+    "max": 27,
+    "cur": "USD",
+    "bids": 55,
+    "posted": "2026-12-07T08:10:55.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Monthly-Social-Media-Post-Designer",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants 10 branded Instagram/Facebook static posts monthly, delivered in 2 days each with 1-2 minor revisions.",
+    "lesson": "ig5",
+    "skill": "Delivering on-brand posts reliably on a set schedule",
+    "pitch": "Hi! I'd love to design your 10 monthly Instagram and Facebook posts, sized 1080×1080 or 1080×1350 and matched to your brand colors and fonts. Each one will be clean, ready to post, and delivered within 2 days, with minor revisions done within a day.",
+    "practice": {
+     "q": "What does this client REALLY need from a designer beyond pretty graphics?",
+     "options": [
+      "Posts that follow their brand and are ready to publish",
+      "Full social media strategy and posting schedule",
+      "Video content filmed on location each month"
+     ],
+     "right": 0,
+     "why": "They asked for clean, on-brand, ready-to-post designs on a steady schedule. Strategy and video are outside this brief. Reliable delivery and brand consistency win repeat work.",
+     "need": "I'll design your 10 monthly posts on brand, ready to post, within 2 days.",
+     "keys": [
+      "brand",
+      "monthly",
+      "ready-to-post"
+     ]
+    }
    },
    {
     "id": "40853220",
@@ -935,7 +1238,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 49,
+    "bids": 53,
     "posted": "2026-12-06T16:24:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Social-Media-Ads-That-Convert",
@@ -969,7 +1272,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 48,
+    "bids": 52,
     "posted": "2026-12-06T15:44:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Posts-Ads",
@@ -992,40 +1295,6 @@
     },
     "lesson": "ig5",
     "skill": ""
-   },
-   {
-    "id": "40853025",
-    "title": "Instagram Quote Baaws Text Content Creator Needed For Spiritual Account",
-    "brief": "Looking for an Instagram Content Creator & Designer I'm looking for a creative and reliable freelancer who can manage the creation and posting of 3 Instagram posts per day. What I'm looking for: - Design 3 high-quality Instagram posts daily. - Research trending and viral content within the motivational, inspirational, and manifestation niche. - Identify content styles, topics, and formats that are currently performing well. - Create original, engaging, and shareable content based on research. - Maintain a consistent visual style and quality. - Schedule and publish posts regularly. A few important details: - The content will primarily be text/quote-based, not video or reels. - You should be c",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 31,
-    "posted": "2026-12-06T13:06:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Instagram-Quote-Baaws-Text-Content",
-    "beginner": false,
-    "summary": "Client wants a freelancer to design and post 3 quote-based Instagram posts daily for a spiritual/motivational account.",
-    "practice": {
-     "q": "What does the client really need from you, based on the brief?",
-     "options": [
-      "Long videos and reels filmed daily",
-      "3 designed quote posts a day, on-trend and consistent",
-      "Running paid ads and building the sales funnel"
-     ],
-     "right": 1,
-     "why": "The brief is clear: text/quote-based posts, three a day, trend-researched and visually consistent. Videos, ads, and strategy are outside the job. Read the brief for the deliverable, not the niche buzzwords.",
-     "need": "I'll design 3 consistent, trend-aware quote posts daily for your spiritual account.",
-     "keys": [
-      "quote",
-      "daily",
-      "consistent"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design three consistent quote posts a day for your spiritual account, researched against what's performing in the motivation and manifestation niche. Each one will share a unified visual style and a clear message. Would you like to see a sample set of three first?",
-    "ai": true
    },
    {
     "id": "40848355",
@@ -1102,7 +1371,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 152,
+    "bids": 153,
     "posted": "2026-12-02T14:34:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Design-Meta-Creatives-All-Placement",
@@ -1161,74 +1430,6 @@
     "lesson": "ig2",
     "skill": "Keeping the goal of reach and growth in focus",
     "pitch": "Hi, I'd love to help grow your reach across Instagram, Facebook, and TikTok. I'll build a consistent posting schedule with short videos, photos, and stories, plus on-brand captions that start conversations. Would you like me to send a sample week of content first?",
-    "ai": true
-   },
-   {
-    "id": "40843248",
-    "title": "Eye-Catching Facebook Post Designs",
-    "brief": "Project Title: Social Media Post Design for my self (5 Posts) Project Description: We are looking for a creative freelancer to design 2 eye-catching social media posts for our [ Facebook ]. What You'll Do: Design 6 high-quality, engaging social media posts Create visuals that match our brand style, colors, and tone Write a short, catchy caption or headline for each post (if needed) Deliver files in the correct size for the platform (1080x1350 px) Requirements: Proven experience in social media design Proficiency in Canva, Photoshop, Illustrator, or similar tools Strong sense of layout, typography, and color Ability to follow brand guidelines and instructions Good communication and timely del",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 64,
-    "posted": "2026-11-30T14:27:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Facebook-Post-Designs",
-    "beginner": true,
-    "summary": "Client wants 6 eye-catching Facebook post designs at 1080x1350 px, matching their brand, with short captions.",
-    "practice": {
-     "q": "What does the client really need from these designs?",
-     "options": [
-      "Just pretty images with no captions",
-      "On-brand visuals in the exact size, with short catchy captions",
-      "A full social media strategy and ad campaign"
-     ],
-     "right": 1,
-     "why": "The brief asks for on-brand visuals in the right size plus short captions. Pretty alone misses the brand match and the copy, and strategy is outside this job.",
-     "need": "I'll design 6 on-brand Facebook posts at 1080x1350 px with catchy captions.",
-     "keys": [
-      "brand",
-      "caption",
-      "1080x1350"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Matching the brand, not just making it pretty",
-    "pitch": "Hi, I saw you need 6 Facebook post designs at 1080x1350 px. I'll match your brand colours and tone, and add a short catchy caption to each one. Would you like me to send a sample post first?",
-    "ai": true
-   },
-   {
-    "id": "40842807",
-    "title": "Design Two Engaging Social Media Posts",
-    "brief": "Project Title: Social Media Post Design for [Your Brand/Business Name] (2 Posts) Project Description: We are looking for a creative freelancer to design 2 eye-catching social media posts for our [Instagram / Facebook / LinkedIn]. What You'll Do: Design 2 high-quality, engaging social media posts Create visuals that match our brand style, colors, and tone Write a short, catchy caption or headline for each post (if needed) Deliver files in the correct size for the platform (e.g., 1080x1080 px) Requirements: Proven experience in social media design Proficiency in Canva, Photoshop, Illustrator, or similar tools Strong sense of layout, typography, and color Ability to follow brand guidelines and ",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 82,
-    "posted": "2026-11-30T09:04:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Engaging-Social-Media",
-    "beginner": false,
-    "summary": "Client wants 2 eye-catching Instagram/Facebook/LinkedIn post designs matching their brand, sized correctly, with short captions.",
-    "practice": {
-     "q": "The brief lists 'Proven experience' as a requirement. What should a beginner do with that line?",
-     "options": [
-      "Skip the job since they lack experience",
-      "Show a portfolio of practice designs and be honest",
-      "Invent a few past client projects to look qualified"
-     ],
-     "right": 1,
-     "why": "Clients mostly want to see the work, not a CV. Build a small set of practice posts in Canva, then show them openly. Fake experience will get you caught fast.",
-     "need": "I'll design both posts in your brand colours at the exact platform size, with short captions.",
-     "keys": [
-      "brand",
-      "posts",
-      "captions"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Matching visuals to a brand and platform size",
-    "pitch": "Hi, I'd love to design your 2 social posts. I'll match your brand colours and tone, deliver each at the correct platform size, and write a short caption for each. Which platform are you posting to first?",
     "ai": true
    }
   ]
