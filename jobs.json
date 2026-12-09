@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 41
+    "got": 40
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 13
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 22
+    "got": 21
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 19
+    "got": 14
    },
    {
     "svc": "ig",
@@ -172,14 +172,14 @@
    ]
   },
   "reasons": {
-   "off-topic": 867,
-   "excluded": 144,
+   "excluded": 181,
+   "off-topic": 818,
    "kept": 51,
+   "scam": 6,
+   "too big": 15,
    "not english": 19,
-   "too big": 14,
-   "expert": 4,
-   "scam": 2,
-   "old": 2
+   "old": 2,
+   "expert": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 21,
+   "ok": 20,
    "fail": 1,
-   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChpiqbewBpjZ1YbEM79sL\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I need the client's brief to fill this in. Your message contains only the template and no specific request, so there's no job to assess yet.\\n\\nPlease paste the clien",
-   "dropped": 14
+   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011Chr4LcamjZ4P3DbG1XGdQ\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I need the client's actual brief to fill this in. The message above contains only the job template and the instructions, with no specific request from a client. Could",
+   "dropped": 15
   }
  },
- "updated": "2026-12-08T18:19:58.616Z",
+ "updated": "2026-12-09T11:16:22.994Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +237,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 20,
-  "cv": 5,
-  "ig": 12
+  "wf": 18,
+  "cv": 4,
+  "ig": 14
  },
  "services": {
   "wf": [
+   {
+    "id": "40857869",
+    "title": "Complete Print Marketing Design Package",
+    "brief": "Need graphic designer for pamphletes softcopy in any software and in vistaprint.in you will create visiting cards, browsers, Standy. Kindly bid for complete work after reading. No negotiations in the chat",
+    "min": 11,
+    "max": 22,
+    "cur": "USD",
+    "bids": 30,
+    "posted": "2026-12-09T08:43:38.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Complete-Print-Marketing-Design-Package",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a complete print package: flyer softcopy, visiting cards, brochures and standees, sized for Vistaprint.",
+    "lesson": "wf4",
+    "skill": "Briefing the client before you design",
+    "pitch": "I can design your complete print package: flyers, visiting cards, brochures and standees, all sized and formatted to upload straight to Vistaprint. I'll send editable softcopies and print-ready PDFs with bleed. Which colours and logo files do you have?",
+    "practice": {
+     "q": "What does the client REALLY need before designing anything?",
+     "options": [
+      "Just one flyer in any software",
+      "Print-ready files matching Vistaprint's sizes and specs",
+      "A marketing strategy for their business"
+     ],
+     "right": 1,
+     "why": "The brief names Vistaprint, so the files must be print-ready at the right sizes with bleed and correct formats. Check specs first, then design. Asking which sizes they need is a good start.",
+     "need": "I'll deliver print-ready flyers, cards, brochures and standees sized for Vistaprint.",
+     "keys": [
+      "vistaprint",
+      "print-ready",
+      "complete package"
+     ]
+    }
+   },
    {
     "id": "40856641",
     "title": "Elegant Digital Café Menu Design",
@@ -250,16 +284,12 @@
     "min": 9,
     "max": 33,
     "cur": "USD",
-    "bids": 117,
+    "bids": 147,
     "posted": "2026-12-08T15:19:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Digital-Caf-Menu-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants an elegant, mobile-friendly digital café menu as a shareable PDF plus editable source file.",
-    "lesson": "wf4",
-    "skill": "Briefing the client before you design",
-    "pitch": "Hi, I can design your café menu so it reads clearly on a phone, with sections for dishes, short descriptions and prices. You'll get a share-ready PDF plus the editable source file so you can update prices yourself. Would you like to see a sample layout first?",
     "practice": {
      "q": "What does the client most need from this menu design?",
      "options": [
@@ -275,25 +305,25 @@
       "menu",
       "editable"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client before you design",
+    "pitch": "Hi, I can design your café menu so it reads clearly on a phone, with sections for dishes, short descriptions and prices. You'll get a share-ready PDF plus the editable source file so you can update prices yourself. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40856414",
     "title": "DL Flyer for Blue Mountains Tours",
     "brief": "I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains tours. The design should make it easy to compare each tour, clearly showing: - Price, length and main stops - Included activities, meals and transport - Whether each option is best for families, couples or solo travellers Please create a polished, travel-focused layout that highlights the differences between the tours while keeping the booking process prominent. The main call to action should encourage people to scan a QR code to book online.",
     "min": 20,
-    "max": 164,
+    "max": 165,
     "cur": "USD",
-    "bids": 176,
+    "bids": 207,
     "posted": "2026-12-08T12:24:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a DL flyer comparing three Sydney to Blue Mountains tours, with a QR code call to action for booking.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your DL flyer for the Blue Mountains tours. I'll lay out price, length, stops and inclusions side by side so families, couples and solo travellers can compare quickly, with a bold QR code as the main call to action. Would you like to see a sample layout first?",
     "practice": {
      "q": "What must the flyer make easy for readers to do?",
      "options": [
@@ -309,7 +339,11 @@
       "three tours",
       "qr code"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your DL flyer for the Blue Mountains tours. I'll lay out price, length, stops and inclusions side by side so families, couples and solo travellers can compare quickly, with a bold QR code as the main call to action. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40856137",
@@ -318,16 +352,12 @@
     "min": 6,
     "max": 22,
     "cur": "USD",
-    "bids": 56,
+    "bids": 61,
     "posted": "2026-12-08T09:03:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Create-Professional-Flyer-Poster",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants an eye-catching, print-ready flyer or poster with clear message, strong typography, balanced colors, plus editable source file.",
-    "lesson": "wf4",
-    "skill": "Turning a brief into a clear, print-ready design",
-    "pitch": "Hello, I read your brief for a print-ready flyer and I can deliver a clean layout with strong typography, balanced colors, and a high-resolution PDF plus the editable source file. Could you share your message, branding, and any images you want included?",
     "practice": {
      "q": "What does the client REALLY need from this flyer?",
      "options": [
@@ -343,40 +373,10 @@
       "editable source",
       "strong typography"
      ]
-    }
-   },
-   {
-    "id": "40855294",
-    "title": "Elegant Folded Cocktail Menu Design",
-    "brief": "I need an elegant, upscale folded printed cocktail menu designed urgently. The layout should present each cocktail clearly with its name, description, ingredients, and price while maintaining a polished, premium look. Please provide a print-ready final file, with an editable source file if available.",
-    "min": 33,
-    "max": 272,
-    "cur": "USD",
-    "bids": 208,
-    "posted": "2026-12-07T21:47:19.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Elegant-Folded-Cocktail-Menu-Design",
-    "beginner": false,
-    "summary": "Client wants an urgent, elegant folded cocktail menu with names, descriptions, ingredients and prices, print-ready plus editable source.",
-    "practice": {
-     "q": "Which deliverable does the client need first to make this job feasible given the urgency?",
-     "options": [
-      "A print-ready file only, no source",
-      "A quick Canva/Word draft in English first",
-      "A full brand identity and logo"
-     ],
-     "right": 1,
-     "why": "Urgent print jobs hinge on getting the layout right fast. Clarify what 'print-ready' and 'editable source' mean, confirm the cocktail list, and offer a quick draft so the client can approve before final export.",
-     "need": "I'll deliver a print-ready folded menu layout and an editable source file within your deadline.",
-     "keys": [
-      "folded",
-      "cocktail",
-      "print-ready"
-     ]
     },
     "lesson": "wf4",
-    "skill": "Briefing the client before you design",
-    "pitch": "Hi, I can design your elegant folded cocktail menu with each drink's name, description, ingredients and price laid out clearly. I'll deliver a print-ready PDF plus an editable source file within your deadline. Could you send the cocktail list and the paper size you're printing on?",
+    "skill": "Turning a brief into a clear, print-ready design",
+    "pitch": "Hello, I read your brief for a print-ready flyer and I can deliver a clean layout with strong typography, balanced colors, and a high-resolution PDF plus the editable source file. Could you share your message, branding, and any images you want included?",
     "ai": true
    },
    {
@@ -454,7 +454,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-07T11:54:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Event-Services-Poster-Design",
@@ -488,7 +488,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 66,
+    "bids": 67,
     "posted": "2026-12-07T11:34:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Product-Catalogue-Design-40854529",
@@ -522,7 +522,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 21,
+    "bids": 22,
     "posted": "2026-12-06T16:26:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
@@ -726,7 +726,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 101,
+    "bids": 102,
     "posted": "2026-12-03T07:04:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
@@ -760,7 +760,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 169,
+    "bids": 168,
     "posted": "2026-12-03T06:27:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
@@ -794,7 +794,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 134,
+    "bids": 135,
     "posted": "2026-12-02T13:25:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
@@ -854,77 +854,43 @@
     "skill": "Turning a client's brief into a clear poster layout",
     "pitch": "Hi, I can design your Buy One Drink Get One Free coffee poster in warm beige and brown tones. I'll make the promotion title, prices, dates, and social handles easy to read, with clear space for your logo and product photo. Would you like me to send a rough layout first?",
     "ai": true
-   },
-   {
-    "id": "40846576",
-    "title": "Product Advertising Brochure Designg",
-    "brief": "I have a product line ready to hit the market and I need a striking brochure (or flyer/poster—whichever suits the concept best) that instantly communicates why customers should care. The goal is to advertise the product or service clearly, persuasively, and with a look that feels fresh yet professional. I’ll supply the copy, brand colors, and any reference images you might need. From you I’m looking for creative direction, layout, typography, and image treatment that elevate the material. Please keep scalability in mind—I may want to adapt the final artwork for social media later. Deliverables: • Print-ready PDF at 300 dpi with bleed and crop marks • Editable source file (AI, PSD, or InDesig",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 49,
-    "posted": "2026-12-02T10:28:42.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-illustrator/Product-Advertising-Brochure-Designg",
-    "beginner": true,
-    "summary": "Client needs a striking print brochure/flyer for a new product line, with copy, colors, and images supplied, scalable for social media.",
-    "practice": {
-     "q": "What does the client REALLY need from this job, beyond just making it look pretty?",
-     "options": [
-      "Pretty artwork with no clear message",
-      "A clear, persuasive piece that makes customers care fast",
-      "Video ads for social media platforms"
-     ],
-     "right": 1,
-     "why": "The brief asks for a piece that instantly tells customers why to care. Look nice matters, but the design has to make the product's value obvious at a glance. Start by asking what the single key message is.",
-     "need": "I'll create a clear, eye-catching brochure that makes your product's value instantly obvious.",
-     "keys": [
-      "product",
-      "customers",
-      "scalable"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client",
-    "pitch": "Hi, I'd love to help launch your product line. I'll deliver a print-ready 300 dpi PDF with bleed and crop marks, plus an editable source file you can adapt for social media. Could you share your brand colors and the key message you want customers to remember?",
-    "ai": true
-   },
-   {
-    "id": "40846540",
-    "title": "Poster Role Player",
-    "brief": "I’m looking for someone who can take full ownership of my Instagram feed—everything from planning the image concepts to writing captions and hitting “publish” on schedule. Your focus will be on crafting original, eye-catching posts that fit my brand’s look and tone. Here’s what I need from you: • Develop a simple content calendar so we both know what’s coming up. • Design or source high-quality visuals, then pair them with concise, engaging captions and relevant hashtags. • Post consistently at the agreed-upon times, tagging the correct accounts and locations when needed. • Track basic performance metrics (likes, comments, reach) and let me know what’s working so we can refine the approach. ",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 58,
-    "posted": "2026-12-02T09:45:10.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Poster-Role-Player",
-    "beginner": true,
-    "summary": "Client wants full ownership of their Instagram: content calendar, visuals, captions, scheduled posting, and basic performance tracking.",
-    "practice": {
-     "q": "What does the client REALLY need from you beyond just making pretty posts?",
-     "options": [
-      "Posts that look good but stay random",
-      "A consistent, on-brand feed that gets results",
-      "Only captions, with someone else doing visuals"
-     ],
-     "right": 1,
-     "why": "Good work here means a steady, recognizable feed on schedule, not one-off pretty images. The client wants a plan, consistency, and feedback on what works. Think like a manager of their presence, not just a designer.",
-     "need": "I'll plan your content calendar, design on-brand posts, and post on schedule with tracked results.",
-     "keys": [
-      "instagram",
-      "calendar",
-      "metrics"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client and delivering to their goals",
-    "pitch": "Hi, I'd love to take over your Instagram. I'll build a simple content calendar, create on-brand visuals with captions and hashtags, and post on schedule with a short report on likes, comments, and reach. Would you like to see a sample calendar for your brand first?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40856884",
+    "title": "ATS-Optimised Banking CV Rewrite",
+    "brief": "I need my CV professionally rewritten and formatted in Microsoft Word, with the main focus on banking or financial services roles. It should also be suitable for sales, customer service or administrative roles, while reflecting my interest in banking and entry-level engineering opportunities where relevant. Please strengthen the content with ATS-friendly keyword optimisation, a concise professional summary tailored to my target roles, and clear, results-focused achievements and bullet points. The final document should use a clean, modern and professional layout with appropriate fonts, spacing and formatting. Please provide the completed CV in both editable Microsoft Word and PDF formats. The",
+    "min": 26,
+    "max": 326,
+    "cur": "USD",
+    "bids": 99,
+    "posted": "2026-12-08T18:28:07.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a banking-focused CV rewrite, ATS-optimised, in Word and PDF, also suitable for sales and admin roles.",
+    "lesson": "cv3",
+    "skill": "Targeting one lead role while keeping others visible",
+    "pitch": "Hi, I read your brief for a banking-focused CV rewrite. I'll build an ATS-friendly CV led by banking keywords, with sales and admin strengths clearly visible, delivered as editable Word and PDF. Would you like me to start with a short draft summary for your review?",
+    "practice": {
+     "q": "Which role should the CV lead with, given the client mentions banking, sales, admin and engineering?",
+     "options": [
+      "Lead with banking, adapt for sales and admin",
+      "Make one generic CV for every job",
+      "Drop banking and focus only on engineering"
+     ],
+     "right": 0,
+     "why": "Good call. The client wants banking first, with sales and admin as secondary fits. Build the summary and keywords around banking, then tailor the bullets so each target role is still visible. A CV that tries to be everything usually reads as nothing to an ATS.",
+     "need": "I'll rewrite your CV around banking first, with sales and admin keywords built in, in editable Word and PDF.",
+     "keys": [
+      "banking",
+      "ats",
+      "word"
+     ]
+    }
+   },
    {
     "id": "40854912",
     "title": "Simple Data Entry Cover Letter",
@@ -932,7 +898,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 26,
+    "bids": 28,
     "posted": "2026-12-07T16:21:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter",
@@ -966,7 +932,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-07T10:29:58.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Microsoft-Word-Resume-Fix",
@@ -991,40 +957,6 @@
     "lesson": "cv3",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can clean up your Word resume so it looks professional. I'll fix the layout, spacing, fonts, headers and page numbers, and make the tables and images sit neatly. Would you like me to start with a quick look at the file?",
-    "ai": true
-   },
-   {
-    "id": "40853179",
-    "title": "Update Resume for Estate Planning Paralegal",
-    "brief": "I need my resume updated as soon as possible for an Estate Planning Paralegal role. I have 18 years of prior experience working as a paralegal for an estate planning attorney, followed by the last 6 years as a Personal Injury Paralegal. Please strengthen the resume with clear, professional bullet points that accurately reflect my experience and make my estate planning background stand out. My estate planning responsibilities included: - Preparing wills, trusts, powers of attorney, and health care documents - Managing probate filings, court documents, and estate administration - Meeting with clients, gathering information, and maintaining legal files My recent personal injury experience shoul",
-    "min": 100,
-    "max": 200,
-    "cur": "USD",
-    "bids": 44,
-    "posted": "2026-12-06T15:40:30.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/legal-writing/Update-Resume-for-Estate-Planning",
-    "beginner": false,
-    "summary": "Client wants a resume updated for an Estate Planning Paralegal role, showing 18 years estate planning plus 6 years personal injury experience.",
-    "practice": {
-     "q": "Which background should the resume lead with for this estate planning role, and why?",
-     "options": [
-      "Lead with the 6 years of personal injury work",
-      "Lead with the 18 years of estate planning work",
-      "Remove the estate planning history entirely"
-     ],
-     "right": 1,
-     "why": "Good call. The client's 18 years of estate planning is the strongest match for this role, so it should come first and be most detailed. The personal injury work shows recent, relevant litigation skills, but it should support the estate planning story, not overshadow it.",
-     "need": "I'll rewrite your resume so your 18 years of estate planning work leads the page.",
-     "keys": [
-      "estate planning",
-      "paralegal",
-      "resume"
-     ]
-    },
-    "lesson": "cv5",
-    "skill": "Leading with the experience that matches the role",
-    "pitch": "Hi, I'd be glad to help you update your resume for the Estate Planning Paralegal role. Your 18 years of estate planning work is a strong match, and I'll make it the centerpiece with clear, accurate bullets on wills, trusts, probate, and client intake.",
     "ai": true
    },
    {
@@ -1060,44 +992,111 @@
     "skill": "Tailoring each CV to the job description",
     "pitch": "Hi, I read your brief and I understand you need a separate, ATS-friendly resume for each job you apply to. I'll review each job description, tailor your summary, skills and experience to it, and flag any missing details I need from you. Would you like to send me a job description to start with?",
     "ai": true
-   },
-   {
-    "id": "40846404",
-    "title": "Canadian Civil Tech Resume Build",
-    "brief": "I need a sharp, Canadian-style résumé that will get past ATS filters and speak directly to hiring managers recruiting entry-level or recent-graduate Civil Engineering Technicians. The focus has to be on drafting and design roles, so I want my hands-on familiarity with AutoCAD, Civil 3D, and Revit to stand out right away alongside my coursework and any practical project work I can supply you. You will take the basic information I provide—education, placements, volunteer or capstone projects, and software skills—and turn it into a clean, one-page document that follows common Canadian formatting conventions, uses metric terminology, and sprinkles in the right keywords for public- and private-se",
-    "min": 7,
-    "max": 21,
-    "cur": "USD",
-    "bids": 24,
-    "posted": "2026-12-02T08:13:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/revit/Canadian-Civil-Tech-Resume-Build",
-    "beginner": true,
-    "summary": "Client wants a one-page Canadian-style CV for entry-level civil engineering technician roles, focused on AutoCAD, Civil 3D and Revit.",
-    "practice": {
-     "q": "Which document format must the CV follow to get past ATS filters and suit Canadian employers?",
-     "options": [
-      "Long multi-page academic CV with photo",
-      "One-page, ATS-friendly, metric, keyword-rich CV",
-      "Creative infographic with skill charts"
-     ],
-     "right": 1,
-     "why": "Good read. The client needs a clean one-page CV that passes ATS scans and uses Canadian conventions and metric terms. Keep keywords natural and tied to real coursework.",
-     "need": "I'll build your one-page Canadian CV with metric units and ATS-friendly keywords for civil tech roles.",
-     "keys": [
-      "one-page",
-      "ats",
-      "civil",
-      "autocad"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Structuring a one-page CV that passes ATS filters",
-    "pitch": "Hi, I can turn your coursework and software skills into a clean one-page Canadian CV for civil technician roles. I'll use metric terms and ATS-friendly keywords for AutoCAD, Civil 3D and Revit, so your drafting skills stand out right away.",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40858001",
+    "title": "Soft Feminine Canva Journal Template",
+    "brief": "I'm looking for 4 editable B5 journal templates on Canva or another mutually agreed platform, that can be printed either at home or professionally. The design should be soft and feminine but not overly fussy, clearly bespoke and not too generic. Two of the journal pages must include a range of custom fields which I will provide. As an idea, one of the pages would include things like: - a space to write the day and date - an area containing 7 goal fields (5 predefined, 2 ‘blank’) including space to record ‘target’ and ‘actual’ - a smaller area containing 3 goals fields (all predefined) including space to record a rating against them - a small ‘free notes’ section Another journal page would be",
+    "min": 20,
+    "max": 165,
+    "cur": "USD",
+    "bids": 124,
+    "posted": "2026-12-09T10:23:19.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/canva/Soft-Feminine-Canva-Journal-Template",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants 4 editable B5 soft feminine journal templates on Canva, two with custom goal-tracking fields.",
+    "lesson": "ig2",
+    "skill": "Reading the brief to find the exact deliverable",
+    "pitch": "Hi, I'd love to create your four editable B5 journal templates in Canva, with the goal tracker and rating fields built into two of the pages. I'll keep the look soft and feminine but distinctive, and make sure everything is easy to edit and print at home or professionally.",
+    "practice": {
+     "q": "What does the client actually need delivered for this job?",
+     "options": [
+      "Four editable B5 journal templates with custom fields",
+      "One Instagram post promoting a journal",
+      "A full journal printing and shipping service"
+     ],
+     "right": 0,
+     "why": "The brief asks for four editable B5 templates in a soft, bespoke style, with two pages carrying specific custom fields. Read it literally: the deliverable is the template design, not marketing or printing.",
+     "need": "I'll design four editable B5 Canva journal templates with your custom goal fields built in.",
+     "keys": [
+      "b5",
+      "canva",
+      "custom fields"
+     ]
+    }
+   },
+   {
+    "id": "40857863",
+    "title": "Edit Engaging Instagram Reels",
+    "brief": "I need short social media videos edited specifically for Instagram Reels. The edits should be engaging, polished, and optimized for the fast-paced Reels format. Please deliver final videos ready to upload, with clean cuts, appropriate pacing, and any necessary formatting for Instagram.",
+    "min": 135,
+    "max": 405,
+    "cur": "USD",
+    "bids": 38,
+    "posted": "2026-12-09T09:05:16.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Edit-Engaging-Instagram-Reels",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants short Instagram Reels edited with clean cuts, good pacing, and upload-ready formatting.",
+    "lesson": "ig5",
+    "skill": "Cutting for the hook, not the decoration",
+    "pitch": "Hi, I'd love to edit your Instagram Reels. I'll deliver each one with a strong hook in the first two seconds, tight pacing, and a clean 9:16 export ready to upload. Would you like to see a sample cut first?",
+    "practice": {
+     "q": "What does the client REALLY need beyond 'make it look nice'?",
+     "options": [
+      "Prettier color grading and fancy transitions",
+      "Fast-paced, hook-first cuts ready to upload",
+      "Longer videos with full scene context"
+     ],
+     "right": 1,
+     "why": "Reels live or die in the first seconds. Clean, fast cuts that hook viewers early matter more than decoration. Read the brief for the format's real demand.",
+     "need": "I'll cut your Reels with a hook in the first 2 seconds, tight pacing, and upload-ready format.",
+     "keys": [
+      "reels",
+      "pacing",
+      "upload"
+     ]
+    }
+   },
+   {
+    "id": "40857063",
+    "title": "Daily Instagram Content Creation",
+    "brief": "I need 4 daily Instagram posts created to promote digital products or online services. This should include a mix of engaging Reels and photo posts designed to clearly showcase the offers and encourage audience interest. Please create polished, on-brand visuals and captions suitable for daily posting on Instagram. The content should be promotional while still feeling engaging and relevant to the target audience.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 20,
+    "posted": "2026-12-08T21:23:47.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Content-Creation-40857063",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants 4 daily Instagram posts (mix of Reels and photos) promoting digital products or online services with polished, on-brand visuals and captions.",
+    "lesson": "ig2",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can help you post 4 engaging Reels and photo posts a day that make your digital products and online services easy to understand and want. Each post will have a clear offer and a call to action in the caption. Would you like me to send a sample post for your review first?",
+    "practice": {
+     "q": "What does the client REALLY need from these 4 daily posts?",
+     "options": [
+      "Pretty visuals with no clear offer",
+      "Posts that clearly showcase offers and drive interest",
+      "One long video post each day"
+     ],
+     "right": 1,
+     "why": "Pretty isn't the goal. The brief asks for posts that make the offer obvious and spark interest. Beautiful content that hides what's being sold will not earn the client a sale.",
+     "need": "I'll create 4 daily posts that clearly showcase your offers and spark interest.",
+     "keys": [
+      "offers",
+      "daily",
+      "reels"
+     ]
+    }
+   },
    {
     "id": "40856754",
     "title": "Transfer YouTube videos to Rumble and Facebook",
@@ -1105,16 +1104,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 27,
+    "bids": 45,
     "posted": "2026-12-08T16:45:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Transfer-YouTube-videos-Rumble-Facebook",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants existing YouTube videos re-uploaded to their Rumble and Facebook accounts.",
-    "lesson": "ig2",
-    "skill": "Reading the brief for what is actually being asked",
-    "pitch": "Hi, I can move your YouTube videos over to Rumble and Facebook, keeping titles, descriptions and thumbnails intact so nothing gets lost in the transfer. I'll send you a short list of each video once it's live. Would you like me to start with your most-watched videos first?",
     "practice": {
      "q": "What does the client really need done for this job?",
      "options": [
@@ -1130,7 +1125,11 @@
       "rumble",
       "facebook"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Reading the brief for what is actually being asked",
+    "pitch": "Hi, I can move your YouTube videos over to Rumble and Facebook, keeping titles, descriptions and thumbnails intact so nothing gets lost in the transfer. I'll send you a short list of each video once it's live. Would you like me to start with your most-watched videos first?",
+    "ai": true
    },
    {
     "id": "40855833",
@@ -1139,16 +1138,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 103,
+    "bids": 119,
     "posted": "2026-12-08T05:44:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants part-time social media support across Instagram, Facebook, LinkedIn and X: posts, images, captions, and prompt replies to messages and comments.",
-    "lesson": "ig5",
-    "skill": "Keeping posts on-brand and replies consistent",
-    "pitch": "Hi, I read that you need part-time help keeping your Instagram, Facebook, LinkedIn and X active. I can create on-brand posts and captions tailored to each platform, and reply to comments and messages promptly and professionally. Would you like me to send a sample post plan for your brand?",
     "practice": {
      "q": "What does the client REALLY need from this part-time role?",
      "options": [
@@ -1164,7 +1159,11 @@
       "brand",
       "replies"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Keeping posts on-brand and replies consistent",
+    "pitch": "Hi, I read that you need part-time help keeping your Instagram, Facebook, LinkedIn and X active. I can create on-brand posts and captions tailored to each platform, and reply to comments and messages promptly and professionally. Would you like me to send a sample post plan for your brand?",
+    "ai": true
    },
    {
     "id": "40855391",
@@ -1173,7 +1172,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 46,
+    "bids": 50,
     "posted": "2026-12-07T23:23:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social",
@@ -1207,16 +1206,12 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 68,
+    "bids": 70,
     "posted": "2026-12-07T13:33:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-design/Social-Media-Marketing-Graphics",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants polished, on-brand social media graphics with clear messaging, strong hierarchy, and platform-correct dimensions, supplying their own content and branding.",
-    "lesson": "ig2",
-    "skill": "Making the message clear before making it pretty",
-    "pitch": "Hi, I'd love to help with your social media graphics. I'll design clean, on-brand posts with clear messaging and sizes set for each platform, using the content and branding you provide. Would you like to share your brand colors and a few sample posts you like?",
     "practice": {
      "q": "What does the client REALLY need from these graphics?",
      "options": [
@@ -1232,7 +1227,11 @@
       "messaging",
       "platform"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Making the message clear before making it pretty",
+    "pitch": "Hi, I'd love to help with your social media graphics. I'll design clean, on-brand posts with clear messaging and sizes set for each platform, using the content and branding you provide. Would you like to share your brand colors and a few sample posts you like?",
+    "ai": true
    },
    {
     "id": "40854249",
@@ -1241,7 +1240,7 @@
     "min": 16,
     "max": 27,
     "cur": "USD",
-    "bids": 66,
+    "bids": 67,
     "posted": "2026-12-07T08:10:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Monthly-Social-Media-Post-Designer",
@@ -1275,16 +1274,12 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 122,
+    "bids": 124,
     "posted": "2026-12-07T04:18:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ad-planning-buying/Facebook-Ads-for-Stump-Grinding",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a Facebook Ads specialist to run local ads for part-time stump grinding and get more bookings.",
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help you get more stump grinding bookings. I'll set up local Facebook ads aimed at homeowners within your service area, with a clear offer and a simple call-to-book button. Would a starter budget of a few days of testing work for you?",
     "practice": {
      "q": "What does this client REALLY need from a freelancer on this job?",
      "options": [
@@ -1300,7 +1295,11 @@
       "bookings",
       "stump grinding"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help you get more stump grinding bookings. I'll set up local Facebook ads aimed at homeowners within your service area, with a clear offer and a simple call-to-book button. Would a starter budget of a few days of testing work for you?",
+    "ai": true
    },
    {
     "id": "40853220",
@@ -1374,7 +1373,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 139,
+    "bids": 138,
     "posted": "2026-12-03T09:54:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Overhaul",
@@ -1408,7 +1407,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 24,
+    "bids": 25,
     "posted": "2026-12-02T18:12:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/ASMR-Camping-Channel-Social-Media",
@@ -1467,40 +1466,6 @@
     "lesson": "ig5",
     "skill": "Rebuilding one ad concept cleanly across multiple placement ratios",
     "pitch": "I'll design three Sellable Influencers ad concepts, each rebuilt properly for all four Meta sizes in your brand orange. You'll get 12 exports plus editable Figma or Canva files. Would a particular tone for the creator audience work best for you?",
-    "ai": true
-   },
-   {
-    "id": "40846204",
-    "title": "Grow Social Reach with Creative Content",
-    "brief": "I need support keeping my Instagram, Facebook, and TikTok accounts buzzing so they bring in fresh eyes and steady follower growth. The priority is simple: boost reach and grow the audience. Here’s what I’m after: • A balanced content plan built around short videos, eye-catching photos, and engaging stories. • Consistent scheduling that fits each platform’s rhythm—no long silences. • Captions, hashtags, and sounds that feel on-brand and spark conversation. • Timely engagement with comments and DMs to keep momentum rolling. I’ll supply brand guidelines, raw footage, and any past posts you need. You handle editing, graphic creation, and posting through native apps or tools like Creator Studio o",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 94,
-    "posted": "2026-12-02T06:10:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Grow-Social-Reach-with-Creative",
-    "beginner": false,
-    "summary": "Client wants a balanced Instagram, Facebook, and TikTok content plan with consistent posting, on-brand captions, and timely engagement to grow reach.",
-    "practice": {
-     "q": "What is the client's real priority for these three accounts?",
-     "options": [
-      "Making the posts look as pretty as possible",
-      "Growing reach and follower count steadily",
-      "Running paid ads to sell products fast"
-     ],
-     "right": 1,
-     "why": "The brief says the priority is simple: boost reach and grow the audience. Beauty and ads are secondary, so judge every post by whether it brings in fresh eyes.",
-     "need": "I'll plan, edit, and schedule posts that grow your reach across Instagram, Facebook, and TikTok.",
-     "keys": [
-      "reach",
-      "audience",
-      "engagement"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Keeping the goal of reach and growth in focus",
-    "pitch": "Hi, I'd love to help grow your reach across Instagram, Facebook, and TikTok. I'll build a consistent posting schedule with short videos, photos, and stories, plus on-brand captions that start conversations. Would you like me to send a sample week of content first?",
     "ai": true
    }
   ]
