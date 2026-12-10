@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 41
+    "got": 36
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 50
+    "got": 39
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 13
+    "got": 12
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 20
+    "got": 23
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 18
+    "got": 15
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 785,
-   "excluded": 202,
-   "kept": 52,
-   "scam": 7,
-   "too big": 32,
-   "not english": 17,
+   "kept": 49,
+   "excluded": 162,
+   "too big": 20,
+   "off-topic": 834,
+   "scam": 5,
+   "not english": 21,
    "expert": 2
   },
   "ownerKeys": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 21,
-   "fail": 1,
-   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChsJCoxoA9dgpdoT27HF6\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I need the client's brief to build this. Your message contains only the instruction template, with the actual \\\"Brief:\\\" field left empty, so there's nothing concrete",
-   "dropped": 16
+   "ok": 23,
+   "fail": 0,
+   "lastError": null,
+   "dropped": 18
   }
  },
- "updated": "2026-12-10T02:58:42.798Z",
+ "updated": "2026-12-10T22:37:38.096Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +236,80 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 18,
-  "cv": 4,
-  "ig": 14
+  "wf": 15,
+  "cv": 2,
+  "ig": 13
  },
  "services": {
   "wf": [
+   {
+    "id": "40859510",
+    "title": "Food & Drink Graphic Design Specialist",
+    "brief": "I'm seeking an experienced graphic designer to create product labels and brochures for my food and drinks company. Requirements: - Design engaging product labels and brochures - Industry experience in food and drinks is essential - Provide complete designs using our text and logo - Ready-to-print designs Ideal candidates should have: - Proven graphic design experience - Strong portfolio, especially in the food and drinks sector - Expertise in creating print-ready designs Please share your portfolio and relevant experience.",
+    "min": 11,
+    "max": 54,
+    "cur": "USD",
+    "bids": 46,
+    "posted": "2026-12-10T07:25:43.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Food-Drink-Graphic-Design-Specialist",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants print-ready product labels and brochures for a food and drinks company, using their supplied text and logo.",
+    "lesson": "wf4",
+    "skill": "Briefing the client",
+    "pitch": "Hi, I can turn your text and logo into clean, print-ready labels and brochures for your food and drink products. I'll check bleed, colour and sizing so they're ready for the printer. Would you like me to send a sample label for your review?",
+    "practice": {
+     "q": "What does the client actually need from you before anything else?",
+     "options": [
+      "A portfolio of your past food designs",
+      "Print-ready labels and brochures built from their text and logo",
+      "A marketing strategy for their products"
+     ],
+     "right": 1,
+     "why": "They asked for finished, print-ready files using their own text and logo. Portfolio and strategy come up, but the deliverable is the designs themselves. Lead with that.",
+     "need": "I'll turn your text and logo into print-ready labels and brochures for your food and drink products.",
+     "keys": [
+      "labels",
+      "brochures",
+      "logo"
+     ]
+    }
+   },
+   {
+    "id": "40859473",
+    "title": "Graphic Designer Wanted | Movie Poster Designs Only (READ FIRST)",
+    "brief": "Graphic Designer Wanted | Movie Poster Designs Only (READ FIRST) I'm looking for a talented Graphic Designer to create a minimalist cinematic movie poster for an independent short film. I am looking for a Graphic Designer who has a portfolio showcasing this specific kind of work. Title and poster reference will be provided. -Film genre: Coming-of-age psychological and spiritual drama exploring African spirituality. Creative Direction: -Cinematic, minimalist, and atmospheric aesthetic. -Simple text: A Film By, Movie Title, Tagline. -Female protagonist prominently featured in the foreground. -Atlanta cityscape as the backdrop. -Photographs swirling around the protagonist in a whirlwind-like fo",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 113,
+    "posted": "2026-12-10T07:02:35.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Graphic-Designer-Wanted-Movie-Poster",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a minimalist cinematic movie poster for an African-spirituality coming-of-age short film, with a female lead and Atlanta backdrop.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: reading the creative direction closely",
+    "pitch": "Hi, I saw your brief for a minimalist cinematic poster for your short film. I'll deliver a clean, atmospheric design with your protagonist prominent in the foreground and the Atlanta skyline behind her, plus simple title and tagline text.",
+    "practice": {
+     "q": "What does the client really need from this poster?",
+     "options": [
+      "A busy poster packed with every scene from the film",
+      "A minimalist, atmospheric poster with a prominent lead and simple text",
+      "A colourful flyer with discount offers and a phone number"
+     ],
+     "right": 1,
+     "why": "The brief stresses minimalism, atmosphere, and a prominent foreground protagonist with simple text. Crowded or promotional layouts miss the cinematic tone the client asked for. Read the creative direction line by line before you design.",
+     "need": "I'll create a minimalist cinematic poster with your lead in the foreground and Atlanta behind her.",
+     "keys": [
+      "minimalist",
+      "cinematic",
+      "atmospheric"
+     ]
+    }
+   },
    {
     "id": "40858288",
     "title": "Royal Cloud Kitchen Menu Design",
@@ -249,16 +317,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 76,
+    "bids": 86,
     "posted": "2026-12-09T13:41:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Royal-Cloud-Kitchen-Menu-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a classic royal-style cloud kitchen menu (lunch, dinner, combos) in print and digital formats, using their logo.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into a clear goal",
-    "pitch": "Hi, I'd love to design your Royal Cloud Kitchen menu. I'll build a classic royal layout with clear sections for lunch, dinner and combo deals, so customers can scan and order fast. I'll deliver a print-ready file plus a digital version, using your logo. Would you like to see a sample section first?",
     "practice": {
      "q": "What does the client REALLY need the menu to do for customers?",
      "options": [
@@ -274,25 +338,25 @@
       "lunch",
       "combos"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into a clear goal",
+    "pitch": "Hi, I'd love to design your Royal Cloud Kitchen menu. I'll build a classic royal layout with clear sections for lunch, dinner and combo deals, so customers can scan and order fast. I'll deliver a print-ready file plus a digital version, using your logo. Would you like to see a sample section first?",
+    "ai": true
    },
    {
     "id": "40858213",
     "title": "School Services Portfolio Design",
     "brief": "I need a brief, professional portfolio that clearly explains what my company offers to schools. It will mainly be read first by school administrators or office staff, so the content and design should be easy to understand, polished, and suitable for sharing with schools. The portfolio should highlight our services, with clear sections covering: - School events or workshops - Ongoing support or consulting I need a finished, well-structured document that presents these services in an engaging way and is ready to send to schools digitally.",
     "min": 26,
-    "max": 326,
+    "max": 323,
     "cur": "USD",
-    "bids": 221,
+    "bids": 227,
     "posted": "2026-12-09T12:52:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/School-Services-Portfolio-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a brief, polished PDF-style portfolio for schools showing event/workshop and ongoing support services, easy for office staff to read.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and designing for a busy reader",
-    "pitch": "Hi, I can design a clear, professional portfolio that helps school administrators quickly see your events, workshops and ongoing support services. I'll lay it out so it's easy to skim and ready to send by digital copy. Would you like to see a sample layout first?",
     "practice": {
      "q": "What is the main purpose of this portfolio, based on who reads it first?",
      "options": [
@@ -308,7 +372,11 @@
       "events",
       "support"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client and designing for a busy reader",
+    "pitch": "Hi, I can design a clear, professional portfolio that helps school administrators quickly see your events, workshops and ongoing support services. I'll lay it out so it's easy to skim and ready to send by digital copy. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40857882",
@@ -317,16 +385,12 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 67,
+    "bids": 69,
     "posted": "2026-12-09T08:49:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Premium-GRC-Brochure-Catalogue-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client needs a premium, minimal GRC product brochure catalogue organized by product type with past-project photos.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into a clear layout goal",
-    "pitch": "Hi, I read your brief for the GRC catalogue and I can design a clean, minimal brochure organized by cladding, screens and capitals, so clients can browse easily in meetings. I'll keep the layout visually consistent and place your past-project photos to showcase the work.",
     "practice": {
      "q": "What does the client REALLY need the catalogue to do in sales meetings?",
      "options": [
@@ -342,7 +406,11 @@
       "product type",
       "consistent layout"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into a clear layout goal",
+    "pitch": "Hi, I read your brief for the GRC catalogue and I can design a clean, minimal brochure organized by cladding, screens and capitals, so clients can browse easily in meetings. I'll keep the layout visually consistent and place your past-project photos to showcase the work.",
+    "ai": true
    },
    {
     "id": "40857869",
@@ -351,7 +419,7 @@
     "min": 11,
     "max": 22,
     "cur": "USD",
-    "bids": 33,
+    "bids": 37,
     "posted": "2026-12-09T08:43:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Complete-Print-Marketing-Design-Package",
@@ -383,9 +451,9 @@
     "title": "DL Flyer for Blue Mountains Tours",
     "brief": "I need a compelling DL flyer that encourages people to book one of my three Sydney to Blue Mountains tours. The design should make it easy to compare each tour, clearly showing: - Price, length and main stops - Included activities, meals and transport - Whether each option is best for families, couples or solo travellers Please create a polished, travel-focused layout that highlights the differences between the tours while keeping the booking process prominent. The main call to action should encourage people to scan a QR code to book online.",
     "min": 20,
-    "max": 165,
+    "max": 163,
     "cur": "USD",
-    "bids": 208,
+    "bids": 211,
     "posted": "2026-12-08T12:24:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours",
@@ -419,7 +487,7 @@
     "min": 6,
     "max": 22,
     "cur": "USD",
-    "bids": 63,
+    "bids": 64,
     "posted": "2026-12-08T09:03:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Create-Professional-Flyer-Poster",
@@ -521,7 +589,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 87,
+    "bids": 88,
     "posted": "2026-12-07T11:54:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Event-Services-Poster-Design",
@@ -623,7 +691,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 100,
+    "bids": 101,
     "posted": "2026-12-06T07:17:58.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster",
@@ -655,7 +723,7 @@
     "title": "Business Service Promotional Flyer Design",
     "brief": "I need a fresh, eye-catching poster or flyer to promote my business and highlight the services we offer. The design should be clean, professional, and easy to read at a glance, yet visually engaging enough to stand out whether printed or shared online. Here’s what I’m looking for: • A single-page poster/flyer sized for both A4 and social-media friendly dimensions • Design that reflects a modern, trustworthy brand image (colour palette and sample copy supplied once we start) • Print-ready PDF (300 dpi, CMYK) plus editable source file (AI, PSD, or InDesign) and a web-optimised JPEG/PNG Please include a brief note on your concept approach and a few relevant samples from previous flyer or poster",
     "min": 135,
-    "max": 405,
+    "max": 404,
     "cur": "USD",
     "bids": 79,
     "posted": "2026-12-04T12:12:49.000Z",
@@ -683,176 +751,6 @@
     "skill": "Briefing the client and clarifying what success looks like",
     "pitch": "Hi, I'd love to design your service flyer. I'll create a clean, modern layout in your colours that reads clearly on A4 and social media, and deliver print-ready PDF, editable source and web JPEG. Would you like to share your copy and brand colours to start?",
     "ai": true
-   },
-   {
-    "id": "40848517",
-    "title": "Desain Poster Brosur Minimalis Modern",
-    "brief": "Saya ingin mengembangkan rangkaian materi promosi—poster, brosur, dan aset pendukung—dengan gaya modern dan minimalis. Konten ini akan dipakai baik secara digital maupun untuk cetak, jadi saya membutuhkan: • Tata letak yang bersih dan konsisten untuk setiap ukuran poster dan brosur • Pemilihan tipografi dan palet warna yang selaras dengan nuansa minimalis • File final dalam format AI/PSD yang masih bertingkat, plus PDF siap-cetak dan versi JPG/PNG untuk media sosial Saya telah menyiapkan teks utama dan garis besar pesan; Anda membantu menata, menambahkan visual pendukung, dan memastikan keseluruhan tampil profesional. Sertakan portofolio contoh proyek sejenis—khususnya poster atau brosur ber",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 27,
-    "posted": "2026-12-03T11:32:32.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Brosur-Minimalis-Modern",
-    "beginner": true,
-    "summary": "Client wants a modern minimalist set of posters, brochures and social assets, delivered as layered AI/PSD, print-ready PDF and JPG/PNG.",
-    "practice": {
-     "q": "What does the client really need from this job, beyond just making pretty posters?",
-     "options": [
-      "Consistent minimalist layouts across all formats, print and digital",
-      "One standalone poster with decorative illustrations",
-      "Writing the promotional copy and marketing strategy"
-     ],
-     "right": 0,
-     "why": "The brief asks for consistent clean layouts, minimalist type and colour, and layered plus print-ready files. Copywriting and strategy are not requested, since the client already has the text and messaging.",
-     "need": "I'll deliver a consistent minimalist poster and brochure set with layered AI/PSD, print-ready PDF and social JPG/PNG files.",
-     "keys": [
-      "minimalis",
-      "poster",
-      "brosur"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client and matching deliverables to the brief",
-    "pitch": "I'd love to design your modern minimalist poster and brochure set. I'll keep the layouts, typography and colour palette consistent across every size, and deliver layered AI/PSD files, print-ready PDFs and social-ready JPG/PNGs. Would you like to share your main text and a size list to start?",
-    "ai": true
-   },
-   {
-    "id": "40848368",
-    "title": "Instagram Service Poster Design",
-    "brief": "I want a striking Instagram poster (1080 × 1350 px) that advertises my service with a modern, clean look. The design must draw immediate attention, place all copy safely within Instagram’s display zones, and present the service name and its key benefits front-and-center. A fresh colour palette, balanced typography, and thoughtful negative space are essential so the message feels premium yet approachable. Please work strictly within my brand guidelines; once we start I’ll share logos, palette values, and any reference imagery. Deliverables: • Final artwork ready for immediate upload (PNG/JPG, 300 dpi) • Editable source file (PSD, AI, or Figma—use whichever tool you prefer) • One revision roun",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 61,
-    "posted": "2026-12-03T10:04:52.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design",
-    "beginner": false,
-    "summary": "Client wants a striking 1080x1350 Instagram poster for their service, clean and premium, with copy in safe zones and brand guidelines followed.",
-    "practice": {
-     "q": "What does the client REALLY need most from this poster?",
-     "options": [
-      "Lots of decorative graphics and effects",
-      "Service name and benefits seen instantly",
-      "A long paragraph explaining the service"
-     ],
-     "right": 1,
-     "why": "The brief stresses immediate attention and key benefits front-and-center. Clean layout and negative space serve that goal, so clutter and long text work against it.",
-     "need": "I'll design a clean, eye-catching 1080x1350 poster that puts your service name and benefits first.",
-     "keys": [
-      "service name",
-      "benefits",
-      "brand guidelines"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design your Instagram poster at 1080x1350 with your service name and key benefits front and center, in clean, modern layout with safe text zones. I'll deliver a print-ready PNG/JPG plus an editable file and one revision round. Would you like to share your logo and colour palette to start?",
-    "ai": true
-   },
-   {
-    "id": "40848265",
-    "title": "Door and Cabinet Hardware Catalog",
-    "brief": "I'm seeking a professional to create a comprehensive printable PDF catalog for our door and cabinet hardware products. Requirements: - The catalog will feature high-quality photos of each product. - Each product page must include sizes, finishes, and item numbers. Ideal Skills and Experience: - Experience in creating professional product catalogs. - Proficiency in graphic design and layout. - Attention to detail to ensure accuracy in product information.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 55,
-    "posted": "2026-12-03T08:51:37.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/catalog-design/Door-Cabinet-Hardware-Catalog",
-    "beginner": false,
-    "summary": "Client wants a printable PDF catalog of door and cabinet hardware with high-quality product photos, sizes, finishes and item numbers on each page.",
-    "practice": {
-     "q": "What does the client REALLY need from this job, beyond just laying out pages?",
-     "options": [
-      "Fancy artwork to wow the eye",
-      "Accurate, consistent product details that buyers can trust and order from",
-      "A website built from scratch"
-     ],
-     "right": 1,
-     "why": "A catalog is a reference people order from, so accuracy matters more than decoration. Every size, finish and item number has to match exactly, and that attention to detail is what this client is paying for.",
-     "need": "I'll lay out a clean, printable hardware catalog with every size, finish and item number checked for accuracy.",
-     "keys": [
-      "item numbers",
-      "sizes",
-      "finishes"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Turning a vague brief into exact deliverables",
-    "pitch": "Hi, I'd like to help with your door and cabinet hardware catalog. I'll design a clean, printable PDF with clear photos and every size, finish and item number double-checked against your product list. Could you send me the product data and your preferred brand colours?",
-    "ai": true
-   },
-   {
-    "id": "40848120",
-    "title": "Instagram Product Poster Design",
-    "brief": "I’m looking for a designer who can create a striking poster specifically for Instagram to advertise a product or service I’m launching. The goal is to stop users mid-scroll, communicate the core benefit in a split second, and motivate them to click through. Please keep the layout native-friendly to Instagram’s feed (1080 × 1350 px preferred) and make sure any text stays safely inside the platform’s cropping zones. Brand colours, fonts, the product photo, and the tagline will be supplied once we start; I’m open to your creative direction on overall style so long as it feels modern, clean, and sales-oriented. Deliverables • Final artwork in high-resolution PNG/JPG for immediate upload • Editab",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 102,
-    "posted": "2026-12-03T07:04:18.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Instagram-Product-Poster-Design",
-    "beginner": false,
-    "summary": "Client wants a scroll-stopping 1080x1350 Instagram poster for a product launch, with clear core benefit and a click-through prompt.",
-    "practice": {
-     "q": "What is the single most important thing this Instagram poster must do in the first split second?",
-     "options": [
-      "Show every product feature in full detail",
-      "Stop the scroll and communicate the core benefit fast",
-      "Fill the space with the brand's history and story"
-     ],
-     "right": 1,
-     "why": "Instagram posts compete with everything else in the feed, so the poster must grab attention and show the benefit at a glance. Feature lists and backstory get skipped mid-scroll. Clarity beats detail here.",
-     "need": "I'll design a bold 1080x1350 Instagram poster that stops the scroll and sells your launch benefit fast.",
-     "keys": [
-      "instagram",
-      "core benefit",
-      "click through"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your Instagram product poster. I'll create a clean, bold 1080x1350 layout with your tagline and product photo front and centre, with text kept inside the safe zones. Would you like to share your brand colours and tagline so I can start?",
-    "ai": true
-   },
-   {
-    "id": "40843991",
-    "title": "Cinematic Movie Poster Designer Needed",
-    "brief": "GRAPHIC DESIGNER WANTED I'm looking for a talented graphic designer to create a cinematic movie poster for an independent short film. -Film genre: Coming-of-age psychological and spiritual drama exploring African spirituality. Creative Direction: -Cinematic, minimalist, and atmospheric aesthetic. -Simple text: A Film By, Movie Title, Tagline. -Female protagonist prominently featured in the foreground. -Atlanta cityscape as the backdrop. -Deep red and purple tones inspired by the Orishas Shango and Oya. -Photographs swirling around the protagonist in a whirlwind-like formation, symbolizing memories of the past resurfacing. -Subtle mystical elements and layered visual storytelling. Overall aes",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 169,
-    "posted": "2026-12-03T06:27:08.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
-    "beginner": false,
-    "summary": "Client wants a minimalist, atmospheric cinematic poster for an African spiritual coming-of-age short film, with a female lead and Atlanta backdrop.",
-    "practice": {
-     "q": "What does the client REALLY need the poster to do first?",
-     "options": [
-      "Show every detail of the story",
-      "Set mood and make the lead the focus",
-      "List the cast and crew credits"
-     ],
-     "right": 1,
-     "why": "A cinematic poster sells a feeling fast. Here the lead, the mood, and simple text matter most. Stuffing in story details or credits dilutes the minimalist look the client asked for.",
-     "need": "I'll design a moody, minimalist poster that puts your lead front and centre against the Atlanta skyline.",
-     "keys": [
-      "minimalist",
-      "atmospheric",
-      "female protagonist"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Reading the brief to find the one thing the poster must do",
-    "pitch": "Hi, I'd love to design the poster for your short film. I'll build a minimalist, atmospheric layout with your protagonist front and centre, the Atlanta skyline behind her, and Shango and Oya inspired red and purple tones.",
-    "ai": true
    }
   ],
   "cv": [
@@ -861,9 +759,9 @@
     "title": "ATS-Optimised Banking CV Rewrite",
     "brief": "I need my CV professionally rewritten and formatted in Microsoft Word, with the main focus on banking or financial services roles. It should also be suitable for sales, customer service or administrative roles, while reflecting my interest in banking and entry-level engineering opportunities where relevant. Please strengthen the content with ATS-friendly keyword optimisation, a concise professional summary tailored to my target roles, and clear, results-focused achievements and bullet points. The final document should use a clean, modern and professional layout with appropriate fonts, spacing and formatting. Please provide the completed CV in both editable Microsoft Word and PDF formats. The",
     "min": 26,
-    "max": 326,
+    "max": 323,
     "cur": "USD",
-    "bids": 104,
+    "bids": 106,
     "posted": "2026-12-08T18:28:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite",
@@ -888,40 +786,6 @@
     "lesson": "cv3",
     "skill": "Targeting one lead role while keeping others visible",
     "pitch": "Hi, I read your brief for a banking-focused CV rewrite. I'll build an ATS-friendly CV led by banking keywords, with sales and admin strengths clearly visible, delivered as editable Word and PDF. Would you like me to start with a short draft summary for your review?",
-    "ai": true
-   },
-   {
-    "id": "40854912",
-    "title": "Simple Data Entry Cover Letter",
-    "brief": "I need a simple and friendly job application cover letter for a data entry job. Please use my background naturally: I am Shaik Sarfaraj from Telangana, India, currently pursuing B.Com 1st Year after completing Intermediate (12th). I have strong computer knowledge and Advanced Excel skills, including Pivot Tables, VLOOKUP, data cleaning, and dashboards. The letter should highlight that I am hardworking, honest, a quick learner, and eager to gain practical experience, improve my skills, and take on new challenges. It should be clear, professional, and ready to submit to employers.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 29,
-    "posted": "2026-12-07T16:21:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter",
-    "beginner": false,
-    "summary": "Client wants a simple, friendly, professional cover letter for a data entry job, using Shaik's B.Com background and Excel skills.",
-    "practice": {
-     "q": "What does the client REALLY need: a long career-story letter, or a short, clear letter that proves the candidate can handle data entry?",
-     "options": [
-      "A long letter listing every skill",
-      "A short, clear letter showing Excel skills and reliability",
-      "A casual letter with no structure"
-     ],
-     "right": 1,
-     "why": "Good call. Employers reading data entry applications want to see clarity and accuracy fast. Keep it short, name your Excel skills, and show honesty and eagerness to learn.",
-     "need": "I'll write a short, professional cover letter that highlights your Excel skills and eagerness to learn.",
-     "keys": [
-      "excel",
-      "cover letter",
-      "data entry"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd be glad to help with your data entry cover letter. I'll write a short, professional letter that highlights your Excel skills, including Pivot Tables and VLOOKUP, plus your honesty and quick learning. Would you like it in a formal or friendly tone?",
     "ai": true
    },
    {
@@ -957,51 +821,119 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can clean up your Word resume so it looks professional. I'll fix the layout, spacing, fonts, headers and page numbers, and make the tables and images sit neatly. Would you like me to start with a quick look at the file?",
     "ai": true
-   },
-   {
-    "id": "40848867",
-    "title": "Professional ATS Resume & CV Writer – Long-Term Collaboration ($1/Resume)",
-    "brief": "I am looking for a professional and detail-oriented Resume and CV Specialist who can prepare customized resumes for my job applications. **Budget: $1 per completed resume** This is a recurring, assignment-based opportunity. **Responsibilities:** - Review the target company's job description and requirements. - Create professional, ATS-friendly and job-specific resumes. - Customize professional summaries, skills and work experience. - Identify relevant projects, portfolios, GitHub repositories and certifications. - Independently determine which information should be included or excluded. - Identify missing information and proactively request it from me. - Highlight relevant technical skills a",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 27,
-    "posted": "2026-12-03T15:54:06.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/technical-writing/Professional-ATS-Resume-Writer-Long",
-    "beginner": true,
-    "summary": "Client wants ATS-friendly, job-specific resumes tailored to each application, at $1 per resume on a recurring basis.",
-    "practice": {
-     "q": "What does the client REALLY need from each resume?",
-     "options": [
-      "One generic CV reused for every job",
-      "A custom resume tailored to each job description",
-      "Cover letters written from scratch each time"
-     ],
-     "right": 1,
-     "why": "Each resume must be rebuilt around the target job's requirements. Read the job description first, then match keywords and skills to it. A generic CV usually fails ATS filters.",
-     "need": "I'll tailor each resume to the job description, using ATS-friendly keywords and clear sections.",
-     "keys": [
-      "ats",
-      "job-specific",
-      "customize"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Tailoring each CV to the job description",
-    "pitch": "Hi, I read your brief and I understand you need a separate, ATS-friendly resume for each job you apply to. I'll review each job description, tailor your summary, skills and experience to it, and flag any missing details I need from you. Would you like to send me a job description to start with?",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40860495",
+    "title": "Social Media Profile Enhancement",
+    "brief": "Main apni online pehchan aur content ko behtar banana chahta/chahti hoon, khaaskar social media posts aur profile ko. Mujhe engaging, professional aur brand-friendly content chahiye jo meri profile ko zyada appealing aur consistent banaye. Deliverables mein improved social media profile presentation aur attractive post content/design ideas shamil hon, jo meri online visibility ko strong karein.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 11,
+    "posted": "2026-12-10T20:48:37.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Profile-Enhancement",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a more appealing, consistent social media profile with engaging, professional posts and design ideas to boost visibility.",
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal: matching content to what the client needs",
+    "pitch": "I can help make your profile and posts look cohesive and professional, with a consistent style that builds recognition. I'll deliver a profile refresh plus a set of post design ideas you can reuse. Would you like to share your current profile link?",
+    "practice": {
+     "q": "What does the client REALLY need from this job?",
+     "options": [
+      "Brand-consistent profile and post designs",
+      "Paid ad campaigns to boost reach",
+      "Filming and editing short videos"
+     ],
+     "right": 0,
+     "why": "The brief asks for profile presentation and post content that feel consistent and professional. Ads and video fall outside this scope, so focus on consistency and design.",
+     "need": "I'll polish your profile and create consistent, brand-friendly post designs that look sharp.",
+     "keys": [
+      "profile",
+      "consistent",
+      "posts"
+     ]
+    }
+   },
+   {
+    "id": "40859765",
+    "title": "Mobile Farming",
+    "brief": "I am looking for Mobile farming expert to make ads & posts",
+    "min": 20,
+    "max": 163,
+    "cur": "USD",
+    "bids": 97,
+    "posted": "2026-12-10T10:43:03.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/mobile-development/Mobile-Farming",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants ads and social posts promoting a mobile farming service, likely reaching farmers or agribusiness customers.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd like to help with your mobile farming ads and posts. I'll write short, clear posts that show what your service does and why farmers should sign up. Could you share your main service and your price range so I can draft a sample post?",
+    "practice": {
+     "q": "What does the client really need the posts to achieve?",
+     "options": [
+      "Show how pretty the farm looks",
+      "Get farmers to sign up for the mobile service",
+      "Post daily motivational quotes"
+     ],
+     "right": 1,
+     "why": "Good posts sell an outcome. Ask yourself what action the viewer should take after scrolling past, then build the post around that single action.",
+     "need": "I'll write clear ads and posts that get farmers to sign up for your mobile farming service.",
+     "keys": [
+      "mobile",
+      "farming",
+      "ads"
+     ]
+    }
+   },
+   {
+    "id": "40858166",
+    "title": "Social Media Management for Events",
+    "brief": "I need ongoing social media marketing and management for my event management business, with a focus on promoting weddings and private celebrations. The main goal is to generate more enquiries from potential clients and sponsors through Instagram and Facebook. I need engaging content that showcases our event services, builds trust, and encourages interested people to get in touch. Please manage content planning, post creation, captions, scheduling, community engagement, and campaign ideas suited to the wedding and private-event audience. The work should maintain a consistent brand presence and support measurable enquiry growth.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 56,
+    "posted": "2026-12-09T12:17:52.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Events-40858166",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants ongoing Instagram and Facebook content, captions, scheduling and campaigns for wedding event services to generate enquiries.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read that you need Instagram and Facebook content that brings in wedding and private-event enquiries. I'll plan your monthly posts, write captions with a clear call to action, and schedule them so your brand stays consistent. Would you like to see a sample post for one of your services?",
+    "practice": {
+     "q": "What is the main measurable outcome this client wants from the social media work?",
+     "options": [
+      "More followers for the brand page",
+      "More enquiries from couples and sponsors",
+      "Lower advertising costs overall"
+     ],
+     "right": 1,
+     "why": "The brief is clear: enquiries are the goal, not vanity metrics. Every post should show a service and make it easy to get in touch. Followers alone don't pay the bills.",
+     "need": "I'll plan and write posts that turn wedding and event viewers into enquiries.",
+     "keys": [
+      "enquiries",
+      "wedding",
+      "captions"
+     ]
+    }
+   },
    {
     "id": "40858001",
     "title": "Soft Feminine Canva Journal Template",
     "brief": "I'm looking for 4 editable B5 journal templates on Canva or another mutually agreed platform, that can be printed either at home or professionally. The design should be soft and feminine but not overly fussy, clearly bespoke and not too generic. Two of the journal pages must include a range of custom fields which I will provide. As an idea, one of the pages would include things like: - a space to write the day and date - an area containing 7 goal fields (5 predefined, 2 ‘blank’) including space to record ‘target’ and ‘actual’ - a smaller area containing 3 goals fields (all predefined) including space to record a rating against them - a small ‘free notes’ section Another journal page would be",
     "min": 20,
-    "max": 165,
+    "max": 163,
     "cur": "USD",
-    "bids": 158,
+    "bids": 164,
     "posted": "2026-12-09T10:23:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Soft-Feminine-Canva-Journal-Template",
@@ -1029,47 +961,13 @@
     "ai": true
    },
    {
-    "id": "40857863",
-    "title": "Edit Engaging Instagram Reels",
-    "brief": "I need short social media videos edited specifically for Instagram Reels. The edits should be engaging, polished, and optimized for the fast-paced Reels format. Please deliver final videos ready to upload, with clean cuts, appropriate pacing, and any necessary formatting for Instagram.",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 52,
-    "posted": "2026-12-09T09:05:16.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Edit-Engaging-Instagram-Reels",
-    "beginner": false,
-    "summary": "Client wants short Instagram Reels edited with clean cuts, good pacing, and upload-ready formatting.",
-    "practice": {
-     "q": "What does the client REALLY need beyond 'make it look nice'?",
-     "options": [
-      "Prettier color grading and fancy transitions",
-      "Fast-paced, hook-first cuts ready to upload",
-      "Longer videos with full scene context"
-     ],
-     "right": 1,
-     "why": "Reels live or die in the first seconds. Clean, fast cuts that hook viewers early matter more than decoration. Read the brief for the format's real demand.",
-     "need": "I'll cut your Reels with a hook in the first 2 seconds, tight pacing, and upload-ready format.",
-     "keys": [
-      "reels",
-      "pacing",
-      "upload"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Cutting for the hook, not the decoration",
-    "pitch": "Hi, I'd love to edit your Instagram Reels. I'll deliver each one with a strong hook in the first two seconds, tight pacing, and a clean 9:16 export ready to upload. Would you like to see a sample cut first?",
-    "ai": true
-   },
-   {
     "id": "40857063",
     "title": "Daily Instagram Content Creation",
     "brief": "I need 4 daily Instagram posts created to promote digital products or online services. This should include a mix of engaging Reels and photo posts designed to clearly showcase the offers and encourage audience interest. Please create polished, on-brand visuals and captions suitable for daily posting on Instagram. The content should be promotional while still feeling engaging and relevant to the target audience.",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 22,
+    "bids": 23,
     "posted": "2026-12-08T21:23:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Content-Creation-40857063",
@@ -1137,7 +1035,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 123,
+    "bids": 126,
     "posted": "2026-12-08T05:44:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833",
@@ -1169,9 +1067,9 @@
     "title": "Build Brand Trust Through Social Content",
     "brief": "I need engaging social media content that builds trust and awareness for my brand across Instagram and Facebook. The content should reflect my brand through a balanced mix of: - Educational tips and helpful posts - Behind-the-scenes and brand story posts - Customer stories and testimonials Please create content that feels authentic, consistent, and suited to each platform’s audience and format.",
     "min": 135,
-    "max": 405,
+    "max": 404,
     "cur": "USD",
-    "bids": 52,
+    "bids": 54,
     "posted": "2026-12-07T23:23:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social",
@@ -1210,11 +1108,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Grow-MistnMiles-Instagram-Enquiries",
     "beginner": false,
-    "ai": true,
     "summary": "Monthly Instagram management for a travel brand: Reels, daily Stories, package posters, and replies to enquiries to drive travel leads.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help MistnMiles get more travel package enquiries on Instagram. I'll plan 12-16 Reels and posters aimed at friends, families and couples, each with a clear call to reply or message. Would you like a sample post plan for next month?",
     "practice": {
      "q": "What is the main goal of this Instagram work, beyond looking good?",
      "options": [
@@ -1230,14 +1124,18 @@
       "enquiries",
       "reels"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help MistnMiles get more travel package enquiries on Instagram. I'll plan 12-16 Reels and posters aimed at friends, families and couples, each with a clear call to reply or message. Would you like a sample post plan for next month?",
+    "ai": true
    },
    {
     "id": "40854698",
     "title": "Social Media Marketing Graphics",
     "brief": "I need creative social media or marketing graphics that are visually appealing, on-brand, and ready to use across relevant digital platforms. Please create polished designs with clear messaging, strong visual hierarchy, and suitable dimensions for social media use. I will provide the content, branding details, and any references needed to guide the creative direction.",
     "min": 135,
-    "max": 405,
+    "max": 404,
     "cur": "USD",
     "bids": 70,
     "posted": "2026-12-07T13:33:27.000Z",
@@ -1304,10 +1202,10 @@
     "id": "40853914",
     "title": "Facebook Ads for Stump Grinding",
     "brief": "I'm looking for an experienced Facebook Ads specialist to create and scale ads for my part-time stump grinding business. Key Objectives: - Primary goal: Get more local bookings or appointments. Ideal Skills and Experience: - Proven track record in generating local service appointments through Facebook Ads. - Ability to create engaging ad content and visuals. - Experience in scaling ads to improve performance and increase bookings. - Knowledge of targeting and optimizing for local audiences. Please provide examples of past work and success metrics.",
-    "min": 136,
-    "max": 407,
+    "min": 134,
+    "max": 402,
     "cur": "USD",
-    "bids": 125,
+    "bids": 126,
     "posted": "2026-12-07T04:18:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ad-planning-buying/Facebook-Ads-for-Stump-Grinding",
@@ -1339,7 +1237,7 @@
     "title": "Social Media Ads That Convert",
     "brief": "I need engaging social media posts and ads designed to promote my products or services on Instagram and Facebook. The designs should be visually appealing, align with my brand, and be formatted appropriately for both platforms. I expect polished, ready-to-publish creatives that clearly communicate the offer and encourage audience engagement or action.",
     "min": 135,
-    "max": 405,
+    "max": 404,
     "cur": "USD",
     "bids": 53,
     "posted": "2026-12-06T16:24:13.000Z",
@@ -1366,105 +1264,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I'd love to help promote your products on Instagram and Facebook. I'll create on-brand, platform-sized ad designs that make your offer clear and give people a reason to act now. Could you share your brand colours and the offer you want to push first?",
-    "ai": true
-   },
-   {
-    "id": "40853183",
-    "title": "Social Media Posts and Ads",
-    "brief": "I need help creating social media posts or ads that are engaging, professional, and aligned with my goals. Please provide polished content and visuals suitable for publishing across relevant social platforms.",
-    "min": 135,
-    "max": 405,
-    "cur": "USD",
-    "bids": 55,
-    "posted": "2026-12-06T15:44:36.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Posts-Ads",
-    "beginner": false,
-    "summary": "Needs help creating social media posts or ads that are engaging, professional, and aligned with my goals.",
-    "practice": {
-     "q": "What should your pitch mention first?",
-     "options": [
-      "Their business and what they post",
-      "Your follower count",
-      "Your lowest price"
-     ],
-     "right": 0,
-     "why": "They want posts that fit their business. Mention it by name in your first line.",
-     "need": "I'll make posts that look like your brand and get noticed.",
-     "keys": [
-      "social",
-      "media"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": ""
-   },
-   {
-    "id": "40848859",
-    "title": "Organic Social Media Content Creator – Photoshop, Canva & CapCut ($5/Week)",
-    "brief": "We are looking for a creative, reliable and detail-oriented Organic Content Creator for a long-term freelance collaboration. **Budget: $5 per week** **Responsibilities:** - Create 1–2 original content sets per week, including posts, stories and reels. - Create authentic, human-made content without using AI-generated content. - Design graphics using Adobe Photoshop and Canva. - Edit short-form videos using CapCut. - Write appropriate captions and hashtags. - Publish approved content on Facebook, LinkedIn and TikTok. - Repurpose the same content across different platforms where appropriate. - Maintain consistent branding and visual quality. - Make necessary revisions based on feedback. - Submi",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 61,
-    "posted": "2026-12-03T15:50:57.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Organic-Social-Media-Content-Creator",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants a reliable freelancer for 1-2 sets of human-made Instagram/FB/LinkedIn/TikTok content per week using Photoshop, Canva and CapCut, for $5/week.",
-    "lesson": "ig2",
-    "skill": "Matching content to what the client truly needs",
-    "pitch": "I'd love to help with your weekly organic content. I'll deliver 1-2 consistent, on-brand sets of human-made posts, stories and reels in Canva, Photoshop and CapCut, ready for Facebook, LinkedIn and TikTok. Would you like to see a sample post style first?",
-    "practice": {
-     "q": "Which part of this brief matters most to the client beyond just making pretty posts?",
-     "options": [
-      "Creating posts that look good",
-      "Consistent, on-brand, human-made content on a schedule",
-      "Using AI tools to save time"
-     ],
-     "right": 1,
-     "why": "The client stresses consistency, branding and authentic human work, not just attractive designs. Reliability across weekly deliveries is what makes this a long-term collaboration.",
-     "need": "I'll deliver consistent, on-brand weekly posts and reels you can publish across platforms.",
-     "keys": [
-      "consistent",
-      "branding",
-      "human-made"
-     ]
-    }
-   },
-   {
-    "id": "40848355",
-    "title": "Social Media Overhaul",
-    "brief": "I am looking for someone who has dealt with successful brand/saas launches to help with my socials, creation, roadmap advice.",
-    "min": 16,
-    "max": 136,
-    "cur": "USD",
-    "bids": 138,
-    "posted": "2026-12-03T09:54:16.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Overhaul",
-    "beginner": false,
-    "summary": "Client wants someone experienced with brand/SaaS launches to create social posts and advise on a content roadmap.",
-    "practice": {
-     "q": "What does the client REALLY need beyond just making posts?",
-     "options": [
-      "Prettier designs for every post",
-      "A launch-focused content roadmap plus posts",
-      "Daily posting with no strategy"
-     ],
-     "right": 1,
-     "why": "The brief asks for launch experience and roadmap advice, not just pretty posts. Lead with a plan tied to the launch, then create the posts that carry it.",
-     "need": "I'll build a launch-focused post roadmap and create your social posts to match.",
-     "keys": [
-      "launch",
-      "roadmap",
-      "socials"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I saw you need help with socials for your brand or SaaS launch. I can map out a simple post roadmap tied to your launch date and create the posts to match. Which launch are you planning first?",
     "ai": true
    }
   ]
