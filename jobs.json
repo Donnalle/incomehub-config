@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 40
+    "got": 41
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 21
+    "got": 20
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 14
+    "got": 18
    },
    {
     "svc": "ig",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
-   "excluded": 181,
-   "off-topic": 818,
-   "kept": 51,
-   "scam": 6,
-   "too big": 15,
-   "not english": 19,
-   "old": 2,
+   "off-topic": 785,
+   "excluded": 202,
+   "kept": 52,
+   "scam": 7,
+   "too big": 32,
+   "not english": 17,
    "expert": 2
   },
   "ownerKeys": null,
@@ -221,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 20,
+   "ok": 21,
    "fail": 1,
-   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011Chr4LcamjZ4P3DbG1XGdQ\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I need the client's actual brief to fill this in. The message above contains only the job template and the instructions, with no specific request from a client. Could",
-   "dropped": 15
+   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011ChsJCoxoA9dgpdoT27HF6\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"I need the client's brief to build this. Your message contains only the instruction template, with the actual \\\"Brief:\\\" field left empty, so there's nothing concrete",
+   "dropped": 16
   }
  },
- "updated": "2026-12-09T11:16:22.994Z",
+ "updated": "2026-12-10T02:58:42.798Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -244,22 +243,120 @@
  "services": {
   "wf": [
    {
+    "id": "40858288",
+    "title": "Royal Cloud Kitchen Menu Design",
+    "brief": "I need a new menu created for my cloud kitchen, focused on lunch and dinner offerings. I will provide the logo. The menu should prominently feature: - Lunch meals - Dinner meals - Combos and meal deals I want a classic royal look that feels polished and appealing while remaining easy for customers to read and choose from. The final deliverable should be a professionally designed, print-ready and digital menu file with an organized layout, clear pricing areas, and space for food names and descriptions.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 76,
+    "posted": "2026-12-09T13:41:23.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/menu-design/Royal-Cloud-Kitchen-Menu-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a classic royal-style cloud kitchen menu (lunch, dinner, combos) in print and digital formats, using their logo.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into a clear goal",
+    "pitch": "Hi, I'd love to design your Royal Cloud Kitchen menu. I'll build a classic royal layout with clear sections for lunch, dinner and combo deals, so customers can scan and order fast. I'll deliver a print-ready file plus a digital version, using your logo. Would you like to see a sample section first?",
+    "practice": {
+     "q": "What does the client REALLY need the menu to do for customers?",
+     "options": [
+      "Look fancy but be hard to read",
+      "Let customers quickly find and choose meals",
+      "Replace the logo with a new design"
+     ],
+     "right": 1,
+     "why": "The brief stresses polish, but the real goal is easy choosing. Organize sections clearly and make prices easy to spot, so the royal look supports ordering rather than slowing it down.",
+     "need": "I'll design a royal-style, easy-to-scan menu for your lunch, dinner and combos.",
+     "keys": [
+      "royal",
+      "lunch",
+      "combos"
+     ]
+    }
+   },
+   {
+    "id": "40858213",
+    "title": "School Services Portfolio Design",
+    "brief": "I need a brief, professional portfolio that clearly explains what my company offers to schools. It will mainly be read first by school administrators or office staff, so the content and design should be easy to understand, polished, and suitable for sharing with schools. The portfolio should highlight our services, with clear sections covering: - School events or workshops - Ongoing support or consulting I need a finished, well-structured document that presents these services in an engaging way and is ready to send to schools digitally.",
+    "min": 26,
+    "max": 326,
+    "cur": "USD",
+    "bids": 221,
+    "posted": "2026-12-09T12:52:46.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-writing/School-Services-Portfolio-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a brief, polished PDF-style portfolio for schools showing event/workshop and ongoing support services, easy for office staff to read.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and designing for a busy reader",
+    "pitch": "Hi, I can design a clear, professional portfolio that helps school administrators quickly see your events, workshops and ongoing support services. I'll lay it out so it's easy to skim and ready to send by digital copy. Would you like to see a sample layout first?",
+    "practice": {
+     "q": "What is the main purpose of this portfolio, based on who reads it first?",
+     "options": [
+      "Show schools a clear, easy-to-scan overview of services",
+      "Recruit school staff to join our company",
+      "Sell advertising space inside the portfolio"
+     ],
+     "right": 0,
+     "why": "Office staff will skim it first, so clarity beats decoration. Lead with what schools can book, not with your life story.",
+     "need": "I'll design a clean, easy-to-scan school services portfolio covering events and ongoing support.",
+     "keys": [
+      "schools",
+      "events",
+      "support"
+     ]
+    }
+   },
+   {
+    "id": "40857882",
+    "title": "Premium GRC Brochure Catalogue Design",
+    "brief": "I need a premium, minimal brochure catalogue for my exterior design company. The catalogue will present our product and service options while showcasing completed exterior projects through selected past-project images and design references. The main focus is our GRC product range, including claddings, GRC screens/jali, capitals, and other related products. Please organize the catalogue by product type, such as cladding, screens, and capitals, so it is easy for clients to browse during sales meetings or as a client handout. I will provide the product details, available designs, and past project images. I need a polished, visually consistent layout that presents the products and project photog",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 67,
+    "posted": "2026-12-09T08:49:24.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/catalog-design/Premium-GRC-Brochure-Catalogue-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client needs a premium, minimal GRC product brochure catalogue organized by product type with past-project photos.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into a clear layout goal",
+    "pitch": "Hi, I read your brief for the GRC catalogue and I can design a clean, minimal brochure organized by cladding, screens and capitals, so clients can browse easily in meetings. I'll keep the layout visually consistent and place your past-project photos to showcase the work.",
+    "practice": {
+     "q": "What does the client REALLY need the catalogue to do in sales meetings?",
+     "options": [
+      "Look cheap so clients feel it's affordable",
+      "Be easy to browse by product type, showing the range and past work",
+      "Include every project photo ever taken, unsorted"
+     ],
+     "right": 1,
+     "why": "The brief stresses browsing by product type during sales meetings, with a polished, consistent layout that shows the products and past projects clearly. Organization and visual consistency matter more than volume.",
+     "need": "I'll design a minimal, consistent GRC catalogue sorted by cladding, screens and capitals, with your project photos.",
+     "keys": [
+      "grc",
+      "product type",
+      "consistent layout"
+     ]
+    }
+   },
+   {
     "id": "40857869",
     "title": "Complete Print Marketing Design Package",
     "brief": "Need graphic designer for pamphletes softcopy in any software and in vistaprint.in you will create visiting cards, browsers, Standy. Kindly bid for complete work after reading. No negotiations in the chat",
     "min": 11,
     "max": 22,
     "cur": "USD",
-    "bids": 30,
+    "bids": 33,
     "posted": "2026-12-09T08:43:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Complete-Print-Marketing-Design-Package",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a complete print package: flyer softcopy, visiting cards, brochures and standees, sized for Vistaprint.",
-    "lesson": "wf4",
-    "skill": "Briefing the client before you design",
-    "pitch": "I can design your complete print package: flyers, visiting cards, brochures and standees, all sized and formatted to upload straight to Vistaprint. I'll send editable softcopies and print-ready PDFs with bleed. Which colours and logo files do you have?",
     "practice": {
      "q": "What does the client REALLY need before designing anything?",
      "options": [
@@ -275,40 +372,10 @@
       "print-ready",
       "complete package"
      ]
-    }
-   },
-   {
-    "id": "40856641",
-    "title": "Elegant Digital Café Menu Design",
-    "brief": "I need an elegant and premium layout for a Restaurant or café menu, designed as a Digital PDF or WhatsApp menu and editable The final design should be clean, easy to read on mobile devices, and professionally structured with clear sections for menu items, descriptions, and prices. Please provide a polished, share-ready PDF and the editable source file.",
-    "min": 9,
-    "max": 33,
-    "cur": "USD",
-    "bids": 147,
-    "posted": "2026-12-08T15:19:05.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/menu-design/Elegant-Digital-Caf-Menu-Design",
-    "beginner": true,
-    "summary": "Client wants an elegant, mobile-friendly digital café menu as a shareable PDF plus editable source file.",
-    "practice": {
-     "q": "What does the client most need from this menu design?",
-     "options": [
-      "Readable on phones, with clear sections and prices",
-      "A large printed poster with photos of every dish",
-      "A logo redesign for the whole café brand"
-     ],
-     "right": 0,
-     "why": "Clients asking for a 'digital menu' want it read on phones fast. Clean sections, clear prices and an editable file matter more than decoration.",
-     "need": "I'll make your café menu clean and readable on any phone, with editable source.",
-     "keys": [
-      "mobile",
-      "menu",
-      "editable"
-     ]
     },
     "lesson": "wf4",
     "skill": "Briefing the client before you design",
-    "pitch": "Hi, I can design your café menu so it reads clearly on a phone, with sections for dishes, short descriptions and prices. You'll get a share-ready PDF plus the editable source file so you can update prices yourself. Would you like to see a sample layout first?",
+    "pitch": "I can design your complete print package: flyers, visiting cards, brochures and standees, all sized and formatted to upload straight to Vistaprint. I'll send editable softcopies and print-ready PDFs with bleed. Which colours and logo files do you have?",
     "ai": true
    },
    {
@@ -318,7 +385,7 @@
     "min": 20,
     "max": 165,
     "cur": "USD",
-    "bids": 207,
+    "bids": 208,
     "posted": "2026-12-08T12:24:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours",
@@ -352,7 +419,7 @@
     "min": 6,
     "max": 22,
     "cur": "USD",
-    "bids": 61,
+    "bids": 63,
     "posted": "2026-12-08T09:03:42.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Create-Professional-Flyer-Poster",
@@ -386,7 +453,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 33,
+    "bids": 34,
     "posted": "2026-12-07T16:11:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/digital-design/Digital-Corporate-Furniture-Catalogs",
@@ -454,7 +521,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 86,
+    "bids": 87,
     "posted": "2026-12-07T11:54:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Event-Services-Poster-Design",
@@ -522,7 +589,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 22,
+    "bids": 23,
     "posted": "2026-12-06T16:26:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
@@ -590,7 +657,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 78,
+    "bids": 79,
     "posted": "2026-12-04T12:12:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Business-Service-Promotional-Flyer",
@@ -624,7 +691,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 26,
+    "bids": 27,
     "posted": "2026-12-03T11:32:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Brosur-Minimalis-Modern",
@@ -658,7 +725,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 60,
+    "bids": 61,
     "posted": "2026-12-03T10:04:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Instagram-Service-Poster-Design",
@@ -760,7 +827,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 168,
+    "bids": 169,
     "posted": "2026-12-03T06:27:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/visual-arts/Cinematic-Movie-Poster-Designer-Needed",
@@ -786,74 +853,6 @@
     "skill": "Reading the brief to find the one thing the poster must do",
     "pitch": "Hi, I'd love to design the poster for your short film. I'll build a minimalist, atmospheric layout with your protagonist front and centre, the Atlanta skyline behind her, and Shango and Oya inspired red and purple tones.",
     "ai": true
-   },
-   {
-    "id": "40846852",
-    "title": "Cozy Cafe Promo Poster Design",
-    "brief": "I’m rolling out a limited-time discount on selected menu items and want a single poster that looks as inviting as a fresh cup of coffee. The vibe should feel warm, cozy, and earthy—think cream and deep browns that echo our café’s interior. Clear, readable typography is crucial so that the promotion title, each item name, and its new discounted price pop at first glance. Please leave room for: • our logo (I’ll supply a PNG) • mouth-watering product photos—use either my shots or high-quality stock coffee and pastry images that match the palette • footer details: valid dates, address, and social handles Deliverables I need within 3 days: • Print-ready A4 PDF at 300 DPI • Social-media version (1",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 135,
-    "posted": "2026-12-02T13:25:07.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Cafe-Promo-Poster-Design",
-    "beginner": true,
-    "summary": "Cafe wants a warm, cozy A4 promo poster for discounted menu items with logo, photos, and footer details.",
-    "practice": {
-     "q": "What must stand out first at a glance on this poster?",
-     "options": [
-      "The logo and café address",
-      "The promotion title and discounted prices",
-      "The social media handles"
-     ],
-     "right": 1,
-     "why": "The client wants the promo title, item names, and new discounted prices to pop immediately. Those are the sales hook. Logo and footer matter, but they support the offer rather than leading it.",
-     "need": "I'll design a warm, readable promo poster that makes your discounted prices impossible to miss.",
-     "keys": [
-      "discounted",
-      "poster",
-      "readable"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "I can create a warm cream-and-brown A4 poster where your promo title and discounted prices stand out first, with clear item names and room for your logo and photos. I'll deliver a 300 DPI print PDF plus a social version within 3 days. Would you like to share your logo and menu items to start?",
-    "ai": true
-   },
-   {
-    "id": "40846843",
-    "title": "Cozy Café BOGO Poster Design",
-    "brief": "I’m preparing a “buy one drink, get one free” coffee-only promotion and need a graphic designer who can translate that message into a warm, appetising poster. The look I have in mind echoes our café’s earth-tone palette—creamy beiges, rich browns, and other muted neutrals that instantly feel cosy and inviting. Clear, legible typography is essential because the poster must showcase the promotion title, menu items, individual prices, valid dates, our location, and social media handles without crowding the layout. Please leave dedicated room for our café logo and a product photo area. If I don’t supply images in time, feel free to use high-quality stock visuals of coffee and pastries that match",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 112,
-    "posted": "2026-12-02T13:23:01.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Cozy-Caf-BOGO-Poster-Design",
-    "beginner": true,
-    "summary": "Client wants a warm earth-toned BOGO coffee poster with clear text, logo space, and photo area.",
-    "practice": {
-     "q": "Which element must stay clearly legible and uncrowded above all else?",
-     "options": [
-      "The café logo colors",
-      "Promotion title, prices, dates, and handles",
-      "The stock photo style"
-     ],
-     "right": 1,
-     "why": "The offer details must be instantly readable, and the cozy palette is secondary. Plan the layout around the text hierarchy first, then add the warm colors and reserved logo and photo spaces.",
-     "need": "I'll create a warm earth-tone BOGO coffee poster with clear text and reserved logo and photo areas.",
-     "keys": [
-      "bogo",
-      "coffee",
-      "legible"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Turning a client's brief into a clear poster layout",
-    "pitch": "Hi, I can design your Buy One Drink Get One Free coffee poster in warm beige and brown tones. I'll make the promotion title, prices, dates, and social handles easy to read, with clear space for your logo and product photo. Would you like me to send a rough layout first?",
-    "ai": true
    }
   ],
   "cv": [
@@ -864,16 +863,12 @@
     "min": 26,
     "max": 326,
     "cur": "USD",
-    "bids": 99,
+    "bids": 104,
     "posted": "2026-12-08T18:28:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a banking-focused CV rewrite, ATS-optimised, in Word and PDF, also suitable for sales and admin roles.",
-    "lesson": "cv3",
-    "skill": "Targeting one lead role while keeping others visible",
-    "pitch": "Hi, I read your brief for a banking-focused CV rewrite. I'll build an ATS-friendly CV led by banking keywords, with sales and admin strengths clearly visible, delivered as editable Word and PDF. Would you like me to start with a short draft summary for your review?",
     "practice": {
      "q": "Which role should the CV lead with, given the client mentions banking, sales, admin and engineering?",
      "options": [
@@ -889,7 +884,11 @@
       "ats",
       "word"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Targeting one lead role while keeping others visible",
+    "pitch": "Hi, I read your brief for a banking-focused CV rewrite. I'll build an ATS-friendly CV led by banking keywords, with sales and admin strengths clearly visible, delivered as editable Word and PDF. Would you like me to start with a short draft summary for your review?",
+    "ai": true
    },
    {
     "id": "40854912",
@@ -898,7 +897,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 28,
+    "bids": 29,
     "posted": "2026-12-07T16:21:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-management/Simple-Data-Entry-Cover-Letter",
@@ -1002,16 +1001,12 @@
     "min": 20,
     "max": 165,
     "cur": "USD",
-    "bids": 124,
+    "bids": 158,
     "posted": "2026-12-09T10:23:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Soft-Feminine-Canva-Journal-Template",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants 4 editable B5 soft feminine journal templates on Canva, two with custom goal-tracking fields.",
-    "lesson": "ig2",
-    "skill": "Reading the brief to find the exact deliverable",
-    "pitch": "Hi, I'd love to create your four editable B5 journal templates in Canva, with the goal tracker and rating fields built into two of the pages. I'll keep the look soft and feminine but distinctive, and make sure everything is easy to edit and print at home or professionally.",
     "practice": {
      "q": "What does the client actually need delivered for this job?",
      "options": [
@@ -1027,7 +1022,11 @@
       "canva",
       "custom fields"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Reading the brief to find the exact deliverable",
+    "pitch": "Hi, I'd love to create your four editable B5 journal templates in Canva, with the goal tracker and rating fields built into two of the pages. I'll keep the look soft and feminine but distinctive, and make sure everything is easy to edit and print at home or professionally.",
+    "ai": true
    },
    {
     "id": "40857863",
@@ -1036,16 +1035,12 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 38,
+    "bids": 52,
     "posted": "2026-12-09T09:05:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Edit-Engaging-Instagram-Reels",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants short Instagram Reels edited with clean cuts, good pacing, and upload-ready formatting.",
-    "lesson": "ig5",
-    "skill": "Cutting for the hook, not the decoration",
-    "pitch": "Hi, I'd love to edit your Instagram Reels. I'll deliver each one with a strong hook in the first two seconds, tight pacing, and a clean 9:16 export ready to upload. Would you like to see a sample cut first?",
     "practice": {
      "q": "What does the client REALLY need beyond 'make it look nice'?",
      "options": [
@@ -1061,7 +1056,11 @@
       "pacing",
       "upload"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Cutting for the hook, not the decoration",
+    "pitch": "Hi, I'd love to edit your Instagram Reels. I'll deliver each one with a strong hook in the first two seconds, tight pacing, and a clean 9:16 export ready to upload. Would you like to see a sample cut first?",
+    "ai": true
    },
    {
     "id": "40857063",
@@ -1070,16 +1069,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 20,
+    "bids": 22,
     "posted": "2026-12-08T21:23:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Daily-Instagram-Content-Creation-40857063",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants 4 daily Instagram posts (mix of Reels and photos) promoting digital products or online services with polished, on-brand visuals and captions.",
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can help you post 4 engaging Reels and photo posts a day that make your digital products and online services easy to understand and want. Each post will have a clear offer and a call to action in the caption. Would you like me to send a sample post for your review first?",
     "practice": {
      "q": "What does the client REALLY need from these 4 daily posts?",
      "options": [
@@ -1095,7 +1090,11 @@
       "daily",
       "reels"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can help you post 4 engaging Reels and photo posts a day that make your digital products and online services easy to understand and want. Each post will have a clear offer and a call to action in the caption. Would you like me to send a sample post for your review first?",
+    "ai": true
    },
    {
     "id": "40856754",
@@ -1104,7 +1103,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 45,
+    "bids": 48,
     "posted": "2026-12-08T16:45:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Transfer-YouTube-videos-Rumble-Facebook",
@@ -1138,7 +1137,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 119,
+    "bids": 123,
     "posted": "2026-12-08T05:44:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833",
@@ -1172,7 +1171,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 50,
+    "bids": 52,
     "posted": "2026-12-07T23:23:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social",
@@ -1198,6 +1197,40 @@
     "skill": "Building trust with a balanced content mix",
     "pitch": "I can build a consistent Instagram and Facebook plan that mixes helpful tips, behind-the-scenes brand stories, and customer testimonials. Each post will suit its platform's format and feel authentic to your brand. Would you like to see a sample week of posts?",
     "ai": true
+   },
+   {
+    "id": "40854732",
+    "title": "Grow MistnMiles Instagram Enquiries",
+    "brief": "I need ongoing Instagram management for MistnMiles, a travel and tourism brand, with the main goal of generating more travel package enquiries. The content should focus primarily on Domestic trips and Friends and family trip packages, targeting Friends planning group getaways, Families planning holidays, and Couples planning short breaks. Your monthly work will include: - Creating 12–16 engaging Instagram Reels - Posting daily Instagram Stories - Designing travel package posters and promotional content - Editing videos and creating trend-based Reels - Managing the Instagram page and responding to customer enquiries - Driving organic growth and qualified travel leads I need creative, consiste",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 28,
+    "posted": "2026-12-07T14:04:48.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Grow-MistnMiles-Instagram-Enquiries",
+    "beginner": false,
+    "ai": true,
+    "summary": "Monthly Instagram management for a travel brand: Reels, daily Stories, package posters, and replies to enquiries to drive travel leads.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help MistnMiles get more travel package enquiries on Instagram. I'll plan 12-16 Reels and posters aimed at friends, families and couples, each with a clear call to reply or message. Would you like a sample post plan for next month?",
+    "practice": {
+     "q": "What is the main goal of this Instagram work, beyond looking good?",
+     "options": [
+      "Gain as many followers as possible",
+      "Generate more travel package enquiries",
+      "Post as many Reels as possible"
+     ],
+     "right": 1,
+     "why": "The brief says the main goal is more travel package enquiries. Pretty content matters only if it moves people to ask about a trip, so every post should lead to a clear next step.",
+     "need": "I'll build Reels and posters that turn MistnMiles followers into travel package enquiries.",
+     "keys": [
+      "travel",
+      "enquiries",
+      "reels"
+     ]
+    }
    },
    {
     "id": "40854698",
@@ -1271,10 +1304,10 @@
     "id": "40853914",
     "title": "Facebook Ads for Stump Grinding",
     "brief": "I'm looking for an experienced Facebook Ads specialist to create and scale ads for my part-time stump grinding business. Key Objectives: - Primary goal: Get more local bookings or appointments. Ideal Skills and Experience: - Proven track record in generating local service appointments through Facebook Ads. - Ability to create engaging ad content and visuals. - Experience in scaling ads to improve performance and increase bookings. - Knowledge of targeting and optimizing for local audiences. Please provide examples of past work and success metrics.",
-    "min": 135,
-    "max": 406,
+    "min": 136,
+    "max": 407,
     "cur": "USD",
-    "bids": 124,
+    "bids": 125,
     "posted": "2026-12-07T04:18:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ad-planning-buying/Facebook-Ads-for-Stump-Grinding",
@@ -1342,7 +1375,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 54,
+    "bids": 55,
     "posted": "2026-12-06T15:44:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Posts-Ads",
@@ -1367,11 +1400,45 @@
     "skill": ""
    },
    {
+    "id": "40848859",
+    "title": "Organic Social Media Content Creator – Photoshop, Canva & CapCut ($5/Week)",
+    "brief": "We are looking for a creative, reliable and detail-oriented Organic Content Creator for a long-term freelance collaboration. **Budget: $5 per week** **Responsibilities:** - Create 1–2 original content sets per week, including posts, stories and reels. - Create authentic, human-made content without using AI-generated content. - Design graphics using Adobe Photoshop and Canva. - Edit short-form videos using CapCut. - Write appropriate captions and hashtags. - Publish approved content on Facebook, LinkedIn and TikTok. - Repurpose the same content across different platforms where appropriate. - Maintain consistent branding and visual quality. - Make necessary revisions based on feedback. - Submi",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 61,
+    "posted": "2026-12-03T15:50:57.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Organic-Social-Media-Content-Creator",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a reliable freelancer for 1-2 sets of human-made Instagram/FB/LinkedIn/TikTok content per week using Photoshop, Canva and CapCut, for $5/week.",
+    "lesson": "ig2",
+    "skill": "Matching content to what the client truly needs",
+    "pitch": "I'd love to help with your weekly organic content. I'll deliver 1-2 consistent, on-brand sets of human-made posts, stories and reels in Canva, Photoshop and CapCut, ready for Facebook, LinkedIn and TikTok. Would you like to see a sample post style first?",
+    "practice": {
+     "q": "Which part of this brief matters most to the client beyond just making pretty posts?",
+     "options": [
+      "Creating posts that look good",
+      "Consistent, on-brand, human-made content on a schedule",
+      "Using AI tools to save time"
+     ],
+     "right": 1,
+     "why": "The client stresses consistency, branding and authentic human work, not just attractive designs. Reliability across weekly deliveries is what makes this a long-term collaboration.",
+     "need": "I'll deliver consistent, on-brand weekly posts and reels you can publish across platforms.",
+     "keys": [
+      "consistent",
+      "branding",
+      "human-made"
+     ]
+    }
+   },
+   {
     "id": "40848355",
     "title": "Social Media Overhaul",
     "brief": "I am looking for someone who has dealt with successful brand/saas launches to help with my socials, creation, roadmap advice.",
     "min": 16,
-    "max": 135,
+    "max": 136,
     "cur": "USD",
     "bids": 138,
     "posted": "2026-12-03T09:54:16.000Z",
@@ -1398,74 +1465,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I saw you need help with socials for your brand or SaaS launch. I can map out a simple post roadmap tied to your launch date and create the posts to match. Which launch are you planning first?",
-    "ai": true
-   },
-   {
-    "id": "40847277",
-    "title": "ASMR Camping Channel Social Media Management",
-    "brief": "I run a ASMR-style solo-camping channel on YouTube, plus matching Instagram and Facebook pages. My top priority is to boost YouTube subscriber numbers and video views while also keeping the other platforms active and engaging. Here’s what I need help with day-to-day: • Turn my raw camping footage into engaging short-form clips (Reels, Shorts, Stories) that fit each platform’s specs. • Craft compelling titles, captions, and hashtag sets that highlight the relaxing ASMR angle of the content. • Monitor and reply to comments and direct messages so viewers feel heard and encouraged to subscribe. I already film and archive all trips, so you’ll always have fresh material. If you have experience gro",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 25,
-    "posted": "2026-12-02T18:12:03.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/ASMR-Camping-Channel-Social-Media",
-    "beginner": false,
-    "summary": "Client wants short-form clips, ASMR-style titles/captions/hashtags, and comment/DM replies to grow YouTube subs and views across Instagram and Facebook.",
-    "practice": {
-     "q": "Which of the client's tasks is the TOP priority that every other task should support?",
-     "options": [
-      "Growing YouTube subscribers and views",
-      "Posting daily on every platform",
-      "Filming new camping trips"
-     ],
-     "right": 0,
-     "why": "The brief ranks YouTube growth first. Clips, captions and replies are tools for that goal, so every choice should point back to subscribers and views.",
-     "need": "I'll turn your camping footage into calm, ASMR-style clips and captions that send viewers to subscribe on YouTube.",
-     "keys": [
-      "youtube",
-      "subscriber",
-      "asmr"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Tying every post to one clear conversion goal",
-    "pitch": "Hi, I'd love to help grow your ASMR camping YouTube channel. I'll cut your footage into calm Reels and Shorts with captions and hashtags that point viewers to subscribe. Would you like me to start with a sample clip from your latest trip?",
-    "ai": true
-   },
-   {
-    "id": "40846949",
-    "title": "Design 3 Meta Ad Creatives - All Placement Sizes",
-    "brief": "We need three static ad creatives for a Meta (Facebook and Instagram) campaign promoting Sellable Influencers, a creator network where influencers register for brand deals and ambassadorships. DELIVERABLES - 3 creative concepts - Each one resized to all four Meta ad sizes: 1080x1080 square, 1080x1350 vertical (4:5 feed), 1080x1920 vertical (9:16 Stories and Reels), and 1200x628 landscape - 12 final exports in total, PNG or JPG - Editable source files in Figma or Canva, your choice Each concept must be rebuilt properly for every ratio, not stretched or cropped from a single master. Text and graphics should be repositioned so each size reads well on its own. BRAND Colours: deep orange #C95405,",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 154,
-    "posted": "2026-12-02T14:34:33.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/advertisement-design/Design-Meta-Creatives-All-Placement",
-    "beginner": true,
-    "summary": "Three Meta ad creatives for a creator network, each rebuilt in four sizes (12 exports), editable Figma/Canva files.",
-    "practice": {
-     "q": "Why must each ad size be rebuilt separately instead of stretched or cropped from one master design?",
-     "options": [
-      "Each ratio needs its own layout so text and graphics read well",
-      "Stretching is faster and clients accept it",
-      "Meta only accepts one size per campaign"
-     ],
-     "right": 0,
-     "why": "Each placement shows the ad in a different shape, so text and visuals must be repositioned for each one. Stretching or cropping breaks readability. Rebuild the layout per ratio, not just resize it.",
-     "need": "I'll build your three Sellable Influencers ad concepts, each rebuilt in all four Meta sizes.",
-     "keys": [
-      "sellable influencers",
-      "four sizes",
-      "figma"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Rebuilding one ad concept cleanly across multiple placement ratios",
-    "pitch": "I'll design three Sellable Influencers ad concepts, each rebuilt properly for all four Meta sizes in your brand orange. You'll get 12 exports plus editable Figma or Canva files. Would a particular tone for the creator audience work best for you?",
     "ai": true
    }
   ]
