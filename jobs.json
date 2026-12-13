@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 38
+    "got": 43
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 34
+    "got": 36
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 13
+    "got": 10
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 27
+    "got": 26
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 27
+    "got": 35
    },
    {
     "svc": "ig",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
-   "not english": 18,
-   "off-topic": 836,
-   "excluded": 175,
+   "excluded": 167,
+   "too big": 21,
    "kept": 57,
-   "too big": 19,
-   "scam": 7,
-   "expert": 2
+   "off-topic": 857,
+   "not english": 15,
+   "scam": 4
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
+   "ok": 20,
    "fail": 0,
    "lastError": null,
    "dropped": 15
   }
  },
- "updated": "2026-12-13T04:22:58.721Z",
+ "updated": "2026-12-13T21:30:11.644Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -238,27 +237,91 @@
  "counts": {
   "wf": 20,
   "cv": 3,
-  "ig": 13
+  "ig": 14
  },
  "services": {
   "wf": [
+   {
+    "id": "40864289",
+    "title": "Colorful 2027 A4 Calendar",
+    "brief": "I need a 2027 monthly calendar designed as a print-ready PDF. The calendar should use a colorful and modern style while remaining clear, practical, and easy to read. Please create all 12 monthly pages in A4 size, with accurate dates and a clean layout suitable for printing. The final deliverable should be a high-quality printable PDF.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 54,
+    "posted": "2026-12-13T12:07:12.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Colorful-Calendar",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a colorful, modern, print-ready A4 PDF calendar for 2027 with 12 accurate monthly pages.",
+    "lesson": "wf5",
+    "skill": "Hitting every printable spec the client names",
+    "pitch": "Hi, I'd love to design your colorful 2027 A4 calendar. I'll deliver all 12 monthly pages with accurate dates and a clean, print-ready PDF layout. Would you like to see a sample month first?",
+    "practice": {
+     "q": "What does the client REALLY need from this 2027 calendar job?",
+     "options": [
+      "Just a plain, basic date grid",
+      "Colorful, accurate, print-ready 12-page A4 PDF",
+      "A digital animated calendar for social media"
+     ],
+     "right": 1,
+     "why": "Good read. The brief asks for colour and style, but accurate dates and a clean, printable A4 layout matter just as much. Hit both, and the client will trust you with the next job.",
+     "need": "I'll design your colourful 2027 A4 calendar with accurate dates and a clean, print-ready PDF.",
+     "keys": [
+      "colorful",
+      "print-ready",
+      "accurate dates"
+     ]
+    }
+   },
+   {
+    "id": "40864027",
+    "title": "Greek Gyros Shop Logo Design",
+    "brief": "I need a logo designed for my new gyros shop, along with resized versions for poster use. The logo should have a Traditional Greek and Mediterranean style and feature the shop name in English letters only. Please create a clean, memorable design that works well across posters and other promotional materials. I will also need the final logo artwork resized and formatted for my poster dimensions. Please provide high-resolution, print-ready files as well as editable source files.",
+    "min": 20,
+    "max": 163,
+    "cur": "USD",
+    "bids": 132,
+    "posted": "2026-12-13T07:27:17.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Greek-Gyros-Shop-Logo-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a Greek/Mediterranean-style logo for a gyros shop, in English letters, resized for posters, with print-ready and editable files.",
+    "lesson": "wf3",
+    "skill": "Designing one logo that works at every size",
+    "pitch": "Hi, I'd love to design your gyros shop logo in a clean Traditional Greek and Mediterranean style, with the shop name in English letters. I'll deliver high-resolution, print-ready files, resized for your poster dimensions, plus editable source files.",
+    "practice": {
+     "q": "Which deliverable matters most to this client: the logo design itself, or making sure it works at poster sizes?",
+     "options": [
+      "Only the logo design, nothing else",
+      "A logo that works across poster sizes",
+      "A full flyer layout with prices and text"
+     ],
+     "right": 1,
+     "why": "The client wants one memorable logo that stays clean at every size, plus resized poster versions. Think about how it will be used, not only how it looks on screen.",
+     "need": "I'll design a Greek-style gyros logo and deliver print-ready and editable files sized for your posters.",
+     "keys": [
+      "logo",
+      "poster",
+      "print-ready"
+     ]
+    }
+   },
    {
     "id": "40863405",
     "title": "Design a Silent Rain Poster",
     "brief": "I need a striking poster design for “The Silent Rain” that creates a mysterious and suspenseful mood. The visual should focus on a lone person standing in the rain, portrayed as a dark silhouette. The final design should feel cinematic, atmospheric, and visually compelling, using rain, lighting, shadows, and composition to build suspense. Please provide a high-resolution, print-ready final poster file along with the editable source file.",
     "min": 174,
-    "max": 521,
+    "max": 522,
     "cur": "USD",
-    "bids": 154,
+    "bids": 169,
     "posted": "2026-12-12T19:37:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Design-Silent-Rain-Poster",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a cinematic, suspenseful poster for 'The Silent Rain': a lone dark silhouette in the rain, print-ready.",
-    "lesson": "wf5",
-    "skill": "Building mood and focus with a single strong visual",
-    "pitch": "Hi, I'd love to design the poster for The Silent Rain. I'll build a dark, cinematic silhouette of a lone figure in the rain, using light and shadow to create suspense, and deliver a print-ready file plus the editable source. Would you like to see a rough mood concept first?",
     "practice": {
      "q": "What does the client REALLY need from this poster?",
      "options": [
@@ -274,7 +337,11 @@
       "suspense",
       "print-ready"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Building mood and focus with a single strong visual",
+    "pitch": "Hi, I'd love to design the poster for The Silent Rain. I'll build a dark, cinematic silhouette of a lone figure in the rain, using light and shadow to create suspense, and deliver a print-ready file plus the editable source. Would you like to see a rough mood concept first?",
+    "ai": true
    },
    {
     "id": "40863015",
@@ -283,16 +350,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 39,
+    "bids": 42,
     "posted": "2026-12-12T12:04:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/digital-design/Elegant-Digital-Wedding-Invitation-40863015",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants an elegant, traditional digital wedding invitation with gold details on a cream background.",
-    "lesson": "wf4",
-    "skill": "Reading the client's style words before designing",
-    "pitch": "Hi, I'd love to create your elegant digital wedding invitation. I'll deliver a classic layout with refined gold details on a cream background, plus two quick revisions included. Would you like to see a sample direction first?",
     "practice": {
      "q": "What does the client REALLY need from this design?",
      "options": [
@@ -308,7 +371,11 @@
       "gold",
       "cream"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Reading the client's style words before designing",
+    "pitch": "Hi, I'd love to create your elegant digital wedding invitation. I'll deliver a classic layout with refined gold details on a cream background, plus two quick revisions included. Would you like to see a sample direction first?",
+    "ai": true
    },
    {
     "id": "40862786",
@@ -351,7 +418,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 93,
+    "bids": 95,
     "posted": "2026-12-11T11:10:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/excel/Digital-Christmas-Planning-Checklist",
@@ -419,7 +486,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 231,
+    "bids": 238,
     "posted": "2026-12-11T05:29:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Restaurant-Discount-Flyer-Design",
@@ -519,7 +586,7 @@
     "title": "**Instagram News Content Creator & Poster Designer (Toronto | Long-Term | Remote)**",
     "brief": "**About Us** We're a fast-growing Instagram news page covering Toronto, the GTA and Canada. We share true, timely and eye-catching news with a large and engaged audience. We're looking for a creative, reliable freelancer to join us long-term and help take the page to the next level. **What You'll Do** - Follow major Toronto and Canadian news pages (like 6ixBuzz, Toronto Culture, RTN, blogTO, Narcity Toronto, CP24 and CityNews Toronto) to spot trending stories early - Confirm every story with a trusted source (CP24, CTV, CBC, Global News, Toronto Police or government websites) before posting. We only post 100% true news. - Design bold, eye-catching news posters with short, punchy headlines, u",
     "min": 174,
-    "max": 521,
+    "max": 522,
     "cur": "USD",
     "bids": 138,
     "posted": "2026-12-09T19:06:13.000Z",
@@ -555,7 +622,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 90,
+    "bids": 92,
     "posted": "2026-12-09T13:41:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Royal-Cloud-Kitchen-Menu-Design",
@@ -589,7 +656,7 @@
     "min": 26,
     "max": 323,
     "cur": "USD",
-    "bids": 229,
+    "bids": 230,
     "posted": "2026-12-09T12:52:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/School-Services-Portfolio-Design",
@@ -691,7 +758,7 @@
     "min": 20,
     "max": 163,
     "cur": "USD",
-    "bids": 214,
+    "bids": 213,
     "posted": "2026-12-08T12:24:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Flyer-for-Blue-Mountains-Tours",
@@ -759,7 +826,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 34,
+    "bids": 37,
     "posted": "2026-12-07T16:11:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/digital-design/Digital-Corporate-Furniture-Catalogs",
@@ -827,7 +894,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 69,
+    "bids": 70,
     "posted": "2026-12-07T11:34:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Product-Catalogue-Design-40854529",
@@ -853,74 +920,6 @@
     "skill": "Briefing the client: reading what they really need",
     "pitch": "Hi, I'd love to design your product catalogue. I'll create a clean, consistent layout with clear product sections, space for images and details, and a print-ready PDF plus the editable source file. Would you like to share your logo and product list so I can start?",
     "ai": true
-   },
-   {
-    "id": "40853239",
-    "title": "Desain Poster Edukasi Publik",
-    "brief": "Saya membutuhkan desain poster edukasi atau informasi untuk masyarakat umum. Poster harus menyampaikan ajakan melakukan sesuatu dengan pesan yang jelas, mudah dipahami, dan menarik secara visual. Buat desain yang komunikatif, rapi, serta mampu menarik perhatian audiens dari berbagai kalangan. Hasil akhir diharapkan siap digunakan untuk kebutuhan publikasi.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 22,
-    "posted": "2026-12-06T16:26:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Desain-Poster-Edukasi-Publik",
-    "beginner": true,
-    "summary": "Client wants an educational public poster that clearly calls people to take action, easy to understand and visually eye-catching.",
-    "practice": {
-     "q": "What does the client REALLY need from this poster?",
-     "options": [
-      "A clear call to action people can follow",
-      "A decorative poster with lots of artwork",
-      "A long text explaining the full topic"
-     ],
-     "right": 0,
-     "why": "A public education poster only works if one clear action stands out in seconds. Lead with the ajakan, keep the text short, and let the visuals support that single message.",
-     "need": "I'll design a clean, eye-catching poster with one clear call to action, ready for print.",
-     "keys": [
-      "ajakan",
-      "jelas",
-      "publikasi"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the call to action impossible to miss",
-    "pitch": "Halo, saya tertarik mengerjakan poster edukasi publik Anda. Saya akan membuat desain yang menonjolkan satu ajakan yang jelas, dengan teks singkat dan visual yang mudah dibaca dari jarak jauh, siap cetak. Apakah ada topik atau warna khusus yang Anda inginkan?",
-    "ai": true
-   },
-   {
-    "id": "40852648",
-    "title": "Dark Cinematic Film Poster (READ)",
-    "brief": "Looking for a creative graphic designer to design a theatrical poster for an independent feature film (Sci-Fi Drama). Budget: $50 (fixed project). NON NEGOTIABLE Looking for someone with experience in cinematic movie posters, strong typography, photo manipulation and visual storytelling. Please share your portfolio, specifically movie posters or film key art. This is a one-time project with potential for future collaborations. *****DM with your work samples and availability. Check out previous poster of my films on insta @nilanj.films",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 102,
-    "posted": "2026-12-06T07:17:58.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Dark-Cinematic-Film-Poster",
-    "beginner": true,
-    "summary": "Client wants a dark, theatrical poster for an indie sci-fi drama; $50 fixed, needs cinematic style, typography and photo manipulation.",
-    "practice": {
-     "q": "Which part of this brief matters most to the client, given the $50 fixed budget?",
-     "options": [
-      "Matching the dark, cinematic film-poster style",
-      "Delivering a fast, cheap flyer with any layout",
-      "Adding lots of text and prices to the design"
-     ],
-     "right": 0,
-     "why": "The client is asking for a moody cinematic look, not a generic flyer. Read the brief for the style words and the examples they point to before you quote.",
-     "need": "I'll create a dark, cinematic sci-fi poster with strong type and moody photo edits for your $50 budget.",
-     "keys": [
-      "cinematic",
-      "typography",
-      "poster"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Reading the brief for the real visual goal",
-    "pitch": "Hi, I read your brief for the sci-fi drama poster and I can create a dark, cinematic key art with strong typography and moody photo edits within your $50 budget. I'd deliver a print-ready layout with two revision rounds. Would you like to see a quick sample concept first?",
-    "ai": true
    }
   ],
   "cv": [
@@ -931,7 +930,7 @@
     "min": 13,
     "max": 26,
     "cur": "USD",
-    "bids": 120,
+    "bids": 125,
     "posted": "2026-12-12T07:26:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required",
@@ -965,7 +964,7 @@
     "min": 26,
     "max": 323,
     "cur": "USD",
-    "bids": 106,
+    "bids": 105,
     "posted": "2026-12-08T18:28:07.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite",
@@ -1029,22 +1028,120 @@
   ],
   "ig": [
    {
+    "id": "40864792",
+    "title": "Promotional Social Media Graphics",
+    "brief": "I need visually appealing social media or marketing graphics to promote a product or service. The designs should be clear, engaging, and suited for use across relevant promotional channels. Please provide polished, ready-to-publish graphics that communicate the key message effectively.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 9,
+    "posted": "2026-12-13T19:37:18.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Graphics",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants clear, engaging promotional social media graphics for a product or service, ready to publish across channels.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for promotional graphics and I can help you get your key message across clearly. I'll deliver clean, ready-to-post designs sized for Instagram and your other channels. Would you like to share your product details so I can start?",
+    "practice": {
+     "q": "What does the client REALLY need from these graphics?",
+     "options": [
+      "Pretty designs that look artistic",
+      "A clear key message that drives action",
+      "Many different fonts and colours"
+     ],
+     "right": 1,
+     "why": "Beautiful alone doesn't sell. The brief asks for a clear key message that communicates the offer effectively, so make the main message impossible to miss before anything decorative.",
+     "need": "I'll create clear, eye-catching graphics that put your key message front and centre.",
+     "keys": [
+      "promotional",
+      "key message",
+      "channels"
+     ]
+    }
+   },
+   {
+    "id": "40864125",
+    "title": "Modern Canva Graphics for Social Media",
+    "brief": "I need professional, attractive, and modern Canva designs for use on Instagram, Facebook, or LinkedIn. The designs should be creative, visually polished, and use strong colour combinations that suit social media. I value high-quality work, reliable on-time delivery, and clear, easy communication throughout the project. Please share examples of your previous Canva or social media design work when applying.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 61,
+    "posted": "2026-12-13T08:58:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/canva/Modern-Canva-Graphics-for-Social",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants modern, polished, colourful Canva graphics for Instagram, Facebook or LinkedIn, delivered on time with clear communication.",
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal: designing for results",
+    "pitch": "Hi, I can build modern Canva graphics sized and styled for Instagram, Facebook and LinkedIn, with strong colour pairings that stop the scroll. I'll deliver on schedule and keep you updated at every step. Would you like to share your brand colours and a few posts you admire?",
+    "practice": {
+     "q": "What does the client REALLY need beyond 'pretty' designs?",
+     "options": [
+      "Designs that look nice on their own",
+      "Designs that suit each platform and drive action",
+      "The most colours possible in every post"
+     ],
+     "right": 1,
+     "why": "Good coach move: the brief says 'attractive' and 'creative', but a post is only good if it suits the platform and makes people act. Pretty alone isn't the goal.",
+     "need": "I'll create on-brand Canva posts for each platform, built to stop the scroll.",
+     "keys": [
+      "social",
+      "polished",
+      "on-time"
+     ]
+    }
+   },
+   {
+    "id": "40863939",
+    "title": "Greyhound Racing Canva Templates",
+    "brief": "I need a set of editable Canva templates for greyhound racing events that I can update regularly for social media and promotional use. I’d like three seperate templates to cover weekly event announcements, special mention posts, and feature event promotions, with a consistent racing-focused visual style. Each design needs space for a logo, picture or video, race date, time and venue, trackside activities as well as dog names, trainers and race details. Templates should also accommodate prize information, sponsors and special offers where needed. Please provide polished, easy-to-edit Canva templates that allow me to quickly update event information while keeping a professional and engaging lo",
+    "min": 20,
+    "max": 163,
+    "cur": "USD",
+    "bids": 110,
+    "posted": "2026-12-13T06:08:37.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/canva/Greyhound-Racing-Canva-Templates",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants three editable Canva templates for greyhound racing posts: weekly events, special mentions, and feature promotions.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can build three editable Canva templates for your weekly announcements, special mentions and feature promotions, with clear slots for dog names, trainers, times, venue and prizes. Each will share one racing style so your posts look consistent.",
+    "practice": {
+     "q": "What does the client really need from these templates?",
+     "options": [
+      "Three quick editable templates for regular race updates",
+      "One stunning poster to post once for the season",
+      "A full social media strategy and posting calendar"
+     ],
+     "right": 0,
+     "why": "The brief asks for three reusable, easy-to-update Canva templates with a consistent racing look. Focus on editable slots for logo, media, date, time, venue, dog names, trainers, prizes and sponsors. Strategy and one-off art are not what's needed.",
+     "need": "I'll build three editable Canva templates for your greyhound racing posts, with clear slots for race details.",
+     "keys": [
+      "editable",
+      "race details",
+      "consistent"
+     ]
+    }
+   },
+   {
     "id": "40863116",
     "title": "Manage Social Media Content",
     "brief": "I need ongoing management for my Instagram, Facebook, and YouTube pages, focused on posting regular professional content. The work will include: - Creating short videos such as Reels and Shorts - Designing image posts and graphics - Writing tips, updates, and promotional captions with relevant hashtags - Designing thumbnails for video content - Preparing a monthly content plan I want consistent, engaging content that keeps all three platforms active and professionally maintained.",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 35,
+    "bids": 37,
     "posted": "2026-12-12T13:52:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Manage-Social-Media-Content",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants ongoing content for Instagram, Facebook, and YouTube: Reels, graphics, captions, thumbnails, and a monthly plan.",
-    "lesson": "ig5",
-    "skill": "Planning consistent content across multiple platforms",
-    "pitch": "I can keep your Instagram, Facebook, and YouTube pages active with a monthly content plan and consistent posts, including Reels, graphics, captions, and thumbnails. Each post will be clean, on-brand, and easy for your customers to act on. Which platform matters most to your business right now?",
     "practice": {
      "q": "What does the client REALLY need from this job?",
      "options": [
@@ -1060,40 +1157,10 @@
       "monthly",
       "thumbnails"
      ]
-    }
-   },
-   {
-    "id": "40862196",
-    "title": "Monthly Social Media Post Design",
-    "brief": "I need ongoing monthly design support for 10 professional social media posts, including a mix of engaging carousels and static creatives. The posts will be used across Instagram, Facebook, and LinkedIn, with a focus on promoting products or services and clearly communicating their benefits. Designs should be polished, brand-aligned, and optimized for each platform’s format while maintaining a consistent visual identity.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 104,
-    "posted": "2026-12-11T21:17:05.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Monthly-Social-Media-Post-Design",
-    "beginner": false,
-    "summary": "Client wants 10 monthly polished, brand-consistent carousels and static posts for Instagram, Facebook, and LinkedIn, promoting products and benefits.",
-    "practice": {
-     "q": "What does the client REALLY need from these 10 posts each month?",
-     "options": [
-      "Many different, eye-catching designs",
-      "Consistent branding that clearly sells the benefits",
-      "Posts that go viral on every platform"
-     ],
-     "right": 1,
-     "why": "Consistency and clear benefits matter more than novelty. Each post should look like it belongs to one brand and make the offer obvious. Pretty alone won't sell.",
-     "need": "I'll design 10 on-brand posts monthly that clearly show your product benefits on each platform.",
-     "keys": [
-      "brand",
-      "benefits",
-      "platform"
-     ]
     },
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your monthly posts. I'll design 10 on-brand carousels and static posts sized for Instagram, Facebook, and LinkedIn, with each benefit clearly visible. Would you like to see a sample layout first?",
+    "lesson": "ig5",
+    "skill": "Planning consistent content across multiple platforms",
+    "pitch": "I can keep your Instagram, Facebook, and YouTube pages active with a monthly content plan and consistent posts, including Reels, graphics, captions, and thumbnails. Each post will be clean, on-brand, and easy for your customers to act on. Which platform matters most to your business right now?",
     "ai": true
    },
    {
@@ -1103,7 +1170,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 75,
+    "bids": 80,
     "posted": "2026-12-11T07:19:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer",
@@ -1137,7 +1204,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 59,
+    "bids": 61,
     "posted": "2026-12-11T07:19:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-WhatsApp-Post-Designer-40861223",
@@ -1239,7 +1306,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-09T12:17:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Events-40858166",
@@ -1375,7 +1442,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 130,
+    "bids": 129,
     "posted": "2026-12-08T05:44:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Support-40855833",
@@ -1409,7 +1476,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 54,
+    "bids": 55,
     "posted": "2026-12-07T23:23:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Build-Brand-Trust-Through-Social",
@@ -1434,40 +1501,6 @@
     "lesson": "ig5",
     "skill": "Building trust with a balanced content mix",
     "pitch": "I can build a consistent Instagram and Facebook plan that mixes helpful tips, behind-the-scenes brand stories, and customer testimonials. Each post will suit its platform's format and feel authentic to your brand. Would you like to see a sample week of posts?",
-    "ai": true
-   },
-   {
-    "id": "40854732",
-    "title": "Grow MistnMiles Instagram Enquiries",
-    "brief": "I need ongoing Instagram management for MistnMiles, a travel and tourism brand, with the main goal of generating more travel package enquiries. The content should focus primarily on Domestic trips and Friends and family trip packages, targeting Friends planning group getaways, Families planning holidays, and Couples planning short breaks. Your monthly work will include: - Creating 12–16 engaging Instagram Reels - Posting daily Instagram Stories - Designing travel package posters and promotional content - Editing videos and creating trend-based Reels - Managing the Instagram page and responding to customer enquiries - Driving organic growth and qualified travel leads I need creative, consiste",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 30,
-    "posted": "2026-12-07T14:04:48.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Grow-MistnMiles-Instagram-Enquiries",
-    "beginner": false,
-    "summary": "Monthly Instagram management for a travel brand: Reels, daily Stories, package posters, and replies to enquiries to drive travel leads.",
-    "practice": {
-     "q": "What is the main goal of this Instagram work, beyond looking good?",
-     "options": [
-      "Gain as many followers as possible",
-      "Generate more travel package enquiries",
-      "Post as many Reels as possible"
-     ],
-     "right": 1,
-     "why": "The brief says the main goal is more travel package enquiries. Pretty content matters only if it moves people to ask about a trip, so every post should lead to a clear next step.",
-     "need": "I'll build Reels and posters that turn MistnMiles followers into travel package enquiries.",
-     "keys": [
-      "travel",
-      "enquiries",
-      "reels"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help MistnMiles get more travel package enquiries on Instagram. I'll plan 12-16 Reels and posters aimed at friends, families and couples, each with a clear call to reply or message. Would you like a sample post plan for next month?",
     "ai": true
    }
   ]
