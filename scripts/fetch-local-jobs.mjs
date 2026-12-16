@@ -21,6 +21,7 @@ const COUNTRIES = {
 };
 // Same ids as public/v211/js/cv.js IH.JOBS. Order matters: first match wins.
 const TYPES = [
+  ["learnership", /\b(learnerships?|internships?|interns?|bursary|bursaries|apprentice\w*|graduate (programme|program|trainee)|trainee|yes programme|youth employment service|work experience programme|in-?service training)\b/i, "learnership internship"],
   ["callcentre", /\b(call cent(re|er)|contact cent(re|er)|customer (service|care|support)|telesales|call agent|cx agent|helpdesk)\b/i, "call centre agent"],
   ["security", /\b(security (officer|guard)|guard|patroller|access control)\b/i, "security officer"],
   ["driver", /\b(driver|delivery|courier|rider|dispatch rider)\b/i, "driver delivery"],
@@ -31,7 +32,9 @@ const TYPES = [
   ["general", /\b(general worker|cleaner|cleaning|labourer|laborer|handyman|gardener|helper|loader|warehouse)\b/i, "general worker cleaner"],
 ];
 const SCAM = /\b(registration fee|application fee|pay (a|the|for) |deposit|training fee|uniform fee|send money|whats\s?app me|telegram|crypto|bitcoin|forex|investment|betting|casino|mlm|network marketing|commission only|work from home and earn|earn \$?\d+ (daily|per day))\b/i;
-const SENIOR = /\b(senior|manager|head of|director|lead|supervisor|engineer|developer|specialist|professional nurse|doctor|pharmacist|accountant|lecturer|5\+ years|\d{2,}\s*years)\b/i;
+const SENIOR = /\b(senior|manager|head of|director|lead|supervisor|professional nurse|doctor|pharmacist|lecturer|5\+ years|\d{2,}\s*years)\b/i;
+// Engineer/developer/accountant roles are only kept when they are learnerships or internships.
+const SKILLED = /\b(engineer|developer|specialist|accountant)\b/i;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const clean = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;|&amp;|&#\d+;/g, " ").replace(/\s+/g, " ").trim();
@@ -57,6 +60,7 @@ function keep(j, cc) {
   if (!j.t || !j.url || !/^https:\/\//.test(j.url)) return drop("bad"), false;
   if (SCAM.test(text)) return drop("scam"), false;
   if (SENIOR.test(j.t)) return drop("senior"), false;
+  if (SKILLED.test(j.t) && typeOf(j.t) !== "learnership") return drop("skilled"), false;
   if (j.posted && Date.now() - new Date(j.posted).getTime() > MAX_AGE_D * 864e5) return drop("old"), false;
   j.type = typeOf(j.t) || typeOf(j.snip);
   if (!j.type) return drop("no_type"), false;
