@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 32
+    "got": 40
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 30
+    "got": 29
    },
    {
     "svc": "wf",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 37
+    "got": 46
    },
    {
     "svc": "ig",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
-   "kept": 66,
+   "excluded": 189,
    "too big": 23,
-   "excluded": 170,
-   "off-topic": 812,
-   "not english": 4,
-   "scam": 3,
-   "old": 1
+   "kept": 69,
+   "off-topic": 810,
+   "not english": 6,
+   "scam": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 28,
+   "ok": 27,
    "fail": 0,
    "lastError": null,
-   "dropped": 18
+   "dropped": 17
   }
  },
- "updated": "2026-12-15T13:54:20.426Z",
+ "updated": "2026-12-16T08:31:28.995Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,11 +236,181 @@
  },
  "counts": {
   "wf": 18,
-  "cv": 2,
-  "ig": 13
+  "cv": 1,
+  "ig": 15
  },
  "services": {
   "wf": [
+   {
+    "id": "40869091",
+    "title": "Elegant Cafe Menu Design",
+    "brief": "I need a printed table menu for our cafe, designed in an elegant and premium style. The menu should include: - Food and drink names with prices - Short descriptions and ingredient details - Cafe logo, contact details, and social media Ideal skills and experience: - Graphic design expertise - Experience in creating elegant, premium-style menus - Proficiency in layout design for printed materials",
+    "min": 16,
+    "max": 136,
+    "cur": "USD",
+    "bids": 81,
+    "posted": "2026-12-16T04:50:13.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an elegant, premium printed table menu with prices, descriptions, ingredients, and cafe logo and contact details.",
+    "lesson": "wf4",
+    "skill": "Turning a vague style brief into a clear layout",
+    "pitch": "Hi, I'd love to design your premium cafe menu. I'll create an elegant print layout with clear prices, short ingredient descriptions, and your logo and contact details placed neatly. Would you like to share your current logo and a sample item list to start?",
+    "practice": {
+     "q": "What does the client REALLY need most from this menu design?",
+     "options": [
+      "Cheapest printing possible",
+      "Premium look plus easy-to-read prices and details",
+      "Digital menu for social media only"
+     ],
+     "right": 1,
+     "why": "Premium menus feel elegant but must still be easy to scan. Prices, names, and descriptions need clear hierarchy so guests can order quickly without strain.",
+     "need": "I'll design an elegant table menu with clear prices, descriptions, and your logo and contacts.",
+     "keys": [
+      "elegant",
+      "premium",
+      "printed"
+     ]
+    }
+   },
+   {
+    "id": "40869092",
+    "title": "Elegant Cafe Menu Design -- 2",
+    "brief": "I need a printed table menu for our cafe, designed in an elegant and premium style. The menu should include: - Food and drink names with prices - Short descriptions and ingredient details - Cafe logo, contact details, and social media Ideal skills and experience: - Graphic design expertise - Experience in creating elegant, premium-style menus - Proficiency in layout design for printed materials",
+    "min": 16,
+    "max": 136,
+    "cur": "USD",
+    "bids": 45,
+    "posted": "2026-12-16T04:50:13.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an elegant, premium printed table menu with items, prices, descriptions, and logo and contact details.",
+    "lesson": "wf3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your elegant cafe table menu. I'll create a clean, premium layout with clear item names, prices, short descriptions, and your logo and contact details, print-ready. Would you like to see a sample layout first?",
+    "practice": {
+     "q": "What does the client really need the menu to do for their customers?",
+     "options": [
+      "Look cheap so prices seem low",
+      "Look premium and make ordering easy",
+      "Show only the logo and contact info"
+     ],
+     "right": 1,
+     "why": "A premium menu is judged by layout, spacing, and clear hierarchy, not decoration. Make prices easy to scan and keep the style restrained so it feels upscale. Think about what a guest needs to decide quickly.",
+     "need": "I'll design an elegant, easy-to-read printed table menu for your cafe with clear pricing.",
+     "keys": [
+      "elegant",
+      "premium",
+      "printed"
+     ]
+    }
+   },
+   {
+    "id": "40868459",
+    "title": "Business Logo aur Branding Design",
+    "brief": "Main apne business ke liye professional logo, poster ya branding design banwana chahta hoon. Business ka naam final hai aur design uski identity ko clearly represent kare. Mujhe creative, clean aur memorable design chahiye jo social media, advertising aur print materials par use kiya ja sake. Final files high-quality aur editable format mein den.",
+    "min": 136,
+    "max": 407,
+    "cur": "USD",
+    "bids": 58,
+    "posted": "2026-12-15T18:25:49.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/branding/Business-Logo-aur-Branding-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a professional, editable logo/branding design for their business, usable on social media, ads and print.",
+    "lesson": "wf4",
+    "skill": "Turning a vague design request into a clear identity brief",
+    "pitch": "Hello, I can design a clean, memorable logo that clearly represents your business identity and works on social media, ads and print. I'll deliver high-quality, fully editable files in the formats you need. Would you like to share your business name and any colours or styles you prefer?",
+    "practice": {
+     "q": "What does the client REALLY need beyond just 'a logo'?",
+     "options": [
+      "Just a pretty picture to post online",
+      "A clear, memorable identity that works across all their materials",
+      "The cheapest design file possible"
+     ],
+     "right": 1,
+     "why": "They want a design that represents their business identity and works across social media, ads and print. Focus on clarity and consistency, not just looks, and deliver editable high-quality files.",
+     "need": "I'll create a clean, memorable logo that works across social media, ads and print, with editable files.",
+     "keys": [
+      "logo",
+      "identity",
+      "editable"
+     ]
+    }
+   },
+   {
+    "id": "40868160",
+    "title": "Online Door Catalog Creation",
+    "brief": "I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share online. The catalog should include: - Photos - Sizes - Colors - Technical details I will provide all the necessary information, ready to use. Ideal skills and experience: - Graphic design expertise - Experience creating detailed and visually appealing PDF catalogs - Attention to detail and ability to organize information effectively - Proficiency in design software like Adobe InDesign or similar Looking forward to your bids!",
+    "min": 11,
+    "max": 43,
+    "cur": "USD",
+    "bids": 32,
+    "posted": "2026-12-15T15:10:21.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a professional, shareable PDF catalog for their doors with photos, sizes, colors and technical details, using info they supply.",
+    "lesson": "wf4",
+    "skill": "Reading the brief to find the real deliverable",
+    "pitch": "Hi, I can turn your door photos, sizes, colours and technical details into a clean, professional PDF catalog that's easy to scroll and share online. I'll organise each door on its own page so customers find what they need fast. Would you like to see a sample layout first?",
+    "practice": {
+     "q": "What is the client actually providing, and what is the real deliverable?",
+     "options": [
+      "Client writes the design and you just format it",
+      "Client supplies ready content; you design a clean PDF catalog",
+      "You must source door photos and specs yourself"
+     ],
+     "right": 1,
+     "why": "The brief says all content is provided ready to use, so your job is layout and organization, not research or photography. Focus on making the catalog easy to scan and share.",
+     "need": "I'll turn your ready door photos and specs into a clean, shareable PDF catalog.",
+     "keys": [
+      "pdf",
+      "catalog",
+      "ready"
+     ]
+    }
+   },
+   {
+    "id": "40868161",
+    "title": "Online Door Catalog Creation -- 2",
+    "brief": "I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share online. The catalog should include: - Photos - Sizes - Colors - Technical details I will provide all the necessary information, ready to use. Ideal skills and experience: - Graphic design expertise - Experience creating detailed and visually appealing PDF catalogs - Attention to detail and ability to organize information effectively - Proficiency in design software like Adobe InDesign or similar Looking forward to your bids!",
+    "min": 11,
+    "max": 43,
+    "cur": "USD",
+    "bids": 24,
+    "posted": "2026-12-15T15:10:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a professional, shareable PDF catalog of their doors with photos, sizes, colors and technical details, all supplied.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and confirming the real deliverable",
+    "pitch": "Hi, I'd be glad to help with your door catalog. I'll arrange your photos, sizes, colors and technical details into a clean, easy-to-read PDF that's ready to share online. Could you send a sample of the specs so I can match your format?",
+    "practice": {
+     "q": "What does the client actually need you to produce, and what will they provide?",
+     "options": [
+      "A custom logo and brand identity for the doors",
+      "A clean, organized PDF catalog using their photos and specs",
+      "A website that sells the doors online"
+     ],
+     "right": 1,
+     "why": "Read the brief closely: they supply all content, so your job is layout and organization, not branding, web design, or sales. Clarify what is provided before quoting.",
+     "need": "I'll turn your door photos and specs into a clean, organized PDF catalog you can share online.",
+     "keys": [
+      "pdf",
+      "photos",
+      "catalog"
+     ]
+    }
+   },
    {
     "id": "40867977",
     "title": "Event Flyer or Poster Design",
@@ -249,16 +418,12 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 50,
+    "bids": 79,
     "posted": "2026-12-15T13:13:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants an engaging, clear event flyer/poster for digital sharing and print, with editable source and high-res export.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: clarifying the flyer's real goal",
-    "pitch": "Hi, I'd love to make your event flyer. I'll lay it out so the date, time and venue stand out at a glance, in a layout that works on WhatsApp and in print. I'll send the editable source file plus a high-resolution export. Would you like to share the event details and any brand colours?",
     "practice": {
      "q": "What does the client REALLY need the flyer to achieve first?",
      "options": [
@@ -274,7 +439,11 @@
       "digital",
       "print"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: clarifying the flyer's real goal",
+    "pitch": "Hi, I'd love to make your event flyer. I'll lay it out so the date, time and venue stand out at a glance, in a layout that works on WhatsApp and in print. I'll send the editable source file plus a high-resolution export. Would you like to share the event details and any brand colours?",
+    "ai": true
    },
    {
     "id": "40866509",
@@ -283,16 +452,12 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 48,
+    "bids": 53,
     "posted": "2026-12-14T18:38:00.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Modern-Restaurant-Discount-Flyer",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a clean, modern social-media restaurant flyer with a bold, easy-to-read percentage-off discount, plus editable source files.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a clean, modern restaurant flyer where your percentage-off discount is the first thing people see. I'll deliver a social-media-ready version plus editable source files so you can reuse it. Would you like to see a sample layout first?",
     "practice": {
      "q": "What should be the most prominent element on this flyer, based on what the client really needs?",
      "options": [
@@ -308,7 +473,11 @@
       "social-media",
       "editable"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a clean, modern restaurant flyer where your percentage-off discount is the first thing people see. I'll deliver a social-media-ready version plus editable source files so you can reuse it. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40865891",
@@ -317,7 +486,7 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 70,
+    "bids": 72,
     "posted": "2026-12-14T11:28:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Thumbnail-design",
@@ -351,16 +520,12 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 44,
+    "bids": 47,
     "posted": "2026-12-14T09:18:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Enhance-PDF-for-Professional-Printing",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a low-res pixelated PDF pamphlet enhanced to sharp, print-ready quality while keeping its original design and branding.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming what must stay the same",
-    "pitch": "Hi, I read your brief and can sharpen the pixelated pamphlet while keeping your existing layout, colours and fonts intact. I'll also set the dimensions, margins and resolution so it prints cleanly. Would you like me to send a quick sample of the before and after?",
     "practice": {
      "q": "What does the client REALLY need from this job?",
      "options": [
@@ -376,7 +541,11 @@
       "existing design",
       "branding"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: confirming what must stay the same",
+    "pitch": "Hi, I read your brief and can sharpen the pixelated pamphlet while keeping your existing layout, colours and fonts intact. I'll also set the dimensions, margins and resolution so it prints cleanly. Would you like me to send a quick sample of the before and after?",
+    "ai": true
    },
    {
     "id": "40864289",
@@ -385,7 +554,7 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 67,
+    "bids": 68,
     "posted": "2026-12-13T12:07:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Colorful-Calendar",
@@ -417,9 +586,9 @@
     "title": "Greek Gyros Shop Logo Design",
     "brief": "I need a logo designed for my new gyros shop, along with resized versions for poster use. The logo should have a Traditional Greek and Mediterranean style and feature the shop name in English letters only. Please create a clean, memorable design that works well across posters and other promotional materials. I will also need the final logo artwork resized and formatted for my poster dimensions. Please provide high-resolution, print-ready files as well as editable source files.",
     "min": 19,
-    "max": 161,
+    "max": 160,
     "cur": "USD",
-    "bids": 163,
+    "bids": 164,
     "posted": "2026-12-13T07:27:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Greek-Gyros-Shop-Logo-Design",
@@ -451,9 +620,9 @@
     "title": "Design a Silent Rain Poster",
     "brief": "I need a striking poster design for “The Silent Rain” that creates a mysterious and suspenseful mood. The visual should focus on a lone person standing in the rain, portrayed as a dark silhouette. The final design should feel cinematic, atmospheric, and visually compelling, using rain, lighting, shadows, and composition to build suspense. Please provide a high-resolution, print-ready final poster file along with the editable source file.",
     "min": 173,
-    "max": 520,
+    "max": 519,
     "cur": "USD",
-    "bids": 187,
+    "bids": 190,
     "posted": "2026-12-12T19:37:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Design-Silent-Rain-Poster",
@@ -487,7 +656,7 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 50,
+    "bids": 51,
     "posted": "2026-12-12T12:04:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/digital-design/Elegant-Digital-Wedding-Invitation-40863015",
@@ -623,7 +792,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 248,
+    "bids": 251,
     "posted": "2026-12-11T05:29:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Restaurant-Discount-Flyer-Design",
@@ -683,176 +852,6 @@
     "skill": "Briefing the client",
     "pitch": "Hi, I can turn your text and logo into clean, print-ready labels and brochures for your food and drink products. I'll check bleed, colour and sizing so they're ready for the printer. Would you like me to send a sample label for your review?",
     "ai": true
-   },
-   {
-    "id": "40858691",
-    "title": "**Instagram News Content Creator & Poster Designer (Toronto | Long-Term | Remote)**",
-    "brief": "**About Us** We're a fast-growing Instagram news page covering Toronto, the GTA and Canada. We share true, timely and eye-catching news with a large and engaged audience. We're looking for a creative, reliable freelancer to join us long-term and help take the page to the next level. **What You'll Do** - Follow major Toronto and Canadian news pages (like 6ixBuzz, Toronto Culture, RTN, blogTO, Narcity Toronto, CP24 and CityNews Toronto) to spot trending stories early - Confirm every story with a trusted source (CP24, CTV, CBC, Global News, Toronto Police or government websites) before posting. We only post 100% true news. - Design bold, eye-catching news posters with short, punchy headlines, u",
-    "min": 173,
-    "max": 520,
-    "cur": "USD",
-    "bids": 139,
-    "posted": "2026-12-09T19:06:13.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Instagram-News-Content-Creator-Poster",
-    "beginner": false,
-    "summary": "Design bold news posters with punchy headlines for a Toronto Instagram news page, after verifying stories with trusted sources.",
-    "practice": {
-     "q": "Before designing a news poster, what must you do first?",
-     "options": [
-      "Copy the story from a competitor page",
-      "Confirm it with a trusted source like CBC or CP24",
-      "Add the most dramatic headline you can find"
-     ],
-     "right": 1,
-     "why": "Every story must be confirmed with a trusted source before posting. Speed matters, but accuracy comes first, so check the facts before you design anything.",
-     "need": "I'll design bold, eye-catching news posters with punchy headlines, and confirm every story with trusted sources first.",
-     "keys": [
-      "news posters",
-      "trusted sources",
-      "punchy headlines"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Verifying facts before designing a news poster",
-    "pitch": "Hi, I saw your need for bold Toronto news posters with punchy headlines. I'll confirm every story against trusted sources like CBC or CTV before designing, so your page stays accurate and eye-catching. Would you like to see a sample poster?",
-    "ai": true
-   },
-   {
-    "id": "40858288",
-    "title": "Royal Cloud Kitchen Menu Design",
-    "brief": "I need a new menu created for my cloud kitchen, focused on lunch and dinner offerings. I will provide the logo. The menu should prominently feature: - Lunch meals - Dinner meals - Combos and meal deals I want a classic royal look that feels polished and appealing while remaining easy for customers to read and choose from. The final deliverable should be a professionally designed, print-ready and digital menu file with an organized layout, clear pricing areas, and space for food names and descriptions.",
-    "min": 7,
-    "max": 16,
-    "cur": "USD",
-    "bids": 95,
-    "posted": "2026-12-09T13:41:23.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/menu-design/Royal-Cloud-Kitchen-Menu-Design",
-    "beginner": true,
-    "summary": "Client wants a classic royal-style cloud kitchen menu (lunch, dinner, combos) in print and digital formats, using their logo.",
-    "practice": {
-     "q": "What does the client REALLY need the menu to do for customers?",
-     "options": [
-      "Look fancy but be hard to read",
-      "Let customers quickly find and choose meals",
-      "Replace the logo with a new design"
-     ],
-     "right": 1,
-     "why": "The brief stresses polish, but the real goal is easy choosing. Organize sections clearly and make prices easy to spot, so the royal look supports ordering rather than slowing it down.",
-     "need": "I'll design a royal-style, easy-to-scan menu for your lunch, dinner and combos.",
-     "keys": [
-      "royal",
-      "lunch",
-      "combos"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into a clear goal",
-    "pitch": "Hi, I'd love to design your Royal Cloud Kitchen menu. I'll build a classic royal layout with clear sections for lunch, dinner and combo deals, so customers can scan and order fast. I'll deliver a print-ready file plus a digital version, using your logo. Would you like to see a sample section first?",
-    "ai": true
-   },
-   {
-    "id": "40858213",
-    "title": "School Services Portfolio Design",
-    "brief": "I need a brief, professional portfolio that clearly explains what my company offers to schools. It will mainly be read first by school administrators or office staff, so the content and design should be easy to understand, polished, and suitable for sharing with schools. The portfolio should highlight our services, with clear sections covering: - School events or workshops - Ongoing support or consulting I need a finished, well-structured document that presents these services in an engaging way and is ready to send to schools digitally.",
-    "min": 26,
-    "max": 321,
-    "cur": "USD",
-    "bids": 229,
-    "posted": "2026-12-09T12:52:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/School-Services-Portfolio-Design",
-    "beginner": false,
-    "summary": "Client wants a brief, polished PDF-style portfolio for schools showing event/workshop and ongoing support services, easy for office staff to read.",
-    "practice": {
-     "q": "What is the main purpose of this portfolio, based on who reads it first?",
-     "options": [
-      "Show schools a clear, easy-to-scan overview of services",
-      "Recruit school staff to join our company",
-      "Sell advertising space inside the portfolio"
-     ],
-     "right": 0,
-     "why": "Office staff will skim it first, so clarity beats decoration. Lead with what schools can book, not with your life story.",
-     "need": "I'll design a clean, easy-to-scan school services portfolio covering events and ongoing support.",
-     "keys": [
-      "schools",
-      "events",
-      "support"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client and designing for a busy reader",
-    "pitch": "Hi, I can design a clear, professional portfolio that helps school administrators quickly see your events, workshops and ongoing support services. I'll lay it out so it's easy to skim and ready to send by digital copy. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40857882",
-    "title": "Premium GRC Brochure Catalogue Design",
-    "brief": "I need a premium, minimal brochure catalogue for my exterior design company. The catalogue will present our product and service options while showcasing completed exterior projects through selected past-project images and design references. The main focus is our GRC product range, including claddings, GRC screens/jali, capitals, and other related products. Please organize the catalogue by product type, such as cladding, screens, and capitals, so it is easy for clients to browse during sales meetings or as a client handout. I will provide the product details, available designs, and past project images. I need a polished, visually consistent layout that presents the products and project photog",
-    "min": 16,
-    "max": 136,
-    "cur": "USD",
-    "bids": 70,
-    "posted": "2026-12-09T08:49:24.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/catalog-design/Premium-GRC-Brochure-Catalogue-Design",
-    "beginner": false,
-    "summary": "Client needs a premium, minimal GRC product brochure catalogue organized by product type with past-project photos.",
-    "practice": {
-     "q": "What does the client REALLY need the catalogue to do in sales meetings?",
-     "options": [
-      "Look cheap so clients feel it's affordable",
-      "Be easy to browse by product type, showing the range and past work",
-      "Include every project photo ever taken, unsorted"
-     ],
-     "right": 1,
-     "why": "The brief stresses browsing by product type during sales meetings, with a polished, consistent layout that shows the products and past projects clearly. Organization and visual consistency matter more than volume.",
-     "need": "I'll design a minimal, consistent GRC catalogue sorted by cladding, screens and capitals, with your project photos.",
-     "keys": [
-      "grc",
-      "product type",
-      "consistent layout"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into a clear layout goal",
-    "pitch": "Hi, I read your brief for the GRC catalogue and I can design a clean, minimal brochure organized by cladding, screens and capitals, so clients can browse easily in meetings. I'll keep the layout visually consistent and place your past-project photos to showcase the work.",
-    "ai": true
-   },
-   {
-    "id": "40857869",
-    "title": "Complete Print Marketing Design Package",
-    "brief": "Need graphic designer for pamphletes softcopy in any software and in vistaprint.in you will create visiting cards, browsers, Standy. Kindly bid for complete work after reading. No negotiations in the chat",
-    "min": 11,
-    "max": 22,
-    "cur": "USD",
-    "bids": 37,
-    "posted": "2026-12-09T08:43:38.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Complete-Print-Marketing-Design-Package",
-    "beginner": true,
-    "summary": "Client wants a complete print package: flyer softcopy, visiting cards, brochures and standees, sized for Vistaprint.",
-    "practice": {
-     "q": "What does the client REALLY need before designing anything?",
-     "options": [
-      "Just one flyer in any software",
-      "Print-ready files matching Vistaprint's sizes and specs",
-      "A marketing strategy for their business"
-     ],
-     "right": 1,
-     "why": "The brief names Vistaprint, so the files must be print-ready at the right sizes with bleed and correct formats. Check specs first, then design. Asking which sizes they need is a good start.",
-     "need": "I'll deliver print-ready flyers, cards, brochures and standees sized for Vistaprint.",
-     "keys": [
-      "vistaprint",
-      "print-ready",
-      "complete package"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client before you design",
-    "pitch": "I can design your complete print package: flyers, visiting cards, brochures and standees, all sized and formatted to upload straight to Vistaprint. I'll send editable softcopies and print-ready PDFs with bleed. Which colours and logo files do you have?",
-    "ai": true
    }
   ],
   "cv": [
@@ -863,7 +862,7 @@
     "min": 13,
     "max": 26,
     "cur": "USD",
-    "bids": 133,
+    "bids": 136,
     "posted": "2026-12-12T07:26:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required",
@@ -889,43 +888,179 @@
     "skill": "Matching the effort to what the client asked for",
     "pitch": "Hi, I can build your three PowerPoint templates with a detailed cover slide for each and clean, consistent branded slides after it, matched to the three themes you linked. Would you like me to start with the Sales Hero style first?",
     "ai": true
-   },
-   {
-    "id": "40856884",
-    "title": "ATS-Optimised Banking CV Rewrite",
-    "brief": "I need my CV professionally rewritten and formatted in Microsoft Word, with the main focus on banking or financial services roles. It should also be suitable for sales, customer service or administrative roles, while reflecting my interest in banking and entry-level engineering opportunities where relevant. Please strengthen the content with ATS-friendly keyword optimisation, a concise professional summary tailored to my target roles, and clear, results-focused achievements and bullet points. The final document should use a clean, modern and professional layout with appropriate fonts, spacing and formatting. Please provide the completed CV in both editable Microsoft Word and PDF formats. The",
-    "min": 26,
-    "max": 321,
-    "cur": "USD",
-    "bids": 110,
-    "posted": "2026-12-08T18:28:07.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/microsoft-word/ATS-Optimised-Banking-Rewrite",
-    "beginner": false,
-    "summary": "Client wants a banking-focused CV rewrite, ATS-optimised, in Word and PDF, also suitable for sales and admin roles.",
-    "practice": {
-     "q": "Which role should the CV lead with, given the client mentions banking, sales, admin and engineering?",
-     "options": [
-      "Lead with banking, adapt for sales and admin",
-      "Make one generic CV for every job",
-      "Drop banking and focus only on engineering"
-     ],
-     "right": 0,
-     "why": "Good call. The client wants banking first, with sales and admin as secondary fits. Build the summary and keywords around banking, then tailor the bullets so each target role is still visible. A CV that tries to be everything usually reads as nothing to an ATS.",
-     "need": "I'll rewrite your CV around banking first, with sales and admin keywords built in, in editable Word and PDF.",
-     "keys": [
-      "banking",
-      "ats",
-      "word"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Targeting one lead role while keeping others visible",
-    "pitch": "Hi, I read your brief for a banking-focused CV rewrite. I'll build an ATS-friendly CV led by banking keywords, with sales and admin strengths clearly visible, delivered as editable Word and PDF. Would you like me to start with a short draft summary for your review?",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40869244",
+    "title": "Travel Social Content That Converts",
+    "brief": "I need engaging social media posts and short videos for my travel agency, focused on Instagram and Facebook. The content should inspire travelers, highlight destinations and offers, and encourage more travel bookings. Please create polished, on-brand visuals and captions that are suitable for regular posting and designed to generate interest, enquiries, and conversions. Experience creating travel-focused content, Reels, and Facebook posts is preferred.",
+    "min": 16,
+    "max": 136,
+    "cur": "USD",
+    "bids": 31,
+    "posted": "2026-12-16T06:35:48.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Travel-Social-Content-That-Converts",
+    "beginner": false,
+    "ai": true,
+    "summary": "Travel agency wants Instagram/Facebook posts and short videos that inspire travelers and drive bookings.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for travel content that drives bookings. I'll create polished Instagram and Facebook posts that spotlight your current offers, each with a clear call to action to enquire or book. Would you like to see three sample posts for your top destination first?",
+    "practice": {
+     "q": "What does this client REALLY need most from each post?",
+     "options": [
+      "Pretty photos that look nice on the feed",
+      "Clear offers that lead people to book or enquire",
+      "Long captions telling the agency's history"
+     ],
+     "right": 1,
+     "why": "Pretty alone doesn't sell. Good travel content shows a destination, names the offer, and gives a clear next step like a DM or booking link. Always ask what action each post should drive.",
+     "need": "I'll create Instagram and Facebook posts that spotlight your offers and drive bookings, ideally.",
+     "keys": [
+      "travel",
+      "bookings",
+      "offers"
+     ]
+    }
+   },
+   {
+    "id": "40868974",
+    "title": "Authentic Social Media Profile Writing",
+    "brief": "I need a polished social media profile or post that reflects my simple, confident, and positive personality. It should highlight my belief in self-improvement, hard work, honesty, loyalty, self-respect, family, and true friendship. The writing should feel genuine and motivational without sounding showy. I want it to communicate that I have big dreams, respect others, stay away from fake people, and believe that actions speak louder than words.",
+    "min": 136,
+    "max": 407,
+    "cur": "USD",
+    "bids": 41,
+    "posted": "2026-12-16T03:07:13.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-writing/Authentic-Social-Media-Profile-Writing",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a sincere, motivational social profile post showing simple, confident values: hard work, honesty, family, and big dreams.",
+    "lesson": "ig2",
+    "skill": "Sounding real without sounding showy",
+    "pitch": "Hi, I read your brief and I can write a warm, genuine profile post that shows your honesty, hard work, and big dreams without sounding showy. I'll keep it simple and personal, and I'll share two short drafts for you to choose from.",
+    "practice": {
+     "q": "What does the client most need the writing to feel like?",
+     "options": [
+      "Flashy, salesy, and loud",
+      "Genuine, humble, and motivational",
+      "Formal and corporate"
+     ],
+     "right": 1,
+     "why": "The brief asks for genuine, not showy. Authentic warmth and quiet confidence beat hype. Let the values show through specific, true details rather than announcing them.",
+     "need": "I'll write a genuine, motivational profile that shows your hard work, honesty, and big dreams.",
+     "keys": [
+      "genuine",
+      "motivational",
+      "honesty"
+     ]
+    }
+   },
+   {
+    "id": "40868960",
+    "title": "Canva Designer for 30-Post Launch Batch - assets supplied",
+    "brief": "I am preparing a 30-post launch batch for a new consumer digital brand launching in early January 2027 for a global audience. All creative direction, branding, raw visual assets, and copy are already finished—you are not starting from scratch or writing copy. I need a sharp, detail-oriented Canva Pro designer/editor to assemble 30 social posts + 1 short promo video cleanly inside a shared Canva folder using our Brand Kit, pre-made animated clips, screen recordings, and exact copy spreadsheet. What I Will Provide You Configured Canva Brand Kit (locked fonts and exact hex color palette). 35+ custom animated video clips (9:16 vertical and 16:9 widescreen) already uploaded to Canva. Raw mobile s",
+    "min": 19,
+    "max": 160,
+    "cur": "USD",
+    "bids": 92,
+    "posted": "2026-12-16T02:53:40.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/canva/Canva-Designer-for-Post-Launch",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client needs a Canva designer to assemble 30 Instagram posts and 1 promo video for a Jan 2027 consumer brand launch, using supplied assets.",
+    "lesson": "ig5",
+    "skill": "Assembling a consistent batch from finished assets",
+    "pitch": "I can assemble your 30-post launch batch and 1 promo video in Canva, using your locked Brand Kit and exact copy spreadsheet so every post matches. I'll deliver a clean shared folder with consistent 9:16 and 16:9 layouts ready for January.",
+    "practice": {
+     "q": "What is the designer actually being hired to do here, based on the brief?",
+     "options": [
+      "Write the launch copy and set brand direction",
+      "Assemble finished assets into posts using the Brand Kit",
+      "Film new video clips and run the launch ads"
+     ],
+     "right": 1,
+     "why": "The brief says direction, branding, assets, and copy are already finished. Your job is assembly and layout inside Canva, using the locked Brand Kit and exact copy. Don't take on creative strategy or new copy.",
+     "need": "I'll assemble your 30 launch posts and promo video in Canva using your Brand Kit and exact copy.",
+     "keys": [
+      "brand kit",
+      "30 posts",
+      "canva"
+     ]
+    }
+   },
+   {
+    "id": "40868078",
+    "title": "SaaS Social Content for Lead Growth",
+    "brief": "I need engaging social media posts for a SaaS product, with the main goal of bringing in new leads and sign-ups. The content should communicate the product’s value clearly, capture attention quickly, and encourage viewers to take action. Please create platform-ready concepts and copy that feel polished, on-brand, and suited to SaaS marketing.",
+    "min": 9,
+    "max": 32,
+    "cur": "USD",
+    "bids": 71,
+    "posted": "2026-12-15T14:15:09.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-marketing/SaaS-Social-Content-for-Lead",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants engaging Instagram posts for a SaaS product to drive new leads and sign-ups with clear value and calls to action.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I read your brief for SaaS posts aimed at new leads and sign-ups. I'll write three post concepts, each with a hook, a clear product benefit, and a direct call to action that makes the next step obvious. Would you like me to start with a sample post?",
+    "practice": {
+     "q": "What is the main goal of these posts according to the client?",
+     "options": [
+      "Build brand awareness only",
+      "Bring in new leads and sign-ups",
+      "Recruit new team members"
+     ],
+     "right": 1,
+     "why": "The brief's core goal is leads and sign-ups, so every post should be built to drive a clear action, not just look nice. Focus on the value and the call to action first.",
+     "need": "I'll write scroll-stopping SaaS posts that turn viewers into sign-ups.",
+     "keys": [
+      "leads",
+      "sign-ups",
+      "value"
+     ]
+    }
+   },
+   {
+    "id": "40867985",
+    "title": "Restaurant Event Post Design -- 2",
+    "brief": "I need a skilled designer to create engaging posts for my restaurant's live music and entertainment events. Requirements: - Posts should have an elegant and upscale visual style - Include price and offer details, photos of food or drinks, and date, time, and booking details Ideal Skills and Experience: - Proficiency in graphic design software (e.g., Adobe Photoshop, Illustrator) - Experience in creating social media posts - Strong portfolio showcasing elegant and upscale designs - Attention to detail and ability to follow branding guidelines",
+    "min": 16,
+    "max": 136,
+    "cur": "USD",
+    "bids": 53,
+    "posted": "2026-12-15T13:18:45.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Restaurant-Event-Post-Design-40867985",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants elegant, upscale Instagram posts for live music events with food/drink photos, prices, offers, date, time, and booking details.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I'd love to design your live music event posts with an elegant, upscale look. Each one will feature your food or drink photos, with the date, time, price, and booking details easy to spot at a glance. Would you like to share your brand guidelines so I can start with a sample post?",
+    "practice": {
+     "q": "Which element should be the most prominent in each event post so guests act on it?",
+     "options": [
+      "The restaurant logo, large and centered",
+      "The date, time, and booking call-to-action",
+      "A long paragraph describing the music genre"
+     ],
+     "right": 1,
+     "why": "The client needs guests to book, so the date, time, and booking details must be the easiest thing to spot. Pretty visuals support the offer, but they shouldn't bury it.",
+     "need": "I'll design elegant event posts where date, time, and booking details stand out clearly.",
+     "keys": [
+      "date",
+      "booking",
+      "elegant"
+     ]
+    }
+   },
    {
     "id": "40867984",
     "title": "Restaurant Event Post Design",
@@ -933,16 +1068,12 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 29,
+    "bids": 55,
     "posted": "2026-12-15T13:18:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Restaurant-Event-Post-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Restaurant wants elegant Instagram posts for live music events with food/drink photos, prices, offers, date, time, and booking details.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your live music event posts. I'll create an elegant, upscale layout that makes the date, time, price, and booking details easy to spot at a glance, with your food and drink photos as the centrepiece. Would you like to share your branding guidelines so I can match your style?",
     "practice": {
      "q": "What must every post include beyond the visuals, so guests can act on it?",
      "options": [
@@ -958,7 +1089,11 @@
       "booking",
       "elegant"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your live music event posts. I'll create an elegant, upscale layout that makes the date, time, price, and booking details easy to spot at a glance, with your food and drink photos as the centrepiece. Would you like to share your branding guidelines so I can match your style?",
+    "ai": true
    },
    {
     "id": "40867329",
@@ -967,16 +1102,12 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 51,
+    "bids": 53,
     "posted": "2026-12-15T05:59:43.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants ongoing Instagram and LinkedIn management: content creation, a content calendar, regular posting, and growing reach to build trust with business decision-makers.",
-    "lesson": "ig5",
-    "skill": "Planning content that builds trust over time",
-    "pitch": "I can help you build trust with business owners on Instagram and LinkedIn. I'll plan a balanced content calendar mixing educational tips, behind-the-scenes posts, and customer stories, then design the posts and write the captions. Would a two-week trial plan work for you?",
     "practice": {
      "q": "What does this client really need from a social media freelancer?",
      "options": [
@@ -992,41 +1123,11 @@
       "content calendar",
       "linkedin"
      ]
-    }
-   },
-   {
-    "id": "40867320",
-    "title": "Edit Professional Instagram Reels",
-    "brief": "I need clean, professional editing for Instagram Reels created as part of my UGC work with international brands. The edits should use simple cuts and present the content in a polished, engaging way that is suitable for brand collaborations. Please deliver final Reels in a format ready to post on Instagram, with smooth pacing and a consistent professional look.",
-    "min": 7,
-    "max": 16,
-    "cur": "USD",
-    "bids": 38,
-    "posted": "2026-12-15T05:55:29.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/av-editing/Edit-Professional-Instagram-Reels",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants clean, simple-cut, polished Instagram Reels for UGC brand collaborations, delivered ready to post.",
+    },
     "lesson": "ig5",
-    "skill": "Editing for a consistent, post-ready brand look",
-    "pitch": "I can deliver clean, simple-cut Reels with smooth pacing and a consistent professional look, ready to post on Instagram. I'll keep every edit on-brand for your collaborations. Would you like to see a sample edit first?",
-    "practice": {
-     "q": "What does the client REALLY need from these Reels?",
-     "options": [
-      "Long cinematic films with heavy effects",
-      "Clean, polished Reels that look consistent and ready to post",
-      "Raw, unedited clips sent as-is"
-     ],
-     "right": 1,
-     "why": "The brief asks for simple cuts, smooth pacing and a consistent professional look, all ready to post. Polish and consistency matter more than flashy effects. Read for what the brand needs to publish with confidence.",
-     "need": "I'll deliver clean, ready-to-post Reels with smooth pacing and a consistent look.",
-     "keys": [
-      "clean",
-      "consistent",
-      "ready"
-     ]
-    }
+    "skill": "Planning content that builds trust over time",
+    "pitch": "I can help you build trust with business owners on Instagram and LinkedIn. I'll plan a balanced content calendar mixing educational tips, behind-the-scenes posts, and customer stories, then design the posts and write the captions. Would a two-week trial plan work for you?",
+    "ai": true
    },
    {
     "id": "40867314",
@@ -1035,16 +1136,12 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 71,
+    "bids": 75,
     "posted": "2026-12-15T05:48:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants engaging, on-brand social media posts or ads that promote their products or services and drive conversions.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for promotional social media designs. I'll create on-brand posts and ads where the offer and call to action are impossible to miss, so your visuals drive conversions, not just likes. Could you share your brand colours, logo, and the offer you want to promote first?",
     "practice": {
      "q": "What does the client REALLY need from these posts?",
      "options": [
@@ -1060,7 +1157,11 @@
       "conversions",
       "brand"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for promotional social media designs. I'll create on-brand posts and ads where the offer and call to action are impossible to miss, so your visuals drive conversions, not just likes. Could you share your brand colours, logo, and the offer you want to promote first?",
+    "ai": true
    },
    {
     "id": "40867286",
@@ -1069,16 +1170,12 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 48,
+    "bids": 53,
     "posted": "2026-12-15T05:33:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Manage-Agriculture-Social-Media-Daily",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants daily posts for Facebook, Instagram and LinkedIn for their agriculture trading company, built from their photos, videos and testimonials.",
-    "lesson": "ig5",
-    "skill": "Turning real business material into posts that sell",
-    "pitch": "Hi, I'd love to manage your agriculture accounts on Facebook, Instagram and LinkedIn. I'll turn your product photos and customer testimonials into daily posts with clear, professional captions that keep your pages active. Would you like to see a sample post from your own materials?",
     "practice": {
      "q": "Beyond posting daily, what does the client really need from these accounts?",
      "options": [
@@ -1094,41 +1191,11 @@
       "testimonials",
       "professional"
      ]
-    }
-   },
-   {
-    "id": "40861151",
-    "title": "Instagram Comedy Reels Scriptwriter",
-    "brief": "Mujhe Instagram Reels ke liye ek creative comedy writer chahiye jo funny dialogues aur character-based skits likh sake. Scripts mein teen ya zyada characters honge, isliye har character ka dialogue natural, entertaining aur clearly defined hona chahiye. Comedy family-friendly aur sabke liye safe rahe, bina offensive language ya inappropriate content ke. Har script short-form Reel format ke hisaab se engaging ho, strong punchlines ke saath ho, aur audience ko end tak dekhne par majboor kare. writer mumbai bass hona chahiye",
-    "min": 7,
-    "max": 16,
-    "cur": "USD",
-    "bids": 45,
-    "posted": "2026-12-15T05:23:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/comedy-writing/Instagram-Comedy-Reels-Scriptwriter",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants a Mumbai-based writer for family-friendly Instagram Reels comedy scripts with 3+ distinct characters, punchy endings.",
+    },
     "lesson": "ig5",
-    "skill": "Writing hooks and punchlines that hold attention",
-    "pitch": "Hi, I'd love to write your Mumbai-style comedy Reels. I'll give you short scripts with 3 distinct characters, natural dialogue, and a strong punchline that keeps viewers watching to the end, all family-friendly. Would you like to see a sample script first?",
-    "practice": {
-     "q": "What does the client REALLY need from the scripts beyond just 'being funny'?",
-     "options": [
-      "Long, detailed scripts with lots of background",
-      "Short, distinct character voices with strong punchlines",
-      "Serious, educational dialogue with no humour"
-     ],
-     "right": 1,
-     "why": "The brief stresses short-form Reels, clearly defined characters with natural dialogue, and strong punchlines that keep viewers watching. Focus on that, and keep everything family-friendly.",
-     "need": "I'll write short, punchy Reel scripts with distinct characters and strong endings, all family-friendly.",
-     "keys": [
-      "reels",
-      "characters",
-      "punchlines"
-     ]
-    }
+    "skill": "Turning real business material into posts that sell",
+    "pitch": "Hi, I'd love to manage your agriculture accounts on Facebook, Instagram and LinkedIn. I'll turn your product photos and customer testimonials into daily posts with clear, professional captions that keep your pages active. Would you like to see a sample post from your own materials?",
+    "ai": true
    },
    {
     "id": "40866131",
@@ -1137,16 +1204,12 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 72,
+    "bids": 75,
     "posted": "2026-12-14T14:39:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants polished, on-brand Instagram product/service posts made in Canva to build brand awareness, delivered on time.",
-    "lesson": "ig2",
-    "skill": "Building consistent branding across posts",
-    "pitch": "Hi, I'd love to help build your brand awareness on Instagram. I'll create a set of Canva posts with consistent colours, fonts and layouts that showcase your products or services clearly and are ready to publish. Would you share your brand colours and a few examples of your products?",
     "practice": {
      "q": "What does the client REALLY need from these posts?",
      "options": [
@@ -1162,7 +1225,11 @@
       "consistent",
       "products"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Building consistent branding across posts",
+    "pitch": "Hi, I'd love to help build your brand awareness on Instagram. I'll create a set of Canva posts with consistent colours, fonts and layouts that showcase your products or services clearly and are ready to publish. Would you share your brand colours and a few examples of your products?",
+    "ai": true
    },
    {
     "id": "40866027",
@@ -1203,9 +1270,9 @@
     "title": "Remove Copyright Infringing Posts",
     "brief": "I need help deleting copyright infringing posts on Facebook or Instagram. These posts use my photos or videos, which I created myself. Requirements: - Experience with copyright infringement removal - Familiarity with Facebook and Instagram reporting processes - Ability to act quickly and efficiently Ideal Skills: - Knowledge of copyright law - Strong communication skills - Detail-oriented",
     "min": 26,
-    "max": 321,
+    "max": 319,
     "cur": "USD",
-    "bids": 30,
+    "bids": 33,
     "posted": "2026-12-14T04:03:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/copyright/Remove-Copyright-Infringing-Posts",
@@ -1239,7 +1306,7 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 29,
+    "bids": 31,
     "posted": "2026-12-13T19:37:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Graphics",
@@ -1273,7 +1340,7 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 73,
+    "bids": 76,
     "posted": "2026-12-13T08:58:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Modern-Canva-Graphics-for-Social",
@@ -1305,9 +1372,9 @@
     "title": "Greyhound Racing Canva Templates",
     "brief": "I need a set of editable Canva templates for greyhound racing events that I can update regularly for social media and promotional use. I’d like three seperate templates to cover weekly event announcements, special mention posts, and feature event promotions, with a consistent racing-focused visual style. Each design needs space for a logo, picture or video, race date, time and venue, trackside activities as well as dog names, trainers and race details. Templates should also accommodate prize information, sponsors and special offers where needed. Please provide polished, easy-to-edit Canva templates that allow me to quickly update event information while keeping a professional and engaging lo",
     "min": 19,
-    "max": 161,
+    "max": 160,
     "cur": "USD",
-    "bids": 124,
+    "bids": 129,
     "posted": "2026-12-13T06:08:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Greyhound-Racing-Canva-Templates",
@@ -1332,40 +1399,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can build three editable Canva templates for your weekly announcements, special mentions and feature promotions, with clear slots for dog names, trainers, times, venue and prizes. Each will share one racing style so your posts look consistent.",
-    "ai": true
-   },
-   {
-    "id": "40863116",
-    "title": "Manage Social Media Content",
-    "brief": "I need ongoing management for my Instagram, Facebook, and YouTube pages, focused on posting regular professional content. The work will include: - Creating short videos such as Reels and Shorts - Designing image posts and graphics - Writing tips, updates, and promotional captions with relevant hashtags - Designing thumbnails for video content - Preparing a monthly content plan I want consistent, engaging content that keeps all three platforms active and professionally maintained.",
-    "min": 7,
-    "max": 16,
-    "cur": "USD",
-    "bids": 39,
-    "posted": "2026-12-12T13:52:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/Manage-Social-Media-Content",
-    "beginner": true,
-    "summary": "Client wants ongoing content for Instagram, Facebook, and YouTube: Reels, graphics, captions, thumbnails, and a monthly plan.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Consistent, professional posts that keep all three pages active",
-      "One viral video that gets millions of views",
-      "Paid ads run across all three platforms"
-     ],
-     "right": 0,
-     "why": "The brief asks for regular, professionally maintained content on every platform, not a single hit or paid ads. Consistency across the three pages is what matters most here.",
-     "need": "I'll keep your Instagram, Facebook, and YouTube active with a monthly plan and consistent posts.",
-     "keys": [
-      "consistent",
-      "monthly",
-      "thumbnails"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Planning consistent content across multiple platforms",
-    "pitch": "I can keep your Instagram, Facebook, and YouTube pages active with a monthly content plan and consistent posts, including Reels, graphics, captions, and thumbnails. Each post will be clean, on-brand, and easy for your customers to act on. Which platform matters most to your business right now?",
     "ai": true
    }
   ]
