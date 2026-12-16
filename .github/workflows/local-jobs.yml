@@ -1,0 +1,46 @@
+name: Local jobs feed (2.11)
+
+on:
+  schedule:
+    - cron: "41 3 * * *"   # once a day, 05:41 SAST, before the 08:00 "new jobs" notification
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/fetch-local-jobs.mjs"
+      - ".github/workflows/local-jobs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch local jobs
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+          JOOBLE_KEY_ZA: ${{ secrets.JOOBLE_KEY_ZA }}
+          JOOBLE_KEY_NG: ${{ secrets.JOOBLE_KEY_NG }}
+          JOOBLE_KEY_KE: ${{ secrets.JOOBLE_KEY_KE }}
+          JOOBLE_KEY_UG: ${{ secrets.JOOBLE_KEY_UG }}
+        run: node scripts/fetch-local-jobs.mjs
+      - name: Commit local-jobs.json
+        run: |
+          git config user.name "incomehub-bot"
+          git config user.email "incomehub-bot@users.noreply.github.com"
+          git add local-jobs.json
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Update local jobs feed"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
