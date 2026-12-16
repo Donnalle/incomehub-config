@@ -5,6 +5,7 @@
 //
 // Keys live only in repo secrets, never in the app:
 //   ADZUNA_APP_ID, ADZUNA_APP_KEY   South Africa (Adzuna has no NG/KE/UG market)
+//   JSEARCH_KEY                     JSearch (RapidAPI) for Kenya and Uganda; free plan 200 requests/month
 //   JOOBLE_KEY                      Jooble, all countries (one call per country per run; the free key has a request cap)
 //   JOOBLE_KEY_ZA / _NG / _KE / _UG  optional per-country Jooble keys, used with that country's Jooble site
 // Without keys the file keeps its last jobs (or stays empty) and the app shows its "jobs coming" state.
@@ -26,8 +27,8 @@ const MAX_AGE_D = 21, PER_COUNTRY = 160;
 const COUNTRIES = {
   ZA: { name: "South Africa", jooble: "za", adzuna: "za", cities: ["Johannesburg", "Cape Town", "Durban", "Pretoria"] },
   NG: { name: "Nigeria", jooble: "ng", cities: ["Lagos", "Abuja"] },
-  KE: { name: "Kenya", jooble: "ke", cities: ["Nairobi", "Mombasa"] },
-  UG: { name: "Uganda", jooble: "ug", cities: ["Kampala"] },
+  KE: { name: "Kenya", jsearch: "ke", cities: ["Nairobi", "Mombasa"], q: ["cashier OR shop assistant OR sales jobs in Nairobi", "customer service OR call centre OR admin jobs in Kenya", "driver OR waiter OR internship jobs in Kenya"] },
+  UG: { name: "Uganda", jsearch: "ug", cities: ["Kampala"], q: ["sales OR cashier OR customer service jobs in Kampala", "driver OR admin OR internship jobs in Uganda"] },
 };
 // Same ids as public/v211/js/cv.js IH.JOBS. Order matters: first match wins.
 const TYPES = [
@@ -103,7 +104,7 @@ async function jooble(cc, C) {
   // Jooble serves each country from its own site (za.jooble.org, ng.jooble.org...). jooble.org is the US site and
   // ignores a foreign location, so always ask the country's own host. A per-country key wins if one is set.
   const key = process.env["JOOBLE_KEY_" + cc] || process.env.JOOBLE_KEY;
-  if (!key) return [];
+  if (!key || !C.jooble) return [];
   const body = { keywords: TYPES.map((t) => t[2].split(" ")[0]).join(", "), location: "", page: "1", ResultOnPage: "100", companysearch: "false" };
   const j = await req(`https://${C.jooble}.jooble.org/api/${key}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }, `jooble:${cc}`);
   return ((j && j.jobs) || []).map((r) => ({
@@ -112,10 +113,30 @@ async function jooble(cc, C) {
   }));
 }
 
+// JSearch (Google for Jobs via RapidAPI) for Kenya and Uganda, which Jooble and Adzuna don't cover.
+// Free plan: 200 requests a month. Budget: 3 (KE) + 2 (UG) = 5 a day, about 155 a month. One page per query.
+async function jsearch(cc, C) {
+  const key = process.env.JSEARCH_KEY;
+  if (!key || !C.jsearch) return [];
+  const out = [];
+  for (const q of C.q) {
+    const u = new URL("https://jsearch.p.rapidapi.com/search");
+    for (const [k, v] of Object.entries({ query: q, page: "1", num_pages: "1", country: C.jsearch, date_posted: "week" })) u.searchParams.set(k, v);
+    const j = await req(u, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com" } }, `jsearch:${cc}`);
+    for (const r of (j && j.data) || []) {
+      const loc = [r.job_city, r.job_state, r.job_country === C.jsearch.toUpperCase() ? C.name : r.job_country].filter(Boolean).join(", ");
+      const pay = r.job_min_salary ? `${r.job_salary_currency || ""} ${r.job_min_salary}${r.job_max_salary ? "–" + r.job_max_salary : ""} ${r.job_salary_period ? "/" + String(r.job_salary_period).toLowerCase() : ""}`.trim() : "";
+      out.push({ id: "js" + r.job_id, t: clean(r.job_title), co: clean(r.employer_name), loc, pay: 0, payText: pay, posted: r.job_posted_at_datetime_utc,
+        url: r.job_apply_link, snip: clean(r.job_description).slice(0, 400), src: r.job_publisher ? clean(r.job_publisher) : "Google Jobs" });
+    }
+  }
+  return out;
+}
+
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : { countries: {} };
 const feed = { updated: new Date().toISOString(), note: "Jobs from Adzuna and Jooble. Apply links open the original ad.", countries: {} };
 for (const [cc, C] of Object.entries(COUNTRIES)) {
-  const raw = [...(await adzuna(cc, C)), ...(await jooble(cc, C))];
+  const raw = [...(await adzuna(cc, C)), ...(await jooble(cc, C)), ...(await jsearch(cc, C))];
   const seen = new Set(), list = [];
   for (const j of raw) {
     const k = (j.t + "|" + j.co).toLowerCase();
@@ -126,7 +147,7 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   list.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
   // A failed run never wipes yesterday's jobs; keep them until they age out.
   const old = (prev.countries[cc] || []).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
-  feed.countries[cc] = list.concat(raw.length ? [] : old).slice(0, PER_COUNTRY);
+  feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
 }
 writeFileSync(OUT, JSON.stringify(feed));
 console.log(JSON.stringify({ counts: Object.fromEntries(Object.entries(feed.countries).map(([k, v]) => [k, v.length])), ...DIAG }, null, 1));
