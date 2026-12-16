@@ -11,6 +11,16 @@
 
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
 
+// A job must name a place in its own country, or a link on that country's own site. Stops US or UK listings leaking in.
+const PLACES = {
+  ZA: /south africa|gauteng|western cape|kwazulu|natal|eastern cape|free state|limpopo|mpumalanga|north west|northern cape|johannesburg|joburg|cape town|durban|pretoria|tshwane|sandton|midrand|centurion|randburg|roodepoort|soweto|ekurhuleni|benoni|boksburg|germiston|kempton|port elizabeth|gqeberha|east london|bloemfontein|polokwane|nelspruit|mbombela|pietermaritzburg|rustenburg|kimberley|stellenbosch|paarl|bellville|george|umhlanga|pinetown|vereeniging|vanderbijlpark|krugersdorp|witbank|emalahleni|richards bay|remote/i,
+  NG: /nigeria|lagos|abuja|ibadan|kano|port harcourt|rivers|benin city|kaduna|enugu|ogun|oyo|delta|anambra|ikeja|lekki|victoria island|abeokuta|jos|ilorin|owerri|uyo|calabar|warri|remote/i,
+  KE: /kenya|nairobi|mombasa|kisumu|nakuru|eldoret|thika|machakos|kiambu|nyeri|meru|malindi|kakamega|westlands|remote/i,
+  UG: /uganda|kampala|entebbe|jinja|mbarara|gulu|mukono|wakiso|lira|mbale|fort portal|masaka|arua|remote/i,
+};
+const HOST = { ZA: "za.jooble.org", NG: "ng.jooble.org", KE: "ke.jooble.org", UG: "ug.jooble.org" };
+const inCountry = (j, cc) => PLACES[cc].test(j.loc || "") || (j.src === "Adzuna" && cc === "ZA") || (!j.loc && String(j.url).includes(HOST[cc]));
+
 const OUT = "local-jobs.json";
 const MAX_AGE_D = 21, PER_COUNTRY = 160;
 const COUNTRIES = {
@@ -57,6 +67,7 @@ async function req(url, opts, label) {
 
 function keep(j, cc) {
   const text = `${j.t} ${j.snip}`;
+  if (!inCountry(j, cc)) return drop("wrong_country"), false;
   if (!j.t || !j.url || !/^https:\/\//.test(j.url)) return drop("bad"), false;
   if (SCAM.test(text)) return drop("scam"), false;
   if (SENIOR.test(j.t)) return drop("senior"), false;
@@ -89,11 +100,12 @@ async function adzuna(cc, C) {
 }
 
 async function jooble(cc, C) {
-  const own = process.env["JOOBLE_KEY_" + cc], shared = process.env.JOOBLE_KEY;
-  if (!own && !shared) return [];
-  const host = own ? `https://${C.jooble}.jooble.org` : "https://jooble.org";
-  const body = { keywords: TYPES.map((t) => t[2].split(" ")[0]).join(", "), location: own ? "" : C.name, page: "1", ResultOnPage: "100", companysearch: "false" };
-  const j = await req(`${host}/api/${own || shared}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }, `jooble:${cc}`);
+  // Jooble serves each country from its own site (za.jooble.org, ng.jooble.org...). jooble.org is the US site and
+  // ignores a foreign location, so always ask the country's own host. A per-country key wins if one is set.
+  const key = process.env["JOOBLE_KEY_" + cc] || process.env.JOOBLE_KEY;
+  if (!key) return [];
+  const body = { keywords: TYPES.map((t) => t[2].split(" ")[0]).join(", "), location: "", page: "1", ResultOnPage: "100", companysearch: "false" };
+  const j = await req(`https://${C.jooble}.jooble.org/api/${key}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }, `jooble:${cc}`);
   return ((j && j.jobs) || []).map((r) => ({
     id: "jb" + r.id, t: clean(r.title), co: clean(r.company), loc: clean(r.location), pay: 0, payText: clean(r.salary), posted: r.updated,
     url: r.link, snip: clean(r.snippet).slice(0, 400), src: "Jooble",
@@ -113,7 +125,7 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   }
   list.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
   // A failed run never wipes yesterday's jobs; keep them until they age out.
-  const old = (prev.countries[cc] || []).filter((j) => Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
+  const old = (prev.countries[cc] || []).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
   feed.countries[cc] = list.concat(raw.length ? [] : old).slice(0, PER_COUNTRY);
 }
 writeFileSync(OUT, JSON.stringify(feed));
