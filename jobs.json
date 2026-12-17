@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 33
+    "got": 37
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 30
+    "got": 33
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 10
+    "got": 9
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 26
+    "got": 27
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 37
+    "got": 40
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "excluded": 150,
-   "off-topic": 868,
-   "kept": 63,
-   "too big": 20,
+   "kept": 66,
+   "off-topic": 851,
+   "excluded": 151,
+   "too big": 18,
    "not english": 4,
-   "old": 2
+   "old": 3
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 21,
+   "ok": 19,
    "fail": 0,
    "lastError": null,
-   "dropped": 16
+   "dropped": 17
   }
  },
- "updated": "2026-12-16T21:01:42.698Z",
+ "updated": "2026-12-17T05:49:13.785Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -235,9 +235,9 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 20,
-  "cv": 1,
-  "ig": 15
+  "wf": 17,
+  "cv": 2,
+  "ig": 16
  },
  "services": {
   "wf": [
@@ -248,16 +248,12 @@
     "min": 32,
     "max": 267,
     "cur": "USD",
-    "bids": 120,
+    "bids": 125,
     "posted": "2026-12-16T12:21:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
     "beginner": false,
-    "ai": true,
     "summary": "Austrian bottle/can deposit firm wants a long-term graphic designer for flyers, social posts, banners and vouchers in blue/white branding.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and matching the brand look",
-    "pitch": "Hello, I saw your need for a reliable designer for flyers, social posts and banners. I'll keep your blue and white branding consistent across every piece I deliver, and I can send a sample layout for one flyer first. Would that be a useful starting point for you?",
     "practice": {
      "q": "What does the client really need from this long-term role?",
      "options": [
@@ -273,7 +269,11 @@
       "blue",
       "long-term"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client and matching the brand look",
+    "pitch": "Hello, I saw your need for a reliable designer for flyers, social posts and banners. I'll keep your blue and white branding consistent across every piece I deliver, and I can send a sample layout for one flyer first. Would that be a useful starting point for you?",
+    "ai": true
    },
    {
     "id": "40869688",
@@ -287,11 +287,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a print-ready event flyer/poster with clear date, time, location and ticket details in an engaging layout.",
-    "lesson": "wf4",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a print-ready flyer where your event date, time, location and ticket details stand out at a glance. I'll deliver a high-resolution print file with proper bleed and CMYK-ready formatting. Would you like to share the event details and your preferred colours?",
     "practice": {
      "q": "What does the client REALLY need the flyer to achieve?",
      "options": [
@@ -307,7 +303,11 @@
       "time",
       "tickets"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a print-ready flyer where your event date, time, location and ticket details stand out at a glance. I'll deliver a high-resolution print file with proper bleed and CMYK-ready formatting. Would you like to share the event details and your preferred colours?",
+    "ai": true
    },
    {
     "id": "40869091",
@@ -316,7 +316,7 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 105,
+    "bids": 108,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design",
@@ -350,7 +350,7 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
@@ -486,7 +486,7 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 86,
+    "bids": 87,
     "posted": "2026-12-15T13:13:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design",
@@ -554,7 +554,7 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 72,
+    "bids": 73,
     "posted": "2026-12-14T11:28:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Thumbnail-design",
@@ -724,7 +724,7 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 54,
+    "bids": 55,
     "posted": "2026-12-12T12:04:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/digital-design/Elegant-Digital-Wedding-Invitation-40863015",
@@ -818,111 +818,43 @@
     "skill": "Briefing the client: confirming format and scope first",
     "pitch": "Hi, I can build a clean, phone-friendly Christmas planning checklist in Google Sheets or Excel for you. It will cover gifts and budget, food, decorations, kids' activities, and Christmas morning, with checkboxes and progress tracking. Would you like it in Sheets or Excel?",
     "ai": true
-   },
-   {
-    "id": "40861345",
-    "title": "Traditional Devotional Anniversary Design",
-    "brief": "I need a traditional and devotional anniversary design for Bhaiya and Bhabhi, featuring the message: “Happy wedding anniversary to you both, Bhaiya and Bhabhi! May Lord Mahadev’s blessings always be upon you.” Please incorporate a temple and diya background to create a respectful, warm, spiritually meaningful visual. The final design should be polished, readable, and suitable for sharing as an anniversary greeting.",
-    "min": 136,
-    "max": 407,
-    "cur": "USD",
-    "bids": 52,
-    "posted": "2026-12-11T08:48:47.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/digital-art/Traditional-Devotional-Anniversary",
-    "beginner": false,
-    "summary": "Client wants a devotional anniversary greeting for Bhaiya and Bhabhi with a temple and diya background and a blessing message.",
-    "practice": {
-     "q": "What does the client really need from this design?",
-     "options": [
-      "A cheap, quick generic card",
-      "A respectful, warm, readable greeting that feels spiritual",
-      "A flashy promo poster with many offers"
-     ],
-     "right": 1,
-     "why": "The brief asks for respect, warmth and spiritual feeling, plus a message that stays readable when shared. Start by picking a calm palette and clear text hierarchy so the blessing is easy to read on a phone.",
-     "need": "I'll create a warm, readable temple-and-diya anniversary greeting for Bhaiya and Bhabhi.",
-     "keys": [
-      "temple",
-      "diya",
-      "readable"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into the real goal",
-    "pitch": "Hello, I read your brief for Bhaiya and Bhabhi's anniversary greeting. I'll design a respectful temple and diya background with the Lord Mahadev blessing set in clear, easy-to-read text, ready to share on WhatsApp. Would you like a warm gold palette or a softer saffron tone?",
-    "ai": true
-   },
-   {
-    "id": "40861072",
-    "title": "Restaurant Discount Flyer Design",
-    "brief": "I need a promotional flyer designed for my restaurant to highlight a percentage or money-off discount. The design will be posted on social media, so it should be visually engaging, easy to read on mobile devices, and clearly communicate the offer and restaurant branding. Please provide a polished, social-media-ready flyer design with editable source files and a high-resolution export suitable for posting. Need version that can be adjustable for word content.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 257,
-    "posted": "2026-12-11T05:29:23.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Restaurant-Discount-Flyer-Design",
-    "beginner": true,
-    "summary": "Client wants a social-media flyer for their restaurant showing a percentage or money-off discount, with editable files and a high-res export.",
-    "practice": {
-     "q": "What does the client really need the flyer to do?",
-     "options": [
-      "Look artistic so it wins design awards",
-      "Make the discount clear and easy to read on phones",
-      "Print large posters for the restaurant wall"
-     ],
-     "right": 1,
-     "why": "Most of the brief is about getting the offer seen fast on a small screen. Clear discount text and readable layout matter more than fancy art. Make the offer the biggest thing on the page.",
-     "need": "I'll make your discount the first thing people see, sized to read clearly on phones, with editable files.",
-     "keys": [
-      "discount",
-      "mobile",
-      "editable"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design your restaurant discount flyer so the offer is the first thing people see on their phones. I'll deliver a branded, social-ready version plus editable source files so you can change the wording later. Would you like to share your logo and discount details?",
-    "ai": true
-   },
-   {
-    "id": "40859510",
-    "title": "Food & Drink Graphic Design Specialist",
-    "brief": "I'm seeking an experienced graphic designer to create product labels and brochures for my food and drinks company. Requirements: - Design engaging product labels and brochures - Industry experience in food and drinks is essential - Provide complete designs using our text and logo - Ready-to-print designs Ideal candidates should have: - Proven graphic design experience - Strong portfolio, especially in the food and drinks sector - Expertise in creating print-ready designs Please share your portfolio and relevant experience.",
-    "min": 11,
-    "max": 54,
-    "cur": "USD",
-    "bids": 49,
-    "posted": "2026-12-10T07:25:43.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Food-Drink-Graphic-Design-Specialist",
-    "beginner": false,
-    "summary": "Client wants print-ready product labels and brochures for a food and drinks company, using their supplied text and logo.",
-    "practice": {
-     "q": "What does the client actually need from you before anything else?",
-     "options": [
-      "A portfolio of your past food designs",
-      "Print-ready labels and brochures built from their text and logo",
-      "A marketing strategy for their products"
-     ],
-     "right": 1,
-     "why": "They asked for finished, print-ready files using their own text and logo. Portfolio and strategy come up, but the deliverable is the designs themselves. Lead with that.",
-     "need": "I'll turn your text and logo into print-ready labels and brochures for your food and drink products.",
-     "keys": [
-      "labels",
-      "brochures",
-      "logo"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client",
-    "pitch": "Hi, I can turn your text and logo into clean, print-ready labels and brochures for your food and drink products. I'll check bleed, colour and sizing so they're ready for the printer. Would you like me to send a sample label for your review?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40870455",
+    "title": "Data Analyst Resume Preparation",
+    "brief": "I am pursuing a BCA with an A++ aggregate and need help with resume and job preparation for data analysis roles. Please create a professional, ATS-friendly resume that highlights my Skills in Excel, SQL, and Power BI. The resume should present my BCA education, relevant technical strengths, and any applicable academic or practical experience clearly for entry-level data analyst opportunities.",
+    "min": 136,
+    "max": 407,
+    "cur": "USD",
+    "bids": 22,
+    "posted": "2026-12-16T23:00:24.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an ATS-friendly entry-level resume for data analyst roles, showing BCA, Excel, SQL, and Power BI.",
+    "lesson": "cv3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for an entry-level data analyst resume built around your BCA, Excel, SQL and Power BI. I'll structure it to be ATS-friendly, with skills and projects easy for recruiters to scan. Would you like me to start with your education section or your technical skills?",
+    "practice": {
+     "q": "What does the client really need from this resume?",
+     "options": [
+      "A generic CV listing every skill they have",
+      "An ATS-friendly resume that makes Excel, SQL and Power BI easy to spot",
+      "A full portfolio website with live dashboards"
+     ],
+     "right": 1,
+     "why": "Good call: the client is entry-level, so the resume must be scannable by ATS software and show their BCA plus the three named tools clearly. Don't pad it with everything; lead with what data analyst recruiters search for.",
+     "need": "I'll build an ATS-friendly resume that puts your BCA, Excel, SQL and Power BI front and center.",
+     "keys": [
+      "ats-friendly",
+      "excel",
+      "power bi"
+     ]
+    }
+   },
    {
     "id": "40862702",
     "title": "3 bespoke powerpoint templates required",
@@ -930,7 +862,7 @@
     "min": 13,
     "max": 26,
     "cur": "USD",
-    "bids": 136,
+    "bids": 137,
     "posted": "2026-12-12T07:26:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required",
@@ -960,22 +892,52 @@
   ],
   "ig": [
    {
+    "id": "40870868",
+    "title": "Expand Vertical Photos for Instagram",
+    "brief": "I need my vertical 9:16 photos converted to a 4:3 aspect ratio for Instagram posts while keeping the complete image visible from head to toe. Please extend the background naturally on both sides so the subject remains at its original size, proportions, and appearance. Do not crop, stretch, distort, or zoom the subject. The added background must blend seamlessly with the original image and preserve the existing photo quality, lighting, and colors. The final images should look natural and polished, with no visible signs of background expansion.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 74,
+    "posted": "2026-12-17T05:19:16.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/image-processing/Expand-Vertical-Photos-for-Instagram",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants vertical 9:16 photos extended to 4:3 with natural background expansion, subject untouched and fully visible.",
+    "lesson": "ig5",
+    "skill": "Reading the constraints as the real brief",
+    "pitch": "Hi! I can extend the backgrounds on your vertical photos to 4:3 so your subject stays full-size and untouched, with lighting and colors matched so the edits don't show. I'll send a sample from one of your photos first. Would you like to see it before we start?",
+    "practice": {
+     "q": "What does the client REALLY need here?",
+     "options": [
+      "Crop the photo tighter to fit 4:3",
+      "Stretch the image to fill the new frame",
+      "Extend the background seamlessly so the subject is unchanged"
+     ],
+     "right": 2,
+     "why": "Cropping and stretching are explicitly banned. The job is outpainting: adding believable background on both sides while the subject keeps its size and proportions. Read the 'do not' list as the real requirements.",
+     "need": "I'll extend your backgrounds so the subject stays untouched and the 4:3 frame looks natural.",
+     "keys": [
+      "subject",
+      "background",
+      "seamlessly"
+     ]
+    }
+   },
+   {
     "id": "40870145",
     "title": "Social Media Content Creator",
     "brief": "I'm looking for a talented content writer to create engaging social media posts for our brand. The platforms we need content for are Instagram and Facebook. The primary goal of these posts is to build brand awareness. Ideal Skills and Experience: - Proven experience in writing for social media - Strong understanding of brand awareness strategies - Ability to create engaging and shareable content - Familiarity with Instagram and Facebook algorithms - Creative mindset with a good eye for visuals Please provide samples of previous work.",
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 18,
+    "bids": 28,
     "posted": "2026-12-16T17:40:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Social-Media-Content-Creator",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a writer for engaging Instagram and Facebook posts that build brand awareness, with visual sense.",
-    "lesson": "ig2",
-    "skill": "Matching post style to the brand-awareness goal",
-    "pitch": "Hi, I'd love to help build your brand awareness on Instagram and Facebook. I'll write shareable, visual-friendly posts with captions and simple visual notes that people remember. Would you like to see two sample posts for your brand first?",
     "practice": {
      "q": "The client's main goal is brand awareness, not sales. Which post approach fits that best?",
      "options": [
@@ -991,7 +953,11 @@
       "awareness",
       "instagram"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Matching post style to the brand-awareness goal",
+    "pitch": "Hi, I'd love to help build your brand awareness on Instagram and Facebook. I'll write shareable, visual-friendly posts with captions and simple visual notes that people remember. Would you like to see two sample posts for your brand first?",
+    "ai": true
    },
    {
     "id": "40869763",
@@ -1000,16 +966,12 @@
     "min": 7,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
+    "bids": 48,
     "posted": "2026-12-16T12:33:09.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/av-editing/Edit-Engaging-Instagram-Reels",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants talking-to-camera videos edited into polished, well-paced vertical Instagram Reels ready to post.",
-    "lesson": "ig2",
-    "skill": "Cutting for watch time and a strong opening hook",
-    "pitch": "I can edit your talking-to-camera clips into tight, vertical Reels with a strong opening hook and clean pacing so viewers stay to the end. I'll deliver final Reel-ready files sized for Instagram. Would you like to send a sample clip so I can show you a quick edit?",
     "practice": {
      "q": "What does the client REALLY need from these edits, beyond just making the videos look pretty?",
      "options": [
@@ -1025,7 +987,11 @@
       "talking",
       "vertical"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Cutting for watch time and a strong opening hook",
+    "pitch": "I can edit your talking-to-camera clips into tight, vertical Reels with a strong opening hook and clean pacing so viewers stay to the end. I'll deliver final Reel-ready files sized for Instagram. Would you like to send a sample clip so I can show you a quick edit?",
+    "ai": true
    },
    {
     "id": "40869244",
@@ -1034,7 +1000,7 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 46,
+    "bids": 48,
     "posted": "2026-12-16T06:35:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Travel-Social-Content-That-Converts",
@@ -1068,7 +1034,7 @@
     "min": 19,
     "max": 160,
     "cur": "USD",
-    "bids": 120,
+    "bids": 122,
     "posted": "2026-12-16T02:53:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Designer-for-Post-Launch",
@@ -1136,16 +1102,12 @@
     "min": 32,
     "max": 267,
     "cur": "USD",
-    "bids": 20,
+    "bids": 21,
     "posted": "2026-12-15T08:42:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-networking/Claim-Inactive-Instagram-Username",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants help claiming an existing inactive Instagram username for a new account.",
-    "lesson": "ig2",
-    "skill": "Checking a username is truly available before promising it",
-    "pitch": "Hi, I can help you claim an inactive Instagram username for your new account. I'll check which handles are truly free, suggest the closest options, and walk you through securing one. Which name are you hoping to get?",
     "practice": {
      "q": "What does the client REALLY need: a brand-new username idea, or help getting an unused existing handle for their account?",
      "options": [
@@ -1161,7 +1123,11 @@
       "inactive",
       "username"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Checking a username is truly available before promising it",
+    "pitch": "Hi, I can help you claim an inactive Instagram username for your new account. I'll check which handles are truly free, suggest the closest options, and walk you through securing one. Which name are you hoping to get?",
+    "ai": true
    },
    {
     "id": "40867329",
@@ -1170,7 +1136,7 @@
     "min": 16,
     "max": 136,
     "cur": "USD",
-    "bids": 58,
+    "bids": 59,
     "posted": "2026-12-15T05:59:43.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence",
@@ -1204,7 +1170,7 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 78,
+    "bids": 81,
     "posted": "2026-12-15T05:48:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
@@ -1272,7 +1238,7 @@
     "min": 136,
     "max": 407,
     "cur": "USD",
-    "bids": 86,
+    "bids": 87,
     "posted": "2026-12-14T14:39:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
