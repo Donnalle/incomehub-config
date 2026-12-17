@@ -28,7 +28,7 @@ const COUNTRIES = {
   ZA: { name: "South Africa", jooble: "za", adzuna: "za", cities: ["Johannesburg", "Cape Town", "Durban", "Pretoria"] },
   NG: { name: "Nigeria", jooble: "ng", cities: ["Lagos", "Abuja"] },
   KE: { name: "Kenya", jsearch: "ke", cities: ["Nairobi", "Mombasa"], q: ["cashier OR shop assistant OR sales jobs in Nairobi", "customer service OR call centre OR admin jobs in Kenya", "driver OR waiter OR internship jobs in Kenya"] },
-  UG: { name: "Uganda", jsearch: "ug", cities: ["Kampala"], q: ["sales OR cashier OR customer service jobs in Kampala", "driver OR admin OR internship jobs in Uganda"] },
+  UG: { name: "Uganda", jsearch: "ug", cities: ["Kampala"], q: ["jobs in Kampala", "internship OR entry level jobs in Uganda"] },
 };
 // Same ids as public/v211/js/cv.js IH.JOBS. Order matters: first match wins.
 const TYPES = [
