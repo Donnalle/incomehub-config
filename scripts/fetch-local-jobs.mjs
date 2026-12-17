@@ -140,6 +140,33 @@ async function jsearch(cc, C) {
   return out;
 }
 
+// Remote jobs from Himalayas (free public API, no key). Collected into feed.remote for review only:
+// the 2.11 app doesn't read this key yet, so nothing changes for users until the remote UI is approved.
+// Only Entry-level roles that are open worldwide or name the country. 3 pages worldwide + 1 per country.
+const REMOTE_OK = /customer (support|service|success)|support (agent|specialist|representative)|chat|data entry|virtual assistant|admin|assistant|sales|appointment|lead gen|recruit|moderat|transcri|tutor|teach|writer|content|copywrit|social media|community|translat|bookkeep|research|qa tester|tester|operations|coordinator|intern|trainee|junior/i;
+async function himalayas() {
+  const urls = [1, 2, 3].map((p) => `https://himalayas.app/jobs/api/search?worldwide=true&seniority=Entry-level&sort=recent&page=${p}`)
+    .concat(["KE", "UG", "NG", "ZA"].map((c) => `https://himalayas.app/jobs/api/search?country=${c}&seniority=Entry-level&sort=recent&page=1`));
+  const out = new Map();
+  for (const u of urls) {
+    const j = await req(u, { headers: { "User-Agent": "IncomeHub jobs feed (incomehubapp@gmail.com)" } }, "himalayas");
+    const rows = (j && (j.jobs || j.data)) || [];
+    if (rows[0] && !DIAG.himalayasKeys) DIAG.himalayasKeys = Object.keys(rows[0]);
+    for (const r of rows) {
+      const url = r.applicationLink || r.url || r.link;
+      const where = [].concat(r.locationRestrictions || []).map((x) => (typeof x === "string" ? x : x.name || "")).filter(Boolean);
+      const t = clean(r.title);
+      if (!url || !t) continue;
+      if (SCAM.test(`${t} ${r.excerpt || ""}`)) { drop("remote_scam"); continue; }
+      if (SENIOR.test(t)) { drop("remote_senior"); continue; }
+      out.set(url, { id: "hm" + String(r.guid || url).slice(-24), t, co: clean(r.companyName), where: where.length ? where : ["Worldwide"],
+        pay: r.minSalary ? `${r.currency || "USD"} ${r.minSalary}${r.maxSalary ? "–" + r.maxSalary : ""}` : "", posted: r.pubDate ? new Date(r.pubDate * (r.pubDate < 1e12 ? 1000 : 1)).toISOString() : null,
+        url, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), cats: [].concat(r.categories || []).slice(0, 3), src: "Himalayas", fit: REMOTE_OK.test(t) });
+    }
+  }
+  return [...out.values()];
+}
+
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : { countries: {} };
 const feed = { updated: new Date().toISOString(), note: "Jobs from Adzuna and Jooble. Apply links open the original ad.", countries: {} };
 for (const [cc, C] of Object.entries(COUNTRIES)) {
@@ -157,4 +184,5 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
 }
 writeFileSync(OUT, JSON.stringify(feed));
+{ const rj = await himalayas(); feed.remote = rj; DIAG.remote = { total: rj.length, fit: rj.filter((x) => x.fit).length, worldwide: rj.filter((x) => x.where.includes("Worldwide")).length }; }
 console.log(JSON.stringify({ counts: Object.fromEntries(Object.entries(feed.countries).map(([k, v]) => [k, v.length])), ...DIAG }, null, 1));
