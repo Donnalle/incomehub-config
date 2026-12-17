@@ -159,6 +159,7 @@ async function himalayas() {
       if (!url || !t) continue;
       if (SCAM.test(`${t} ${r.excerpt || ""}`)) { drop("remote_scam"); continue; }
       if (SENIOR.test(t)) { drop("remote_senior"); continue; }
+      if (/18\+|adult|onlyfans|fan chat|creator subscription|webcam|cam model|poker|casino|betting|gambl|crypto|forex|trading signals/i.test(`${t} ${r.excerpt || ""}`)) { drop("remote_blocked"); continue; }
       out.set(url, { id: "hm" + String(r.guid || url).slice(-24), t, co: clean(r.companyName), where: where.length ? where : ["Worldwide"],
         pay: r.minSalary ? `${r.currency || "USD"} ${r.minSalary}${r.maxSalary ? "–" + r.maxSalary : ""}` : "", posted: r.pubDate ? new Date(r.pubDate * (r.pubDate < 1e12 ? 1000 : 1)).toISOString() : null,
         url, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), cats: [].concat(r.categories || []).slice(0, 3), src: "Himalayas", fit: REMOTE_OK.test(t) });
