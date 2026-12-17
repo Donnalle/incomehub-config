@@ -116,14 +116,21 @@ async function jooble(cc, C) {
 // JSearch (Google for Jobs via RapidAPI) for Kenya and Uganda, which Jooble and Adzuna don't cover.
 // Free plan: 200 requests a month. Budget: 3 (KE) + 2 (UG) = 5 a day, about 155 a month. One page per query.
 async function jsearch(cc, C) {
-  const key = process.env.JSEARCH_KEY;
-  if (!key || !C.jsearch) return [];
+  // Either a key from OpenWeb Ninja's own portal (JSEARCH_KEY_OWN, x-api-key on api.openwebninja.com)
+  // or a RapidAPI key (JSEARCH_KEY). Same job fields either way.
+  const own = process.env.JSEARCH_KEY_OWN, rapid = process.env.JSEARCH_KEY;
+  if ((!own && !rapid) || !C.jsearch) return [];
+  const base = own ? "https://api.openwebninja.com/jsearch/search-v2" : "https://jsearch.p.rapidapi.com/search";
+  const headers = own ? { "x-api-key": own } : { "X-RapidAPI-Key": rapid, "X-RapidAPI-Host": "jsearch.p.rapidapi.com" };
   const out = [];
   for (const q of C.q) {
-    const u = new URL("https://jsearch.p.rapidapi.com/search");
+    const u = new URL(base);
     for (const [k, v] of Object.entries({ query: q, page: "1", num_pages: "1", country: C.jsearch, date_posted: "week" })) u.searchParams.set(k, v);
-    const j = await req(u, { headers: { "X-RapidAPI-Key": key, "X-RapidAPI-Host": "jsearch.p.rapidapi.com" } }, `jsearch:${cc}`);
-    for (const r of (j && j.data) || []) {
+    const j = await req(u, { headers }, `jsearch:${cc}`);
+    const rows = Array.isArray(j && j.data) ? j.data : (j && j.data && (j.data.jobs || j.data.data)) || (j && j.jobs) || [];
+    if (rows[0] && !DIAG.jsearchKeys) DIAG.jsearchKeys = Object.keys(rows[0]).slice(0, 40);
+    if (j && !rows.length) DIAG["jsearchEmpty_" + cc] = Object.keys(j).slice(0, 10);
+    for (const r of rows) {
       const loc = [r.job_city, r.job_state, r.job_country === C.jsearch.toUpperCase() ? C.name : r.job_country].filter(Boolean).join(", ");
       const pay = r.job_min_salary ? `${r.job_salary_currency || ""} ${r.job_min_salary}${r.job_max_salary ? "–" + r.job_max_salary : ""} ${r.job_salary_period ? "/" + String(r.job_salary_period).toLowerCase() : ""}`.trim() : "";
       out.push({ id: "js" + r.job_id, t: clean(r.job_title), co: clean(r.employer_name), loc, pay: 0, payText: pay, posted: r.job_posted_at_datetime_utc,
