@@ -140,7 +140,7 @@ async function jsearch(cc, C) {
   return out;
 }
 
-// Remote jobs from Himalayas (free public API, no key). Collected into feed.remote for review only:
+// Remote jobs from Himalayas (free public API, no key). Saved to remote-jobs.json for review only:
 // the 2.11 app doesn't read this key yet, so nothing changes for users until the remote UI is approved.
 // Only Entry-level roles that are open worldwide or name the country. 3 pages worldwide + 1 per country.
 const REMOTE_OK = /customer (support|service|success)|support (agent|specialist|representative)|chat|data entry|virtual assistant|admin|assistant|sales|appointment|lead gen|recruit|moderat|transcri|tutor|teach|writer|content|copywrit|social media|community|translat|bookkeep|research|qa tester|tester|operations|coordinator|intern|trainee|junior/i;
@@ -184,5 +184,6 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
 }
 writeFileSync(OUT, JSON.stringify(feed));
-{ const rj = await himalayas(); feed.remote = rj; DIAG.remote = { total: rj.length, fit: rj.filter((x) => x.fit).length, worldwide: rj.filter((x) => x.where.includes("Worldwide")).length }; }
+{ const rj = await himalayas(); DIAG.remote = { total: rj.length, fit: rj.filter((x) => x.fit).length, worldwide: rj.filter((x) => x.where.includes("Worldwide")).length };
+  writeFileSync("remote-jobs.json", JSON.stringify({ updated: new Date().toISOString(), note: "Entry-level remote jobs from Himalayas, for review. Not read by the app yet.", jobs: rj })); }
 console.log(JSON.stringify({ counts: Object.fromEntries(Object.entries(feed.countries).map(([k, v]) => [k, v.length])), ...DIAG }, null, 1));

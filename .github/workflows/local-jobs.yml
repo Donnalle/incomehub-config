@@ -42,7 +42,7 @@ jobs:
         run: |
           git config user.name "incomehub-bot"
           git config user.email "incomehub-bot@users.noreply.github.com"
-          git add local-jobs.json
+          git add local-jobs.json remote-jobs.json
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -m "Update local jobs feed"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
