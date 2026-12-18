@@ -85,7 +85,7 @@ function keep(j, cc) {
 // Employer logos. Order: the logo the job API sends (JSearch, Himalayas) → our own list of big employers' websites,
 // or the employer website JSearch sends → Brandfetch logo by that website. No match = no logo field, and the app
 // shows a coloured initials badge. We never guess a website from a name with a search API (Brandfetch's terms
-// forbid storing search results), so only this hand-kept list and websites the job API gives us are used.
+// forbid storing search results), so only this hand-kept list (checked by hand against Brandfetch) and websites the job API gives us are used.
 const BRANDFETCH = process.env.BRANDFETCH_ID || "";
 const DOMAINS = [
   // South Africa
@@ -101,8 +101,9 @@ const DOMAINS = [
   [/^marriott/, "marriott.com"], [/^international medical corps/, "internationalmedicalcorps.org"], [/\(ilri\)|^international livestock research/, "ilri.org"],
   [/international trade centre/, "intracen.org"],
   // Nigeria, Kenya, Uganda
-  [/^dangote/, "dangote.com"], [/^mtn nigeria/, "mtn.ng"], [/^mtn uganda/, "mtn.co.ug"], [/^jumia/, "jumia.com.ng"], [/^safaricom/, "safaricom.co.ke"],
-  [/^kcb\b/, "kcbgroup.com"],
+  [/^dangote/, "dangote.com"], [/^mtn nigeria/, "mtn.ng"], [/^mtn uganda/, "mtn.co.ug"], [/^jumia/, "jumia.com"], [/^safaricom/, "safaricom.co.ke"],
+  [/^kcb\b/, "kcbgroup.com"], [/^car (and|&) general/, "cargen.com"], [/chandarana|^foodplus/, "foodplus.co.ke"], [/^equity bank/, "equitygroupholdings.com"],
+  [/^first ?bank/, "firstbanknigeria.com"],
 ];
 const normCo = (co) => String(co || "").toLowerCase().replace(/®|™/g, "").replace(/\s+/g, " ").trim();
 const hostOf = (u) => { try { const h = new URL(u).hostname.replace(/^www\./, ""); return /^(linkedin|indeed|facebook|glassdoor|jooble|google|brightermonday|myjobmag|jobberman|careers24|pnet)\./.test(h) ? "" : h; } catch { return ""; } };
