@@ -37,6 +37,7 @@ jobs:
           JOOBLE_KEY_NG: ${{ secrets.JOOBLE_KEY_NG }}
           JOOBLE_KEY_KE: ${{ secrets.JOOBLE_KEY_KE }}
           JOOBLE_KEY_UG: ${{ secrets.JOOBLE_KEY_UG }}
+          BRANDFETCH_ID: ${{ secrets.BRANDFETCH_ID }}
         run: node scripts/fetch-local-jobs.mjs
       - name: Commit local-jobs.json
         run: |

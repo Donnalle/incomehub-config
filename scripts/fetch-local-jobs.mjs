@@ -8,6 +8,8 @@
 //   JSEARCH_KEY                     JSearch (RapidAPI) for Kenya and Uganda; free plan 200 requests/month
 //   JOOBLE_KEY                      Jooble, all countries (one call per country per run; the free key has a request cap)
 //   JOOBLE_KEY_ZA / _NG / _KE / _UG  optional per-country Jooble keys, used with that country's Jooble site
+//   BRANDFETCH_ID                   Brandfetch Logo API client ID (free, 1M requests/month, no attribution).
+//                                   It is a public ID by design: it ends up inside the logo URLs in local-jobs.json.
 // Without keys the file keeps its last jobs (or stays empty) and the app shows its "jobs coming" state.
 
 import { writeFileSync, readFileSync, existsSync } from "node:fs";
@@ -80,6 +82,40 @@ function keep(j, cc) {
   return true;
 }
 
+// Employer logos. Order: the logo the job API sends (JSearch, Himalayas) → our own list of big employers' websites,
+// or the employer website JSearch sends → Brandfetch logo by that website. No match = no logo field, and the app
+// shows a coloured initials badge. We never guess a website from a name with a search API (Brandfetch's terms
+// forbid storing search results), so only this hand-kept list and websites the job API gives us are used.
+const BRANDFETCH = process.env.BRANDFETCH_ID || "";
+const DOMAINS = [
+  // South Africa
+  [/^shoprite/, "shoprite.co.za"], [/^checkers/, "checkers.co.za"], [/^pick ?n ?pay|^pnp\b/, "pnp.co.za"], [/^woolworths/, "woolworths.co.za"],
+  [/^spar\b/, "spar.co.za"], [/^clicks\b/, "clicks.co.za"], [/^dis-?chem/, "dischem.co.za"], [/^mr ?price/, "mrpricegroup.com"],
+  [/^pep\b|^pep stores/, "pepstores.com"], [/^ackermans/, "ackermans.co.za"], [/^takealot/, "takealot.com"], [/^makro\b/, "makro.co.za"],
+  [/^game\b|^game stores/, "game.co.za"], [/^builders\b/, "builders.co.za"], [/^capitec/, "capitecbank.co.za"], [/^fnb\b|^first national bank/, "fnb.co.za"],
+  [/^standard bank/, "standardbank.co.za"], [/^absa\b/, "absa.co.za"], [/^nedbank/, "nedbank.co.za"], [/^vodacom/, "vodacom.co.za"],
+  [/^transnet/, "transnet.net"], [/^rcl foods/, "rclfoods.com"], [/^tsebo/, "tsebo.com"], [/^kfc\b/, "kfc.co.za"], [/^nando'?s/, "nandos.co.za"],
+  [/^mcdonald'?s/, "mcdonalds.co.za"], [/^adcorp/, "adcorpgroup.com"], [/^manpower/, "manpowergroup.com"],
+  // Global employers hiring in our countries
+  [/^foundever/, "foundever.com"], [/^teleperformance/, "teleperformance.com"], [/^concentrix/, "concentrix.com"], [/^hilton\b/, "hilton.com"],
+  [/^marriott/, "marriott.com"], [/^international medical corps/, "internationalmedicalcorps.org"], [/\(ilri\)|^international livestock research/, "ilri.org"],
+  [/international trade centre/, "intracen.org"],
+  // Nigeria, Kenya, Uganda
+  [/^dangote/, "dangote.com"], [/^mtn nigeria/, "mtn.ng"], [/^mtn uganda/, "mtn.co.ug"], [/^jumia/, "jumia.com.ng"], [/^safaricom/, "safaricom.co.ke"],
+  [/^kcb\b/, "kcbgroup.com"],
+];
+const normCo = (co) => String(co || "").toLowerCase().replace(/®|™/g, "").replace(/\s+/g, " ").trim();
+const hostOf = (u) => { try { const h = new URL(u).hostname.replace(/^www\./, ""); return /^(linkedin|indeed|facebook|glassdoor|jooble|google|brightermonday|myjobmag|jobberman|careers24|pnet)\./.test(h) ? "" : h; } catch { return ""; } };
+function logoFor(j) {
+  const given = j.lg; delete j.lg;
+  const web = j.web; delete j.web;
+  if (given && /^https:\/\//.test(given)) return (j.logo = given), "api";
+  const co = normCo(j.co), hit = co && DOMAINS.find(([re]) => re.test(co));
+  const domain = hit ? hit[1] : hostOf(web);
+  if (domain && BRANDFETCH) return (j.logo = `https://cdn.brandfetch.io/${domain}/w/96/h/96/fallback/404/icon?c=${encodeURIComponent(BRANDFETCH)}`), hit ? "list" : "website";
+  return "none";
+}
+
 async function adzuna(cc, C) {
   const id = process.env.ADZUNA_APP_ID, key = process.env.ADZUNA_APP_KEY;
   if (!id || !key || !C.adzuna) return [];
@@ -134,7 +170,7 @@ async function jsearch(cc, C) {
       const loc = [r.job_city, r.job_state, r.job_country === C.jsearch.toUpperCase() ? C.name : r.job_country].filter(Boolean).join(", ");
       const pay = r.job_min_salary ? `${r.job_salary_currency || ""} ${r.job_min_salary}${r.job_max_salary ? "–" + r.job_max_salary : ""} ${r.job_salary_period ? "/" + String(r.job_salary_period).toLowerCase() : ""}`.trim() : "";
       out.push({ id: "js" + r.job_id, t: clean(r.job_title), co: clean(r.employer_name), loc, pay: 0, payText: pay, posted: r.job_posted_at_datetime_utc,
-        url: r.job_apply_link, snip: clean(r.job_description).slice(0, 400), src: r.job_publisher ? clean(r.job_publisher) : "Google Jobs" });
+        url: r.job_apply_link, snip: clean(r.job_description).slice(0, 400), src: r.job_publisher ? clean(r.job_publisher) : "Google Jobs", lg: r.employer_logo || "", web: r.employer_website || "" });
     }
   }
   return out;
@@ -162,14 +198,14 @@ async function himalayas() {
       if (/18\+|adult|onlyfans|fan chat|creator subscription|webcam|cam model|poker|casino|betting|gambl|crypto|forex|trading signals/i.test(`${t} ${r.excerpt || ""}`)) { drop("remote_blocked"); continue; }
       out.set(url, { id: "hm" + String(r.guid || url).slice(-24), t, co: clean(r.companyName), where: where.length ? where : ["Worldwide"],
         pay: r.minSalary ? `${r.currency || "USD"} ${r.minSalary}${r.maxSalary ? "–" + r.maxSalary : ""}` : "", posted: r.pubDate ? new Date(r.pubDate * (r.pubDate < 1e12 ? 1000 : 1)).toISOString() : null,
-        url, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), cats: [].concat(r.categories || []).slice(0, 3), src: "Himalayas", fit: REMOTE_OK.test(t) });
+        url, logo: /^https:\/\//.test(r.companyLogo || "") ? r.companyLogo : undefined, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), cats: [].concat(r.categories || []).slice(0, 3), src: "Himalayas", fit: REMOTE_OK.test(t) });
     }
   }
   return [...out.values()];
 }
 
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : { countries: {} };
-const feed = { updated: new Date().toISOString(), note: "Jobs from Adzuna and Jooble. Apply links open the original ad.", countries: {} };
+const feed = { updated: new Date().toISOString(), note: "Jobs from Adzuna, Jooble and JSearch. Apply links open the original ad. Logos via the job API or Brandfetch; no logo means show initials.", countries: {} };
 for (const [cc, C] of Object.entries(COUNTRIES)) {
   const raw = [...(await adzuna(cc, C)), ...(await jooble(cc, C)), ...(await jsearch(cc, C))];
   const seen = new Set(), list = [];
@@ -177,11 +213,11 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
     const k = (j.t + "|" + j.co).toLowerCase();
     if (seen.has(k)) { drop("dupe"); continue; }
     seen.add(k);
-    if (keep(j, cc)) list.push(j);
+    if (keep(j, cc)) { const how = logoFor(j); DIAG.logos = DIAG.logos || {}; DIAG.logos[cc + ":" + how] = (DIAG.logos[cc + ":" + how] || 0) + 1; list.push(j); }
   }
   list.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
   // A failed run never wipes yesterday's jobs; keep them until they age out.
-  const old = (prev.countries[cc] || []).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
+  const old = (prev.countries[cc] || []).map((j) => (j.logo ? j : (logoFor(j), j))).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
   feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
 }
 writeFileSync(OUT, JSON.stringify(feed));
