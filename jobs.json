@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 39
+    "got": 30
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 37
+    "got": 32
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 13
    },
    {
     "svc": "cv",
@@ -172,11 +172,11 @@
    ]
   },
   "reasons": {
+   "off-topic": 824,
    "excluded": 182,
-   "off-topic": 829,
-   "kept": 71,
-   "not english": 5,
-   "too big": 23
+   "kept": 69,
+   "not english": 8,
+   "too big": 19
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -218,13 +218,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 19,
+   "ok": 23,
    "fail": 0,
    "lastError": null,
-   "dropped": 19
+   "dropped": 21
   }
  },
- "updated": "2026-12-18T05:18:18.122Z",
+ "updated": "2026-12-18T12:41:08.327Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,10 +236,44 @@
  "counts": {
   "wf": 20,
   "cv": 4,
-  "ig": 13
+  "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40873405",
+    "title": "Need a Graphic Designer to Create 2 Instagram Promotional Posters",
+    "brief": "I am looking for a creative graphic designer to design 2 professional Instagram promotional posters. Requirements: Create 2 attractive Instagram posts. Size: 1080 × 1080 px. Professional typography and colour combinations. Editable PSD files required. High-quality JPG/PNG final files. One or two revisions. Skills Required: Adobe Photoshop Graphic Design Social Media Design Poster Design Please share your previous poster designs or portfolio when submitting your proposal.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 46,
+    "posted": "2026-12-18T10:44:03.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/web-development/Need-Graphic-Designer-Create-Instagram",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants 2 professional 1080x1080 Instagram promo posters in editable PSD plus JPG/PNG, with 1-2 revisions.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: delivering exactly what was asked",
+    "pitch": "Hi, I'd love to design your two Instagram promo posters. I'll deliver 1080x1080 designs with clean typography and colours, plus editable PSD and JPG/PNG files, and include one revision round. Would you like to see a sample of my layout style first?",
+    "practice": {
+     "q": "What does the client actually need delivered beyond the pretty designs?",
+     "options": [
+      "Two 1080x1080 posters with editable PSD and JPG/PNG files",
+      "Two posters plus a full social media strategy and posting schedule",
+      "Two posters sent only as JPG files for quick posting"
+     ],
+     "right": 0,
+     "why": "The brief asks for two square posters, editable PSD source files, final JPG/PNG exports, and one or two revisions. Strategy and scheduling aren't part of it, so only deliver what's specified.",
+     "need": "I'll design your 2 Instagram posters at 1080x1080 with editable PSD and JPG/PNG files.",
+     "keys": [
+      "instagram",
+      "psd",
+      "revisions"
+     ]
+    }
+   },
    {
     "id": "40872182",
     "title": "Modern Minimalist Cafe Menu",
@@ -247,7 +281,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 108,
+    "bids": 117,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -281,7 +315,7 @@
     "min": 30,
     "max": 100,
     "cur": "USD",
-    "bids": 169,
+    "bids": 174,
     "posted": "2026-12-17T18:47:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Modern-Funk-Soul-Band-Branding",
@@ -315,7 +349,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
+    "bids": 55,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -349,7 +383,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 85,
+    "bids": 98,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -383,7 +417,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 34,
+    "bids": 38,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -519,7 +553,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 42,
+    "bids": 44,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -587,7 +621,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 70,
+    "bids": 72,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
@@ -621,7 +655,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 65,
+    "bids": 66,
     "posted": "2026-12-15T18:25:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Business-Logo-aur-Branding-Design",
@@ -723,7 +757,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 91,
+    "bids": 96,
     "posted": "2026-12-15T13:13:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design",
@@ -757,7 +791,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 58,
+    "bids": 60,
     "posted": "2026-12-14T18:38:00.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Modern-Restaurant-Discount-Flyer",
@@ -885,40 +919,6 @@
     "skill": "Hitting every printable spec the client names",
     "pitch": "Hi, I'd love to design your colorful 2027 A4 calendar. I'll deliver all 12 monthly pages with accurate dates and a clean, print-ready PDF layout. Would you like to see a sample month first?",
     "ai": true
-   },
-   {
-    "id": "40864027",
-    "title": "Greek Gyros Shop Logo Design",
-    "brief": "I need a logo designed for my new gyros shop, along with resized versions for poster use. The logo should have a Traditional Greek and Mediterranean style and feature the shop name in English letters only. Please create a clean, memorable design that works well across posters and other promotional materials. I will also need the final logo artwork resized and formatted for my poster dimensions. Please provide high-resolution, print-ready files as well as editable source files.",
-    "min": 19,
-    "max": 162,
-    "cur": "USD",
-    "bids": 166,
-    "posted": "2026-12-13T07:27:17.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Greek-Gyros-Shop-Logo-Design",
-    "beginner": false,
-    "summary": "Client wants a Greek/Mediterranean-style logo for a gyros shop, in English letters, resized for posters, with print-ready and editable files.",
-    "practice": {
-     "q": "Which deliverable matters most to this client: the logo design itself, or making sure it works at poster sizes?",
-     "options": [
-      "Only the logo design, nothing else",
-      "A logo that works across poster sizes",
-      "A full flyer layout with prices and text"
-     ],
-     "right": 1,
-     "why": "The client wants one memorable logo that stays clean at every size, plus resized poster versions. Think about how it will be used, not only how it looks on screen.",
-     "need": "I'll design a Greek-style gyros logo and deliver print-ready and editable files sized for your posters.",
-     "keys": [
-      "logo",
-      "poster",
-      "print-ready"
-     ]
-    },
-    "lesson": "wf3",
-    "skill": "Designing one logo that works at every size",
-    "pitch": "Hi, I'd love to design your gyros shop logo in a clean Traditional Greek and Mediterranean style, with the shop name in English letters. I'll deliver high-resolution, print-ready files, resized for your poster dimensions, plus editable source files.",
-    "ai": true
    }
   ],
   "cv": [
@@ -929,7 +929,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 30,
+    "bids": 33,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -963,7 +963,7 @@
     "min": 26,
     "max": 320,
     "cur": "USD",
-    "bids": 69,
+    "bids": 71,
     "posted": "2026-12-17T20:45:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs",
@@ -1031,7 +1031,7 @@
     "min": 13,
     "max": 26,
     "cur": "USD",
-    "bids": 142,
+    "bids": 143,
     "posted": "2026-12-12T07:26:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required",
@@ -1061,13 +1061,47 @@
   ],
   "ig": [
    {
+    "id": "40873213",
+    "title": "I need a freelancer for copywriting and basic graphic design work. Work Needed: - Short copywriting for posts, ads and WhatsApp messages - Basic graphic design for social media posts - Simple and clean designs, short work I will provide details for each t",
+    "brief": "More details: What kind of business or products will the posts and designs mainly promote? This question was skipped by the user Which social media platforms will you mainly use the content on? Whtsap, linkedin upwork How soon do you need your project completed? Within 2-3 days, regular work",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 46,
+    "posted": "2026-12-18T09:03:05.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants short copy for posts, ads and WhatsApp messages plus simple, clean social graphics, delivered in 2-3 days.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help with your posts, ads and WhatsApp messages. I'll deliver short, clean copy and simple graphics for WhatsApp, LinkedIn and Upwork within 2-3 days. What product or service should I focus on first?",
+    "practice": {
+     "q": "The client skipped the product question. What should you do before writing?",
+     "options": [
+      "Start writing right away using generic lines",
+      "Ask what the business sells and who buys it",
+      "Design first, then guess the message"
+     ],
+     "right": 1,
+     "why": "Without knowing what they sell and who buys, your copy will be generic. A quick question about the product and audience is what makes posts sell. Ask before you write.",
+     "need": "I'll write punchy copy and clean graphics for your WhatsApp, LinkedIn and Upwork posts in 2-3 days.",
+     "keys": [
+      "copy",
+      "graphics",
+      "whatsapp"
+     ]
+    }
+   },
+   {
     "id": "40872129",
     "title": "Edit Engaging Social Media Videos",
     "brief": "I need social media videos edited for Instagram and Facebook. The editing style should focus on storytelling, with suitable music and smooth transitions to keep each video engaging and polished. Please deliver ready-to-post videos optimized for both Instagram and Facebook.",
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 49,
+    "bids": 58,
     "posted": "2026-12-17T18:12:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Edit-Engaging-Social-Media-Videos",
@@ -1095,47 +1129,13 @@
     "ai": true
    },
    {
-    "id": "40871813",
-    "title": "Luxury Beauty Instagram Content",
-    "brief": "I need polished Instagram post designs and Reels focused on attracting new clients and bookings for my beauty business. The content should feature makeup and skincare products in a clean and luxurious visual style. Please create engaging, on-brand designs that look premium, highlight the products clearly, and encourage viewers to book or enquire through Instagram.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 114,
-    "posted": "2026-12-17T15:37:44.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/instagram-marketing/Luxury-Beauty-Instagram-Content",
-    "beginner": true,
-    "summary": "Client wants polished, luxury-style Instagram post designs and Reels for a beauty business to attract clients and bookings.",
-    "practice": {
-     "q": "What does the client most need the posts to achieve?",
-     "options": [
-      "Look pretty so the feed feels nice",
-      "Make viewers book or enquire via Instagram",
-      "Get the most likes and followers possible"
-     ],
-     "right": 1,
-     "why": "The brief says the content must encourage viewers to book or enquire. Pretty visuals matter, but the call to action is the real goal. Design every post around one clear next step.",
-     "need": "I'll design premium posts and Reels that make booking or enquiring easy.",
-     "keys": [
-      "book",
-      "enquire",
-      "luxury"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can create clean, luxurious Instagram posts and Reels that showcase your makeup and skincare products and clearly invite viewers to book or enquire. Each design will highlight the product and end with a clear call to action. Would you like to see a sample layout for one of your products?",
-    "ai": true
-   },
-   {
     "id": "40871725",
     "title": "Social Media Outreach & Network Growth",
     "brief": "somone to out reach for 4 four brands and do engagement on socials. and buld network! as well as this ad hoc duties uploading videos to tik shop.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 72,
+    "bids": 74,
     "posted": "2026-12-17T14:48:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-Network-Growth",
@@ -1305,7 +1305,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 59,
+    "bids": 60,
     "posted": "2026-12-15T05:59:43.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence",
@@ -1339,7 +1339,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-15T05:48:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
@@ -1407,7 +1407,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 90,
+    "bids": 91,
     "posted": "2026-12-14T14:39:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
@@ -1466,40 +1466,6 @@
     "lesson": "ig3",
     "skill": "Reading past the task to the real goal",
     "pitch": "Hi, I can help you engage your audience and build a community on Instagram, then reach out to influencers and local stores that fit your brand. I'll handle replies, comments and a monthly outreach list. Would you like to see a sample plan first?",
-    "ai": true
-   },
-   {
-    "id": "40865300",
-    "title": "Remove Copyright Infringing Posts",
-    "brief": "I need help deleting copyright infringing posts on Facebook or Instagram. These posts use my photos or videos, which I created myself. Requirements: - Experience with copyright infringement removal - Familiarity with Facebook and Instagram reporting processes - Ability to act quickly and efficiently Ideal Skills: - Knowledge of copyright law - Strong communication skills - Detail-oriented",
-    "min": 26,
-    "max": 320,
-    "cur": "USD",
-    "bids": 34,
-    "posted": "2026-12-14T04:03:08.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/copyright/Remove-Copyright-Infringing-Posts",
-    "beginner": false,
-    "summary": "Client wants help getting copyright-infringing Facebook/Instagram posts using their own photos/videos removed quickly.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Make new photos for their feed",
-      "Get the stolen posts taken down fast",
-      "Teach them copyright law from scratch"
-     ],
-     "right": 1,
-     "why": "Stay on the outcome: the client wants the infringing posts gone. Knowing the report process for each platform is the core skill, and speed matters.",
-     "need": "I'll get your copied posts reported and removed quickly, using Meta's copyright report process.",
-     "keys": [
-      "copyright",
-      "infringing",
-      "removed"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Stating the exact outcome the client needs",
-    "pitch": "I can help get your copied photos and videos taken down quickly through Facebook and Instagram's copyright reporting tools. I'll gather the links and proof of ownership, file each report clearly, and track them until they're removed.",
     "ai": true
    }
   ]
