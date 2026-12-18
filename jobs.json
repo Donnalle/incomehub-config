@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 30
+    "got": 32
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 32
+    "got": 28
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 13
+    "got": 12
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 29
+    "got": 26
    },
    {
     "svc": "cv",
@@ -172,11 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 824,
-   "excluded": 182,
-   "kept": 69,
-   "not english": 8,
-   "too big": 19
+   "too big": 23,
+   "kept": 73,
+   "off-topic": 810,
+   "excluded": 168,
+   "not english": 6,
+   "old": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -218,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 23,
+   "ok": 25,
    "fail": 0,
    "lastError": null,
    "dropped": 21
   }
  },
- "updated": "2026-12-18T12:41:08.327Z",
+ "updated": "2026-12-18T21:57:14.782Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,41 +237,109 @@
  "counts": {
   "wf": 20,
   "cv": 4,
-  "ig": 12
+  "ig": 11
  },
  "services": {
   "wf": [
    {
-    "id": "40873405",
-    "title": "Need a Graphic Designer to Create 2 Instagram Promotional Posters",
-    "brief": "I am looking for a creative graphic designer to design 2 professional Instagram promotional posters. Requirements: Create 2 attractive Instagram posts. Size: 1080 × 1080 px. Professional typography and colour combinations. Editable PSD files required. High-quality JPG/PNG final files. One or two revisions. Skills Required: Adobe Photoshop Graphic Design Social Media Design Poster Design Please share your previous poster designs or portfolio when submitting your proposal.",
+    "id": "40873905",
+    "title": "Ongoing Shop Design Support",
+    "brief": "I need a permanent graphic designer to create flyers, posters, and banners for my shop. The designs will be used both in print and online, so they should be adapted appropriately for each format. For every project, I need both finished files and editable design files for future changes. Please share your phone number if you are interested in ongoing work.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 36,
+    "posted": "2026-12-18T17:30:55.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
+    "beginner": false,
+    "ai": true,
+    "summary": "Shop owner wants a permanent designer for flyers, posters, and banners, adapted for print and online, with finished and editable files.",
+    "lesson": "wf4",
+    "skill": "Briefing the client on formats and deliverables",
+    "pitch": "I'd love to help with your shop's flyers, posters, and banners. I'll make each design sized for both print and online, and send you finished files plus editable versions so future changes are easy. Would you like to start with a flyer for your next promotion?",
+    "practice": {
+     "q": "Beyond pretty visuals, what does this client most need from every design so it works for both print and online?",
+     "options": [
+      "Maximum artistic detail in every design",
+      "Each format adapted, plus editable source files",
+      "One identical file used everywhere"
+     ],
+     "right": 1,
+     "why": "The client asked for two things: formats adapted for print and online, and editable files for future changes. Pretty visuals alone miss both. Always deliver a finished file and an editable source for each format.",
+     "need": "I'll deliver adapted flyers, posters and banners for print and online, with editable source files for every project.",
+     "keys": [
+      "print",
+      "online",
+      "editable"
+     ]
+    }
+   },
+   {
+    "id": "40873625",
+    "title": "Eye-Catching Poster Design",
+    "brief": "I need a professionally designed poster. The final deliverable should be a high-quality, print-ready poster file, along with the editable source file. Please create a clear, visually engaging design that can be easily reviewed and approved before final delivery.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 74,
+    "posted": "2026-12-18T13:31:57.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a professional, print-ready poster plus editable source file, clear and visually engaging, reviewable before final delivery.",
+    "lesson": "wf4",
+    "skill": "Briefing the client before designing",
+    "pitch": "Hi, I can design your poster as a print-ready file plus an editable source file, so you can review and approve it before final delivery. First, could you tell me the poster size, where it will be displayed, and the main message you want people to remember?",
+    "practice": {
+     "q": "Before designing, what should you confirm with the client first?",
+     "options": [
+      "Their favourite colours only",
+      "Size, purpose, key message, and deadline",
+      "Whether they want it printed today"
+     ],
+     "right": 1,
+     "why": "Print-ready means knowing the exact size, where it will be displayed, the one message it must communicate, and when it's due. Get these in writing before you start, or revisions will eat your time.",
+     "need": "I'll deliver a print-ready poster and editable source file, with a review round before final files.",
+     "keys": [
+      "print-ready",
+      "editable",
+      "approved"
+     ]
+    }
+   },
+   {
+    "id": "40873611",
+    "title": "Modern Logo and Banner Design",
+    "brief": "I need a modern, attractive, and professional logo and banner for Shivneri Mandap Decoration & Sound System, Asegaon. The design should use a balanced mix of decoration and sound-system style, with wedding and event decoration as the main visual focus. Please use a suitable background related to mandap decoration, celebrations, and sound services while keeping the business name clear and easy to read. Both Marathi and English should appear in the logo and banner. The final design must look appealing and remain clear across social media posts, WhatsApp sharing, and printed materials. Please provide high-quality final files suitable for digital use and printing.",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
-    "posted": "2026-12-18T10:44:03.000Z",
+    "bids": 50,
+    "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/web-development/Need-Graphic-Designer-Create-Instagram",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
     "beginner": true,
     "ai": true,
-    "summary": "Client wants 2 professional 1080x1080 Instagram promo posters in editable PSD plus JPG/PNG, with 1-2 revisions.",
+    "summary": "Client wants a modern logo and banner for a mandap decoration and sound system business, with Marathi and English text, usable on social media, WhatsApp and print.",
     "lesson": "wf4",
-    "skill": "Briefing the client: delivering exactly what was asked",
-    "pitch": "Hi, I'd love to design your two Instagram promo posters. I'll deliver 1080x1080 designs with clean typography and colours, plus editable PSD and JPG/PNG files, and include one revision round. Would you like to see a sample of my layout style first?",
+    "skill": "Briefing the client: turning a request into a clear visual focus",
+    "pitch": "Hi, I can design a modern logo and banner for Shivneri Mandap Decoration & Sound System. I'll lead with the mandap decoration as the main visual, balance in the sound-system elements, and set both Marathi and English text so it stays clear on WhatsApp and print.",
     "practice": {
-     "q": "What does the client actually need delivered beyond the pretty designs?",
+     "q": "Which element should be the visual focus of the logo and banner, given the brief?",
      "options": [
-      "Two 1080x1080 posters with editable PSD and JPG/PNG files",
-      "Two posters plus a full social media strategy and posting schedule",
-      "Two posters sent only as JPG files for quick posting"
+      "Sound system equipment and speakers",
+      "Wedding and event mandap decoration",
+      "Only the English business name"
      ],
-     "right": 0,
-     "why": "The brief asks for two square posters, editable PSD source files, final JPG/PNG exports, and one or two revisions. Strategy and scheduling aren't part of it, so only deliver what's specified.",
-     "need": "I'll design your 2 Instagram posters at 1080x1080 with editable PSD and JPG/PNG files.",
+     "right": 1,
+     "why": "The brief names wedding and event decoration as the main visual focus, with sound as a supporting element. Balance the two, but lead with the decoration so it reads clearly on small screens and printed flyers.",
+     "need": "I'll design a modern logo and banner for Shivneri Mandap with bilingual Marathi-English text, ready for print and WhatsApp.",
      "keys": [
-      "instagram",
-      "psd",
-      "revisions"
+      "mandap decoration",
+      "marathi english",
+      "print digital"
      ]
     }
    },
@@ -281,7 +350,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 117,
+    "bids": 129,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -315,7 +384,7 @@
     "min": 30,
     "max": 100,
     "cur": "USD",
-    "bids": 174,
+    "bids": 178,
     "posted": "2026-12-17T18:47:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Modern-Funk-Soul-Band-Branding",
@@ -349,7 +418,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 55,
+    "bids": 57,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -383,7 +452,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 98,
+    "bids": 101,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -417,7 +486,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 38,
+    "bids": 40,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -451,7 +520,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 49,
+    "bids": 51,
     "posted": "2026-12-17T08:20:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/real-estate/Professional-Commercial-Property",
@@ -485,7 +554,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-16T23:26:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist",
@@ -517,9 +586,9 @@
     "title": "Long-Term Designer for Austrian Brand",
     "brief": "**Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austrian company specializing in the collection of deposit bottles and cans from private and business customers. We are looking for a creative, professional and reliable graphic designer for long-term cooperation. **Required design services:** - Flyers and brochures - Instagram and Facebook posts - Social media stories - Advertising banners and posters - Promotional vouchers - Marketing campaign designs - Print and digital advertising materials **Design requirements:** - Modern, professional and creative designs - Consistent corporate identity - Primary brand colors: blue, dark blue and white - All ad",
     "min": 32,
-    "max": 268,
+    "max": 267,
     "cur": "USD",
-    "bids": 132,
+    "bids": 133,
     "posted": "2026-12-16T12:21:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
@@ -553,7 +622,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 44,
+    "bids": 45,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -655,7 +724,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 66,
+    "bids": 67,
     "posted": "2026-12-15T18:25:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Business-Logo-aur-Branding-Design",
@@ -723,7 +792,7 @@
     "min": 11,
     "max": 43,
     "cur": "USD",
-    "bids": 28,
+    "bids": 30,
     "posted": "2026-12-15T15:10:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
@@ -757,7 +826,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 96,
+    "bids": 97,
     "posted": "2026-12-15T13:13:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design",
@@ -825,7 +894,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 74,
+    "bids": 76,
     "posted": "2026-12-14T11:28:27.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Thumbnail-design",
@@ -851,74 +920,6 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can design your event flyer with the date, time, location and ticket details clearly placed at the top so readers get them in seconds. I'll deliver a print-ready file at 300 DPI with bleed and CMYK colours. Would you like to share the event details and your logo?",
     "ai": true
-   },
-   {
-    "id": "40865706",
-    "title": "Enhance PDF for Professional Printing",
-    "brief": "**Project Title: PDF Quality Enhancement & Print-Ready Pamphlet Design** **Project Description:** We are looking for an experienced graphic designer to enhance an existing pixelated/low-resolution PDF and convert it into a high-quality, sharp, and professional print-ready pamphlet. **Scope of Work:** 1. Enhance the existing PDF to improve image quality, sharpness, and clarity. 2. Fix pixelation and improve text readability wherever possible. 3. Maintain the existing design, layout, colours, fonts, and overall branding. 4. Ensure all graphics, images, and text appear crisp and professional. 5. Optimise the final PDF for high-quality commercial printing. 6. Ensure proper dimensions, margins, b",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 54,
-    "posted": "2026-12-14T09:18:06.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Enhance-PDF-for-Professional-Printing",
-    "beginner": false,
-    "summary": "Client wants a low-res pixelated PDF pamphlet enhanced to sharp, print-ready quality while keeping its original design and branding.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Redesign the pamphlet from scratch with new colours",
-      "Sharpen and clean the existing PDF, keeping its look, ready for printing",
-      "Rewrite the pamphlet text to sell more"
-     ],
-     "right": 1,
-     "why": "Good catch. The brief says keep the existing design, colours, fonts and branding, so the job is repair and preparation for print, not a redesign. Focus on image quality, text clarity, and correct dimensions, margins and resolution for commercial printing.",
-     "need": "I'll sharpen your pamphlet and prep it for print while keeping your original design and branding.",
-     "keys": [
-      "print-ready",
-      "existing design",
-      "branding"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming what must stay the same",
-    "pitch": "Hi, I read your brief and can sharpen the pixelated pamphlet while keeping your existing layout, colours and fonts intact. I'll also set the dimensions, margins and resolution so it prints cleanly. Would you like me to send a quick sample of the before and after?",
-    "ai": true
-   },
-   {
-    "id": "40864289",
-    "title": "Colorful 2027 A4 Calendar",
-    "brief": "I need a 2027 monthly calendar designed as a print-ready PDF. The calendar should use a colorful and modern style while remaining clear, practical, and easy to read. Please create all 12 monthly pages in A4 size, with accurate dates and a clean layout suitable for printing. The final deliverable should be a high-quality printable PDF.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 70,
-    "posted": "2026-12-13T12:07:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Colorful-Calendar",
-    "beginner": false,
-    "summary": "Client wants a colorful, modern, print-ready A4 PDF calendar for 2027 with 12 accurate monthly pages.",
-    "practice": {
-     "q": "What does the client REALLY need from this 2027 calendar job?",
-     "options": [
-      "Just a plain, basic date grid",
-      "Colorful, accurate, print-ready 12-page A4 PDF",
-      "A digital animated calendar for social media"
-     ],
-     "right": 1,
-     "why": "Good read. The brief asks for colour and style, but accurate dates and a clean, printable A4 layout matter just as much. Hit both, and the client will trust you with the next job.",
-     "need": "I'll design your colourful 2027 A4 calendar with accurate dates and a clean, print-ready PDF.",
-     "keys": [
-      "colorful",
-      "print-ready",
-      "accurate dates"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Hitting every printable spec the client names",
-    "pitch": "Hi, I'd love to design your colorful 2027 A4 calendar. I'll deliver all 12 monthly pages with accurate dates and a clean, print-ready PDF layout. Would you like to see a sample month first?",
-    "ai": true
    }
   ],
   "cv": [
@@ -929,7 +930,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 33,
+    "bids": 38,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -961,9 +962,9 @@
     "title": "Two ATS-Friendly UK CVs",
     "brief": "I need two professional, ATS-friendly CVs written in a UK style for customer service and administration roles. I have some relevant experience of up to three years, and the CVs should present my background clearly to improve my chances of being shortlisted. Please create one strong general CV suitable for a range of customer service and administration vacancies, plus a second CV tailored to a specific job advert that I will provide. Both documents should use relevant UK job-market keywords, clear formatting, and achievement-focused content while remaining easy for applicant tracking systems to scan.",
     "min": 26,
-    "max": 320,
+    "max": 319,
     "cur": "USD",
-    "bids": 71,
+    "bids": 75,
     "posted": "2026-12-17T20:45:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs",
@@ -997,7 +998,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 32,
+    "bids": 33,
     "posted": "2026-12-16T23:00:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
@@ -1031,7 +1032,7 @@
     "min": 13,
     "max": 26,
     "cur": "USD",
-    "bids": 143,
+    "bids": 142,
     "posted": "2026-12-12T07:26:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/bespoke-powerpoint-templates-required",
@@ -1061,22 +1062,86 @@
   ],
   "ig": [
    {
+    "id": "40873759",
+    "title": "Facebook and Instagram Marketing",
+    "brief": "I need support with social media marketing focused on Facebook and Instagram. The work should help strengthen my brand’s presence through effective content, campaign planning, audience engagement, and performance-focused management. Please outline your approach, the types of content and campaigns you would recommend, and how you will track and report results.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 37,
+    "posted": "2026-12-18T15:27:15.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants Facebook and Instagram marketing: content, campaign planning, audience engagement, and tracked results.",
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal; results are",
+    "pitch": "Hi, I'd love to help your brand grow on Facebook and Instagram. I'll plan a simple content calendar, run one focused campaign, reply to comments, and share a short monthly report on what's working. Would you like me to send a sample plan for your page?",
+    "practice": {
+     "q": "What does the client REALLY need from this job?",
+     "options": [
+      "Pretty photos posted daily",
+      "A steady plan that drives followers to buy",
+      "Only a logo design for the pages"
+     ],
+     "right": 1,
+     "why": "Good work here means posts, campaigns, and replies that lead to real sales, and tracking proves it. Pretty alone won't earn the job.",
+     "need": "I'll plan Facebook and Instagram content that drives engagement and tracks results for your brand.",
+     "keys": [
+      "facebook",
+      "instagram",
+      "campaign"
+     ]
+    }
+   },
+   {
+    "id": "40873405",
+    "title": "Need a Graphic Designer to Create 2 Instagram Promotional Posters",
+    "brief": "I am looking for a creative graphic designer to design 2 professional Instagram promotional posters. Requirements: Create 2 attractive Instagram posts. Size: 1080 × 1080 px. Professional typography and colour combinations. Editable PSD files required. High-quality JPG/PNG final files. One or two revisions. Skills Required: Adobe Photoshop Graphic Design Social Media Design Poster Design Please share your previous poster designs or portfolio when submitting your proposal.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 57,
+    "posted": "2026-12-18T10:44:03.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/web-development/Need-Graphic-Designer-Create-Instagram",
+    "beginner": true,
+    "summary": "Client wants 2 professional 1080x1080 Instagram promo posters in editable PSD plus JPG/PNG, with 1-2 revisions.",
+    "practice": {
+     "q": "What does the client actually need delivered beyond the pretty designs?",
+     "options": [
+      "Two 1080x1080 posters with editable PSD and JPG/PNG files",
+      "Two posters plus a full social media strategy and posting schedule",
+      "Two posters sent only as JPG files for quick posting"
+     ],
+     "right": 0,
+     "why": "The brief asks for two square posters, editable PSD source files, final JPG/PNG exports, and one or two revisions. Strategy and scheduling aren't part of it, so only deliver what's specified.",
+     "need": "I'll design your 2 Instagram posters at 1080x1080 with editable PSD and JPG/PNG files.",
+     "keys": [
+      "instagram",
+      "psd",
+      "revisions"
+     ]
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: delivering exactly what was asked",
+    "pitch": "Hi, I'd love to design your two Instagram promo posters. I'll deliver 1080x1080 designs with clean typography and colours, plus editable PSD and JPG/PNG files, and include one revision round. Would you like to see a sample of my layout style first?",
+    "ai": true
+   },
+   {
     "id": "40873213",
     "title": "I need a freelancer for copywriting and basic graphic design work. Work Needed: - Short copywriting for posts, ads and WhatsApp messages - Basic graphic design for social media posts - Simple and clean designs, short work I will provide details for each t",
     "brief": "More details: What kind of business or products will the posts and designs mainly promote? This question was skipped by the user Which social media platforms will you mainly use the content on? Whtsap, linkedin upwork How soon do you need your project completed? Within 2-3 days, regular work",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
+    "bids": 55,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants short copy for posts, ads and WhatsApp messages plus simple, clean social graphics, delivered in 2-3 days.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your posts, ads and WhatsApp messages. I'll deliver short, clean copy and simple graphics for WhatsApp, LinkedIn and Upwork within 2-3 days. What product or service should I focus on first?",
     "practice": {
      "q": "The client skipped the product question. What should you do before writing?",
      "options": [
@@ -1092,40 +1157,10 @@
       "graphics",
       "whatsapp"
      ]
-    }
-   },
-   {
-    "id": "40872129",
-    "title": "Edit Engaging Social Media Videos",
-    "brief": "I need social media videos edited for Instagram and Facebook. The editing style should focus on storytelling, with suitable music and smooth transitions to keep each video engaging and polished. Please deliver ready-to-post videos optimized for both Instagram and Facebook.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 58,
-    "posted": "2026-12-17T18:12:18.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Edit-Engaging-Social-Media-Videos",
-    "beginner": false,
-    "summary": "Client wants Instagram and Facebook videos edited with storytelling, fitting music and smooth transitions, delivered ready to post.",
-    "practice": {
-     "q": "What does the client really need from these videos beyond looking polished?",
-     "options": [
-      "Flashy effects in every clip",
-      "Stories that hold attention and suit each platform",
-      "The longest possible runtime"
-     ],
-     "right": 1,
-     "why": "Polish is the baseline, but the brief asks for storytelling that keeps viewers watching. Clients pay for videos that hold attention and fit each platform's format, not just effects.",
-     "need": "I'll edit your videos into short story-led cuts with fitting music and smooth transitions, sized for Instagram and Facebook.",
-     "keys": [
-      "storytelling",
-      "music",
-      "instagram"
-     ]
     },
     "lesson": "ig5",
-    "skill": "Cutting video that tells a story and sells",
-    "pitch": "Hi, I'd love to edit your videos for Instagram and Facebook. I'll shape each clip around a clear story with fitting music and smooth transitions, then export versions sized for both platforms. Would you like to send one sample clip so I can show you a quick cut?",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help with your posts, ads and WhatsApp messages. I'll deliver short, clean copy and simple graphics for WhatsApp, LinkedIn and Upwork within 2-3 days. What product or service should I focus on first?",
     "ai": true
    },
    {
@@ -1135,7 +1170,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 74,
+    "bids": 77,
     "posted": "2026-12-17T14:48:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-Network-Growth",
@@ -1203,7 +1238,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 51,
+    "bids": 53,
     "posted": "2026-12-16T06:35:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Travel-Social-Content-That-Converts",
@@ -1269,7 +1304,7 @@
     "title": "Claim An Inactive Instagram Username -- 2",
     "brief": "I need someone to help me claim an existing username for a new account.",
     "min": 32,
-    "max": 268,
+    "max": 267,
     "cur": "USD",
     "bids": 23,
     "posted": "2026-12-15T08:42:39.000Z",
@@ -1398,74 +1433,6 @@
     "lesson": "ig5",
     "skill": "Turning real business material into posts that sell",
     "pitch": "Hi, I'd love to manage your agriculture accounts on Facebook, Instagram and LinkedIn. I'll turn your product photos and customer testimonials into daily posts with clear, professional captions that keep your pages active. Would you like to see a sample post from your own materials?",
-    "ai": true
-   },
-   {
-    "id": "40866131",
-    "title": "Canva Instagram Posts for Brand Awareness",
-    "brief": "I need professional, eye-catching Instagram content created in Canva to build brand awareness. The focus should be on attractive, consistent branding and clear visuals that represent my products or services effectively. Please create polished product or service posts that are engaging, aligned with my brand identity, and ready to publish on Instagram. The final designs should be high quality, visually cohesive, and delivered on time.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 91,
-    "posted": "2026-12-14T14:39:56.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
-    "beginner": false,
-    "summary": "Client wants polished, on-brand Instagram product/service posts made in Canva to build brand awareness, delivered on time.",
-    "practice": {
-     "q": "What does the client REALLY need from these posts?",
-     "options": [
-      "Many random trendy graphics fast",
-      "Consistent, on-brand visuals that represent their offer",
-      "Only one post with the most text possible"
-     ],
-     "right": 1,
-     "why": "Brand awareness comes from consistency. Matching colours, fonts and layout across posts, with each one clearly showing the product or service, makes the brand recognisable. Trendy but inconsistent designs won't build that recall.",
-     "need": "I'll create consistent, on-brand Canva posts that showcase your products or services clearly.",
-     "keys": [
-      "brand",
-      "consistent",
-      "products"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Building consistent branding across posts",
-    "pitch": "Hi, I'd love to help build your brand awareness on Instagram. I'll create a set of Canva posts with consistent colours, fonts and layouts that showcase your products or services clearly and are ready to publish. Would you share your brand colours and a few examples of your products?",
-    "ai": true
-   },
-   {
-    "id": "40866027",
-    "title": "UK Social Media Outreach Expert",
-    "brief": "looking for expert markekerter that can do out reach engagemen t on socials andbuild communities and reeach otu to influencers and stores. in uk price for this task 50 usd a month not daily!",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 35,
-    "posted": "2026-12-14T13:20:01.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/community-management/Social-Media-Outreach-Expert",
-    "beginner": true,
-    "summary": "UK client wants a social media outreach expert to engage on socials, build communities, and reach out to influencers and stores, paid $50/month.",
-    "practice": {
-     "q": "What does this client REALLY need, beyond just posting?",
-     "options": [
-      "Daily posts with trending hashtags",
-      "Engagement, community building and influencer/store outreach",
-      "Hiring staff for their social team"
-     ],
-     "right": 1,
-     "why": "The brief is about ongoing engagement, community building and outreach to influencers and stores, not just posting. Read past the word 'posts' to the relationship work behind it.",
-     "need": "I'll grow your community and reach out to influencers and stores for you monthly.",
-     "keys": [
-      "engagement",
-      "community",
-      "influencers"
-     ]
-    },
-    "lesson": "ig3",
-    "skill": "Reading past the task to the real goal",
-    "pitch": "Hi, I can help you engage your audience and build a community on Instagram, then reach out to influencers and local stores that fit your brand. I'll handle replies, comments and a monthly outreach list. Would you like to see a sample plan first?",
     "ai": true
    }
   ]
