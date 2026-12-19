@@ -47,7 +47,7 @@ const TYPES = [
 const SCAM = /\b(registration fee|application fee|pay (a|the|for) |deposit|training fee|uniform fee|send money|whats\s?app me|telegram|crypto|bitcoin|forex|investment|betting|casino|mlm|network marketing|commission only|work from home and earn|earn \$?\d+ (daily|per day))\b/i;
 const SENIOR = /\b(senior|manager|head of|director|lead|supervisor|professional nurse|doctor|pharmacist|lecturer|5\+ years|\d{2,}\s*years)\b/i;
 // Engineer/developer/accountant roles are only kept when they are learnerships or internships.
-const SKILLED = /\b(engineer|developer|specialist|accountant)\b/i;
+const SKILLED = /\b(IT|cyber|governance|compliance|engineer|developer|specialist|accountant)\b/i;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const clean = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;|&amp;|&#\d+;/g, " ").replace(/\s+/g, " ").trim();
