@@ -75,6 +75,8 @@ function keep(j, cc) {
   if (SCAM.test(text)) return drop("scam"), false;
   if (SENIOR.test(j.t)) return drop("senior"), false;
   if ((SKILLED.test(j.t) || /\bIT\b/.test(j.t)) && typeOf(j.t) !== "learnership") return drop("skilled"), false;
+  // Learnerships stay, but not ones that need a degree: our users mostly have matric.
+  if (typeOf(j.t) === "learnership" && /\b(b\.?com|bsc|b\.?tech|ba|llb|degree|graduates?|honours|accounting|engineering|actuarial|chartered|ca\(sa\)|IT)\b/i.test(j.t) && !/matric|grade 12/i.test(j.t)) return drop("degree_learnership"), false;
   if (j.posted && Date.now() - new Date(j.posted).getTime() > MAX_AGE_D * 864e5) return drop("old"), false;
   j.type = typeOf(j.t) || j.hint || typeOf(j.snip); delete j.hint;
   if (!j.type) return drop("no_type"), false;
