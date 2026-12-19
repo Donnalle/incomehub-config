@@ -25,7 +25,7 @@ const HOST = { ZA: "za.jooble.org", NG: "ng.jooble.org", KE: "ke.jooble.org", UG
 const inCountry = (j, cc) => PLACES[cc].test(j.loc || "") || (j.src === "Adzuna" && cc === "ZA") || (!j.loc && String(j.url).includes(HOST[cc]));
 
 const OUT = "local-jobs.json";
-const MAX_AGE_D = 21, PER_COUNTRY = 160;
+const MAX_AGE_D = 21, PER_COUNTRY = 320, PER_TYPE = 60;
 const COUNTRIES = {
   ZA: { name: "South Africa", jooble: "za", adzuna: "za", cities: ["Johannesburg", "Cape Town", "Durban", "Pretoria"] },
   NG: { name: "Nigeria", jooble: "ng", cities: ["Lagos", "Abuja"] },
@@ -76,7 +76,7 @@ function keep(j, cc) {
   if (SENIOR.test(j.t)) return drop("senior"), false;
   if (SKILLED.test(j.t) && typeOf(j.t) !== "learnership") return drop("skilled"), false;
   if (j.posted && Date.now() - new Date(j.posted).getTime() > MAX_AGE_D * 864e5) return drop("old"), false;
-  j.type = typeOf(j.t) || typeOf(j.snip);
+  j.type = typeOf(j.t) || j.hint || typeOf(j.snip); delete j.hint;
   if (!j.type) return drop("no_type"), false;
   j.cc = cc;
   return true;
@@ -137,17 +137,39 @@ async function adzuna(cc, C) {
   return out;
 }
 
+// One search per kind of work (and a second page for the busy ones), so every pick on the app's Setup screen has jobs.
+// Before: one search with all nine kinds of work mashed together, capped at 100 results per country.
+const JOOBLE_Q = {
+  retail: ["cashier", "shop assistant", "retail assistant", "packer"],
+  callcentre: ["call centre agent", "customer service"],
+  hospitality: ["waiter", "kitchen assistant", "barista", "housekeeping"],
+  sales: ["sales assistant", "merchandiser", "promoter"],
+  admin: ["receptionist", "admin assistant", "data capturer"],
+  security: ["security officer", "security guard"],
+  general: ["general worker", "cleaner", "warehouse assistant"],
+  driver: ["driver", "delivery driver"],
+  learnership: ["learnership", "internship"],
+};
+const JOOBLE_PAGE2 = new Set(["retail", "callcentre", "hospitality", "general", "admin"]);
 async function jooble(cc, C) {
   // Jooble serves each country from its own site (za.jooble.org, ng.jooble.org...). jooble.org is the US site and
   // ignores a foreign location, so always ask the country's own host. A per-country key wins if one is set.
   const key = process.env["JOOBLE_KEY_" + cc] || process.env.JOOBLE_KEY;
   if (!key || !C.jooble) return [];
-  const body = { keywords: TYPES.map((t) => t[2].split(" ")[0]).join(", "), location: "", page: "1", ResultOnPage: "100", companysearch: "false" };
-  const j = await req(`https://${C.jooble}.jooble.org/api/${key}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }, `jooble:${cc}`);
-  return ((j && j.jobs) || []).map((r) => ({
-    id: "jb" + r.id, t: clean(r.title), co: clean(r.company), loc: clean(r.location), pay: 0, payText: clean(r.salary), posted: r.updated,
-    url: r.link, snip: clean(r.snippet).slice(0, 400), src: "Jooble",
-  }));
+  const out = [];
+  for (const [type, words] of Object.entries(JOOBLE_Q)) {
+    for (const page of JOOBLE_PAGE2.has(type) ? ["1", "2"] : ["1"]) {
+      const body = { keywords: words.join(", "), location: "", page, ResultOnPage: "50", companysearch: "false" };
+      const j = await req(`https://${C.jooble}.jooble.org/api/${key}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }, `jooble:${cc}:${type}`);
+      const rows = (j && j.jobs) || [];
+      DIAG.jooble = DIAG.jooble || {}; DIAG.jooble[cc + ":" + type] = (DIAG.jooble[cc + ":" + type] || 0) + rows.length;
+      for (const r of rows) out.push({ id: "jb" + r.id, t: clean(r.title), co: clean(r.company), loc: clean(r.location), pay: 0, payText: clean(r.salary), posted: r.updated,
+        url: r.link, snip: clean(r.snippet).slice(0, 300), src: "Jooble", hint: type });
+      if (rows.length < 50) break;
+      await sleep(400);
+    }
+  }
+  return out;
 }
 
 // JSearch (Google for Jobs via RapidAPI) for Kenya and Uganda, which Jooble and Adzuna don't cover.
@@ -284,7 +306,8 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   list.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
   // A failed run never wipes yesterday's jobs; keep them until they age out.
   const old = (prev.countries[cc] || []).map((j) => (j.logo ? j : (logoFor(j), j))).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
-  feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
+  { const all = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)), per = {};
+    feed.countries[cc] = all.filter((j) => (per[j.type] = (per[j.type] || 0) + 1) <= PER_TYPE).slice(0, PER_COUNTRY); }
 }
 // Online jobs ride in the same file, so the app needs one download. A failed run keeps yesterday's list.
 { const on = await online(); feed.remote = on.length ? on : (prev.remote || []).filter((r) => Date.now() - new Date(r.posted || 0).getTime() < 30 * 864e5); }
