@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 30
+    "got": 29
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 28
+    "got": 29
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 25
+    "got": 27
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 35
+    "got": 31
    },
    {
     "svc": "ig",
@@ -172,11 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 832,
-   "excluded": 159,
-   "kept": 67,
+   "off-topic": 840,
+   "excluded": 158,
+   "kept": 64,
    "not english": 4,
-   "too big": 19,
+   "too big": 20,
+   "expert": 5,
    "old": 2
   },
   "ownerKeys": null,
@@ -219,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
+   "ok": 17,
    "fail": 0,
    "lastError": null,
-   "dropped": 17
+   "dropped": 16
   }
  },
- "updated": "2026-12-19T17:01:27.930Z",
+ "updated": "2026-12-19T21:15:02.063Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -248,7 +249,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-19T10:20:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Product-Brochure-Design-40874778",
@@ -452,7 +453,7 @@
     "min": 30,
     "max": 100,
     "cur": "USD",
-    "bids": 179,
+    "bids": 181,
     "posted": "2026-12-17T18:47:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Modern-Funk-Soul-Band-Branding",
@@ -860,7 +861,7 @@
     "min": 11,
     "max": 43,
     "cur": "USD",
-    "bids": 31,
+    "bids": 32,
     "posted": "2026-12-15T15:10:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
@@ -930,7 +931,7 @@
     "min": 6,
     "max": 9,
     "cur": "USD",
-    "bids": 9,
+    "bids": 10,
     "posted": "2026-12-19T02:29:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/word/Creating-resume",
@@ -964,7 +965,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 41,
+    "bids": 42,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -998,7 +999,7 @@
     "min": 26,
     "max": 319,
     "cur": "USD",
-    "bids": 75,
+    "bids": 76,
     "posted": "2026-12-17T20:45:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs",
@@ -1062,47 +1063,13 @@
   ],
   "ig": [
    {
-    "id": "40874966",
-    "title": "Promotional Social Media Graphics",
-    "brief": "I need engaging social media graphics designed to promote my products or services. I have inspiration but i need help to fix it. The visuals should be professional, eye-catching, and suitable for marketing use, with a clear focus on encouraging audience interest and action. Please provide polished, ready-to-post designs that can be adapted to my brand style and promotional messaging.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 90,
-    "posted": "2026-12-19T13:24:22.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Graphics-40874966",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants polished, ready-to-post Instagram graphics promoting their products or services, adapted to their brand and messaging.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read that you need Instagram graphics that promote your products and get your audience to act. I'll design polished, on-brand posts with a clear offer and call to action, ready to publish. Would you like to share your brand colours and a current promotion so I can start?",
-    "practice": {
-     "q": "What does the client REALLY need from these graphics?",
-     "options": [
-      "Pretty designs that look good on their own",
-      "Eye-catching visuals that drive audience action",
-      "Generic templates they can reuse for any post"
-     ],
-     "right": 1,
-     "why": "The brief stresses audience interest and action, not just looks. A post can be beautiful and still sell nothing. Lead with the offer and the call to action, then style it.",
-     "need": "I'll design eye-catching Instagram graphics that make your offer and call to action impossible to miss.",
-     "keys": [
-      "promote",
-      "action",
-      "brand"
-     ]
-    }
-   },
-   {
     "id": "40874459",
     "title": "Promotional Social Media Content -- 2",
     "brief": "I need engaging social media posts created to promote my products or services. The content should be clear, visually appealing where relevant, and written to encourage audience interest and action. Please provide polished, platform-ready post copy that aligns with my brand and supports promotional campaigns.",
     "min": 10,
     "max": 10,
     "cur": "USD",
-    "bids": 39,
+    "bids": 40,
     "posted": "2026-12-19T05:53:53.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
@@ -1136,7 +1103,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 45,
+    "bids": 46,
     "posted": "2026-12-18T23:45:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
@@ -1170,7 +1137,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 47,
+    "bids": 48,
     "posted": "2026-12-18T15:27:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
@@ -1544,7 +1511,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 36,
+    "bids": 37,
     "posted": "2026-12-14T13:20:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/community-management/Social-Media-Outreach-Expert",
@@ -1570,6 +1537,40 @@
     "skill": "Matching the work to the monthly rhythm the client wants",
     "pitch": "Hi, I'd love to help with your social outreach. Each month I'll engage your followers, grow your community, and send personalised messages to influencers and stores that fit your brand. Would a short monthly plan work for you?",
     "ai": true
+   },
+   {
+    "id": "40865300",
+    "title": "Remove Copyright Infringing Posts",
+    "brief": "I need help deleting copyright infringing posts on Facebook or Instagram. These posts use my photos or videos, which I created myself. Requirements: - Experience with copyright infringement removal - Familiarity with Facebook and Instagram reporting processes - Ability to act quickly and efficiently Ideal Skills: - Knowledge of copyright law - Strong communication skills - Detail-oriented",
+    "min": 26,
+    "max": 319,
+    "cur": "USD",
+    "bids": 35,
+    "posted": "2026-12-14T04:03:08.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/copyright/Remove-Copyright-Infringing-Posts",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants someone to report and remove Facebook/Instagram posts that reuse their own photos and videos without permission.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can help you get your reused photos and videos taken down from Instagram and Facebook. I'll find each infringing post, file the copyright report through the platform's process, and track it until it's removed. Would you like to send me the links to start?",
+    "practice": {
+     "q": "What does the client REALLY need from a freelancer on this job?",
+     "options": [
+      "Create new photos and videos for them",
+      "Get their copyrighted posts taken down",
+      "Run their Instagram ads and grow followers"
+     ],
+     "right": 1,
+     "why": "Read the brief closely: they already made the content. The job is reporting copyright infringement and getting each copy removed through the platforms' own processes, not making or promoting anything.",
+     "need": "I'll file copyright reports to get your reused photos and videos removed from Instagram and Facebook quickly.",
+     "keys": [
+      "copyright",
+      "photos",
+      "removed"
+     ]
+    }
    }
   ]
  }
