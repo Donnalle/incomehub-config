@@ -177,36 +177,101 @@ async function jsearch(cc, C) {
   return out;
 }
 
-// Remote jobs from Himalayas (free public API, no key). Saved to remote-jobs.json for review only:
-// the 2.11 app doesn't read this key yet, so nothing changes for users until the remote UI is approved.
-// Only Entry-level roles that are open worldwide or name the country. 3 pages worldwide + 1 per country.
-const REMOTE_OK = /customer (support|service|success)|support (agent|specialist|representative)|chat|data entry|virtual assistant|admin|assistant|sales|appointment|lead gen|recruit|moderat|transcri|tutor|teach|writer|content|copywrit|social media|community|translat|bookkeep|research|qa tester|tester|operations|coordinator|intern|trainee|junior/i;
+// Online (remote) jobs, so every country has something to apply to even when local jobs are thin.
+// Sources: Himalayas, Jobicy and Remotive public APIs (free, no key; each is credited in the app as the source).
+// Kept: entry-level, no degree needed, open to anyone worldwide or to one of our countries by name.
+const REMOTE_OK = /\bassistant\b|customer (support|service|success|care|experience)|support (agent|specialist|representative|associate)|help ?desk|chat (agent|support)|live chat|data entry|data annotat|annotator|labell?er|virtual assistant|admin(istrative)? assistant|executive assistant|personal assistant|office assistant|e-?commerce assistant|appointment set|lead gen|sales (development|rep|representative|associate)|call centre|call center|telesales|moderat|transcri|translat|voice (recording|actor|over|data)|english (tutor|teacher)|esl|language (teacher|tutor)|content (writer|moderator)|copywrit|social media (assistant|manager|coordinator)|community (support|moderator)|bookkeep|recruit(er|ment coordinator|ment assistant)|intern|trainee|graduate|junior|entry.level|ai (trainer|tutor)|search (rater|evaluator)|rater|tester/i;
+const REMOTE_NO = /\blaw\b|policy|engineer|developer|scientist|machine learning|\bml\b|researcher|attorney|lawyer|legal counsel|accountant|actuar|nurse|physician|doctor|therapist|architect|devops|data analyst|analytics|programming|statistics|finance tutor|law tutor|maths? tutor|accounting tutor|medical|clinical|pharma|phd|master'?s degree|cpa|licensed/i;
+const LOCAL_LANG = /zulu|xhosa|afrikaans|sesotho|setswana|sepedi|tsonga|venda|ndebele|swati|swahili|kikuyu|dholuo|luo|kamba|luhya|kalenjin|luganda|runyankole|acholi|yoruba|igbo|hausa|pidgin|african/i;
+const COUNTRY_NAMES = { ZA: /south africa/i, NG: /nigeria/i, KE: /kenya/i, UG: /uganda/i };
+function remoteFor(where) {
+  const w = [].concat(where || []).join(", ");
+  if (!w || /worldwide|anywhere|global|remote$/i.test(w)) return ["*"];
+  const cc = Object.keys(COUNTRY_NAMES).filter((k) => COUNTRY_NAMES[k].test(w));
+  if (cc.length) return cc;
+  if (/\bafrica\b|emea/i.test(w)) return Object.keys(COUNTRY_NAMES);
+  return [];
+}
+function remoteKeep(r) {
+  const text = `${r.t} ${r.snip || ""}`;
+  if (SCAM.test(text)) return drop("remote_scam"), false;
+  if (SENIOR.test(r.t)) return drop("remote_senior"), false;
+  if (/18\+|adult|onlyfans|fan chat|creator subscription|webcam|cam model|poker|casino|betting|gambl|crypto|forex|trading signals|nsfw|dating/i.test(text)) return drop("remote_blocked"), false;
+  if (REMOTE_NO.test(r.t)) return drop("remote_needs_degree"), false;
+  if (!REMOTE_OK.test(r.t)) return drop("remote_not_entry"), false;
+  // "Native German speakers" etc. only helps if it's a language people in our countries speak.
+  if (/native|fluent/i.test(r.t) && !/english/i.test(r.t) && !LOCAL_LANG.test(r.t)) return drop("remote_other_language"), false;
+  if (/native (british|american|australian|canadian|us|uk|irish|new zealand)/i.test(r.t)) return drop("remote_other_language"), false;
+  if (/\b(polish|dutch|italian|german|french|spanish|portuguese|japanese|korean|chinese|mandarin|cantonese|russian|arabic|turkish|hindi|urdu|bengali|vietnamese|thai|swedish|norwegian|danish|finnish|greek|hebrew|czech|slovak|romanian|hungarian|indonesian|malay|tagalog|filipino|ukrainian|persian|farsi)\b/i.test(r.t)) return drop("remote_other_language"), false;
+  r.cc = remoteFor(r.where);
+  if (!r.cc.length) return drop("remote_wrong_region"), false;
+  return true;
+}
+const UA = { headers: { "User-Agent": "IncomeHub jobs feed (incomehubapp@gmail.com)" } };
 async function himalayas() {
   const urls = [1, 2, 3].map((p) => `https://himalayas.app/jobs/api/search?worldwide=true&seniority=Entry-level&sort=recent&page=${p}`)
     .concat(["KE", "UG", "NG", "ZA"].map((c) => `https://himalayas.app/jobs/api/search?country=${c}&seniority=Entry-level&sort=recent&page=1`));
-  const out = new Map();
+  const out = [];
   for (const u of urls) {
-    const j = await req(u, { headers: { "User-Agent": "IncomeHub jobs feed (incomehubapp@gmail.com)" } }, "himalayas");
-    const rows = (j && (j.jobs || j.data)) || [];
-    if (rows[0] && !DIAG.himalayasKeys) DIAG.himalayasKeys = Object.keys(rows[0]);
-    for (const r of rows) {
-      const url = r.applicationLink || r.url || r.link;
-      const where = [].concat(r.locationRestrictions || []).map((x) => (typeof x === "string" ? x : x.name || "")).filter(Boolean);
-      const t = clean(r.title);
+    const j = await req(u, UA, "himalayas");
+    for (const r of (j && (j.jobs || j.data)) || []) {
+      const url = r.applicationLink || r.url || r.link, t = clean(r.title);
       if (!url || !t) continue;
-      if (SCAM.test(`${t} ${r.excerpt || ""}`)) { drop("remote_scam"); continue; }
-      if (SENIOR.test(t)) { drop("remote_senior"); continue; }
-      if (/18\+|adult|onlyfans|fan chat|creator subscription|webcam|cam model|poker|casino|betting|gambl|crypto|forex|trading signals/i.test(`${t} ${r.excerpt || ""}`)) { drop("remote_blocked"); continue; }
-      out.set(url, { id: "hm" + String(r.guid || url).slice(-24), t, co: clean(r.companyName), where: where.length ? where : ["Worldwide"],
-        pay: r.minSalary ? `${r.currency || "USD"} ${r.minSalary}${r.maxSalary ? "–" + r.maxSalary : ""}` : "", posted: r.pubDate ? new Date(r.pubDate * (r.pubDate < 1e12 ? 1000 : 1)).toISOString() : null,
-        url, logo: /^https:\/\//.test(r.companyLogo || "") ? r.companyLogo : undefined, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), cats: [].concat(r.categories || []).slice(0, 3), src: "Himalayas", fit: REMOTE_OK.test(t) });
+      const where = [].concat(r.locationRestrictions || []).map((x) => (typeof x === "string" ? x : x.name || "")).filter(Boolean);
+      out.push({ id: "hm" + String(r.guid || url).slice(-24), t, co: clean(r.companyName), where: where.length ? where : ["Worldwide"],
+        payText: r.minSalary ? `${r.currency || "USD"} ${r.minSalary}${r.maxSalary ? "–" + r.maxSalary : ""}` : "", posted: r.pubDate ? new Date(r.pubDate * (r.pubDate < 1e12 ? 1000 : 1)).toISOString() : null,
+        url, logo: /^https:\/\//.test(r.companyLogo || "") ? r.companyLogo : undefined, snip: clean(r.excerpt || r.description || "").slice(0, 300), kind: clean(r.employmentType || ""), src: "Himalayas" });
     }
   }
-  return [...out.values()];
+  return out;
+}
+async function jobicy() {
+  const urls = ["industry=supporting", "tag=assistant", "tag=data%20entry", "tag=transcription", "tag=customer%20service", "geo=emea"].map((q) => `https://jobicy.com/api/v2/remote-jobs?count=50&${q}`);
+  const out = [];
+  for (const u of urls) {
+    const j = await req(u, UA, "jobicy");
+    for (const r of (j && j.jobs) || []) {
+      if (!r.url || !r.jobTitle) continue;
+      if (/senior|director|lead|manager/i.test(String(r.jobLevel || ""))) { drop("remote_senior"); continue; }
+      const sal = r.annualSalaryMin ? `${r.salaryCurrency || "USD"} ${Math.round(r.annualSalaryMin / 12)}${r.annualSalaryMax ? "–" + Math.round(r.annualSalaryMax / 12) : ""} a month` : "";
+      out.push({ id: "jc" + String(r.id || r.url).slice(-20), t: clean(r.jobTitle), co: clean(r.companyName), where: [String(r.jobGeo || "Anywhere")], payText: sal,
+        posted: r.pubDate ? new Date(r.pubDate).toISOString() : null, url: r.url, logo: /^https:\/\//.test(r.companyLogo || "") ? r.companyLogo : undefined,
+        snip: clean(r.jobExcerpt || "").slice(0, 300), kind: [].concat(r.jobType || []).join(", "), src: "Jobicy" });
+    }
+  }
+  return out;
+}
+async function remotive() {
+  // Remotive asks for few calls a day and a credit link; one call per category.
+  const out = [];
+  for (const c of ["customer-support", "all-others"]) {
+    const j = await req(`https://remotive.com/api/remote-jobs?category=${c}&limit=60`, UA, "remotive");
+    for (const r of (j && j.jobs) || []) {
+      if (!r.url || !r.title) continue;
+      out.push({ id: "rv" + r.id, t: clean(r.title), co: clean(r.company_name), where: [String(r.candidate_required_location || "Worldwide")], payText: clean(r.salary || ""),
+        posted: r.publication_date ? new Date(r.publication_date + (/[zZ+]/.test(r.publication_date) ? "" : "Z")).toISOString() : null, url: r.url,
+        logo: /^https:\/\//.test(r.company_logo || "") ? r.company_logo : undefined, snip: clean(String(r.description || "").replace(/<[^>]+>/g, " ")).slice(0, 300), kind: clean(r.job_type || ""), src: "Remotive" });
+    }
+  }
+  return out;
+}
+async function online() {
+  const all = [...(await himalayas()), ...(await jobicy()), ...(await remotive())];
+  const seen = new Set(), keep = [];
+  for (const r of all) {
+    const k = (r.t + "|" + r.co).toLowerCase();
+    if (seen.has(k)) { drop("remote_dupe"); continue; }
+    seen.add(k);
+    if (Date.now() - new Date(r.posted || 0).getTime() > 30 * 864e5) { drop("remote_old"); continue; }
+    if (remoteKeep(r)) { r.type = "online"; r.loc = r.cc[0] === "*" ? "Remote · anywhere" : "Remote · " + r.where.join(", ").slice(0, 40); keep.push(r); }
+  }
+  keep.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
+  DIAG.online = { fetched: all.length, kept: keep.length, bySrc: keep.reduce((o, r) => ((o[r.src] = (o[r.src] || 0) + 1), o), {}), byCc: keep.reduce((o, r) => (r.cc.forEach((c) => (o[c] = (o[c] || 0) + 1)), o), {}) };
+  return keep.slice(0, 80);
 }
 
 const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : { countries: {} };
-const feed = { updated: new Date().toISOString(), note: "Jobs from Adzuna, Jooble and JSearch. Apply links open the original ad. Logos via the job API or Brandfetch; no logo means show initials.", countries: {} };
+const feed = { updated: new Date().toISOString(), note: "Local jobs from Adzuna, Jooble and JSearch; online jobs (remote[]) from Himalayas, Jobicy and Remotive. Apply links open the original ad. Logos via the job API or Brandfetch.", countries: {} };
 for (const [cc, C] of Object.entries(COUNTRIES)) {
   const raw = [...(await adzuna(cc, C)), ...(await jooble(cc, C)), ...(await jsearch(cc, C))];
   const seen = new Set(), list = [];
@@ -221,7 +286,8 @@ for (const [cc, C] of Object.entries(COUNTRIES)) {
   const old = (prev.countries[cc] || []).map((j) => (j.logo ? j : (logoFor(j), j))).filter((j) => inCountry(j, cc) && Date.now() - new Date(j.posted || 0).getTime() < MAX_AGE_D * 864e5 && !seen.has((j.t + "|" + j.co).toLowerCase()));
   feed.countries[cc] = (C.jsearch ? list.concat(old) : list.concat(raw.length ? [] : old)).sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0)).slice(0, PER_COUNTRY);
 }
+// Online jobs ride in the same file, so the app needs one download. A failed run keeps yesterday's list.
+{ const on = await online(); feed.remote = on.length ? on : (prev.remote || []).filter((r) => Date.now() - new Date(r.posted || 0).getTime() < 30 * 864e5); }
 writeFileSync(OUT, JSON.stringify(feed));
-{ const rj = await himalayas(); DIAG.remote = { total: rj.length, fit: rj.filter((x) => x.fit).length, worldwide: rj.filter((x) => x.where.includes("Worldwide")).length };
-  writeFileSync("remote-jobs.json", JSON.stringify({ updated: new Date().toISOString(), note: "Entry-level remote jobs from Himalayas, for review. Not read by the app yet.", jobs: rj })); }
+writeFileSync("remote-jobs.json", JSON.stringify({ updated: feed.updated, note: "Copy of feed.remote in local-jobs.json, for review.", jobs: feed.remote }));
 console.log(JSON.stringify({ counts: Object.fromEntries(Object.entries(feed.countries).map(([k, v]) => [k, v.length])), ...DIAG }, null, 1));
