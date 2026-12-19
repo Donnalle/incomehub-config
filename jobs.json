@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 28
+    "got": 27
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 14
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 26
+    "got": 27
    },
    {
     "svc": "cv",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "too big": 23,
-   "kept": 73,
-   "off-topic": 810,
-   "excluded": 168,
-   "not english": 6,
-   "old": 1
+   "kept": 75,
+   "excluded": 163,
+   "off-topic": 825,
+   "too big": 26,
+   "not english": 5,
+   "old": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 25,
+   "ok": 23,
    "fail": 0,
    "lastError": null,
-   "dropped": 21
+   "dropped": 20
   }
  },
- "updated": "2026-12-18T21:57:14.782Z",
+ "updated": "2026-12-19T05:07:48.018Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,11 +236,45 @@
  },
  "counts": {
   "wf": 20,
-  "cv": 4,
-  "ig": 11
+  "cv": 5,
+  "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40874335",
+    "title": "General Health Information Static Post And Brochure",
+    "brief": "I need a clear, engaging healthcare brochure that gives the general public useful general health information. The design and content should be easy to understand, visually approachable, and suitable for sharing with a broad audience. Please deliver a polished, print-ready brochure layout with well-organized content and readable typography.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 43,
+    "posted": "2026-12-19T04:00:38.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a clear, visually approachable, print-ready general health info brochure for broad public sharing.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a vague request into clear content",
+    "pitch": "I can build a clear, print-ready health brochure with short sections, plain language, and readable typography that anyone can follow. I'll send you a draft layout with organized content for your review. Would you like it in A4 or A5 format?",
+    "practice": {
+     "q": "What does the client really need from this brochure?",
+     "options": [
+      "Dense medical details for doctors",
+      "Clear, simple health info anyone can read",
+      "A hiring ad for health workers"
+     ],
+     "right": 1,
+     "why": "Public health brochures succeed when a stranger can grasp the key message in seconds. Focus on plain language, short sections, and readable type, not clinical detail.",
+     "need": "I'll design a clear, print-ready health brochure with easy-to-read content and approachable visuals.",
+     "keys": [
+      "general health",
+      "print-ready",
+      "easy to understand"
+     ]
+    }
+   },
    {
     "id": "40873905",
     "title": "Ongoing Shop Design Support",
@@ -248,16 +282,12 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 36,
+    "bids": 42,
     "posted": "2026-12-18T17:30:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
     "beginner": false,
-    "ai": true,
     "summary": "Shop owner wants a permanent designer for flyers, posters, and banners, adapted for print and online, with finished and editable files.",
-    "lesson": "wf4",
-    "skill": "Briefing the client on formats and deliverables",
-    "pitch": "I'd love to help with your shop's flyers, posters, and banners. I'll make each design sized for both print and online, and send you finished files plus editable versions so future changes are easy. Would you like to start with a flyer for your next promotion?",
     "practice": {
      "q": "Beyond pretty visuals, what does this client most need from every design so it works for both print and online?",
      "options": [
@@ -273,7 +303,11 @@
       "online",
       "editable"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client on formats and deliverables",
+    "pitch": "I'd love to help with your shop's flyers, posters, and banners. I'll make each design sized for both print and online, and send you finished files plus editable versions so future changes are easy. Would you like to start with a flyer for your next promotion?",
+    "ai": true
    },
    {
     "id": "40873625",
@@ -287,11 +321,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a professional, print-ready poster plus editable source file, clear and visually engaging, reviewable before final delivery.",
-    "lesson": "wf4",
-    "skill": "Briefing the client before designing",
-    "pitch": "Hi, I can design your poster as a print-ready file plus an editable source file, so you can review and approve it before final delivery. First, could you tell me the poster size, where it will be displayed, and the main message you want people to remember?",
     "practice": {
      "q": "Before designing, what should you confirm with the client first?",
      "options": [
@@ -307,7 +337,11 @@
       "editable",
       "approved"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client before designing",
+    "pitch": "Hi, I can design your poster as a print-ready file plus an editable source file, so you can review and approve it before final delivery. First, could you tell me the poster size, where it will be displayed, and the main message you want people to remember?",
+    "ai": true
    },
    {
     "id": "40873611",
@@ -316,16 +350,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 50,
+    "bids": 54,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a modern logo and banner for a mandap decoration and sound system business, with Marathi and English text, usable on social media, WhatsApp and print.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into a clear visual focus",
-    "pitch": "Hi, I can design a modern logo and banner for Shivneri Mandap Decoration & Sound System. I'll lead with the mandap decoration as the main visual, balance in the sound-system elements, and set both Marathi and English text so it stays clear on WhatsApp and print.",
     "practice": {
      "q": "Which element should be the visual focus of the logo and banner, given the brief?",
      "options": [
@@ -341,7 +371,11 @@
       "marathi english",
       "print digital"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into a clear visual focus",
+    "pitch": "Hi, I can design a modern logo and banner for Shivneri Mandap Decoration & Sound System. I'll lead with the mandap decoration as the main visual, balance in the sound-system elements, and set both Marathi and English text so it stays clear on WhatsApp and print.",
+    "ai": true
    },
    {
     "id": "40872182",
@@ -486,7 +520,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 40,
+    "bids": 41,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -758,7 +792,7 @@
     "min": 11,
     "max": 43,
     "cur": "USD",
-    "bids": 35,
+    "bids": 36,
     "posted": "2026-12-15T15:10:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation",
@@ -792,7 +826,7 @@
     "min": 11,
     "max": 43,
     "cur": "USD",
-    "bids": 30,
+    "bids": 31,
     "posted": "2026-12-15T15:10:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
@@ -886,43 +920,43 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can design a clean, modern restaurant flyer where your percentage-off discount is the first thing people see. I'll deliver a social-media-ready version plus editable source files so you can reuse it. Would you like to see a sample layout first?",
     "ai": true
-   },
-   {
-    "id": "40865891",
-    "title": "Thumbnail design",
-    "brief": "I need a professionally designed printed flyer or poster for an event. The design should clearly feature the event date, time, location, and ticket details in an engaging, easy-to-read layout. Please provide a print-ready final file with suitable resolution and formatting for professional printing.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 76,
-    "posted": "2026-12-14T11:28:27.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Thumbnail-design",
-    "beginner": false,
-    "summary": "Client needs a print-ready event flyer/poster with date, time, location and ticket details in an engaging, easy-to-read layout.",
-    "practice": {
-     "q": "Which detail must the reader grasp first, so the layout leads with it?",
-     "options": [
-      "The event name and artwork",
-      "Date, time and location",
-      "The ticket price only"
-     ],
-     "right": 1,
-     "why": "Clients hiring for flyers want the practical details (when, where, how to get in) readable at a glance. Lead with the info people act on, then let the design support it.",
-     "need": "I'll deliver a print-ready flyer with date, time, venue and ticket details placed for quick reading.",
-     "keys": [
-      "date",
-      "ticket",
-      "print-ready"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design your event flyer with the date, time, location and ticket details clearly placed at the top so readers get them in seconds. I'll deliver a print-ready file at 300 DPI with bleed and CMYK colours. Would you like to share the event details and your logo?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40874291",
+    "title": "Creating resume",
+    "brief": "Looking for a clean, modern, and ATS-friendly resume that helps you stand out to recruiters? I can help you create or redesign your resume so it looks sharp, organized, and ready to apply. With a Master's degree in Computer Science and 7 years of experience in teaching, administration, and professional documentation, I know how to structure information clearly and highlight your strongest skills. What I Offer: • New resume creation from scratch • Redesigning and formatting existing resumes/CVs • Clean, modern layouts that are easy to read • Proofreading for grammar, spelling, and alignment • Final delivery in editable Word (.docx) and PDF formats Why Work With Me? • Fast turnaround and clear",
+    "min": 6,
+    "max": 9,
+    "cur": "USD",
+    "bids": 5,
+    "posted": "2026-12-19T02:29:17.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/word/Creating-resume",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a clean, modern, ATS-friendly resume created or redesigned, delivered as editable Word and PDF.",
+    "lesson": "cv3",
+    "skill": "Structuring a resume that scans well for recruiters",
+    "pitch": "Hi, I read that you need a clean, modern, ATS-friendly resume that stands out to recruiters. I'll restructure your experience and skills into an easy-to-scan layout, then proofread it and deliver it in editable Word and PDF. Would you like me to start with your current resume?",
+    "practice": {
+     "q": "What does the client most need from this job, and what is the one thing that would make a recruiter notice the resume?",
+     "options": [
+      "A fancy design with heavy graphics and colors",
+      "A clear, ATS-friendly layout that highlights key skills",
+      "Rewriting the candidate's career history from scratch"
+     ],
+     "right": 1,
+     "why": "The brief stresses clean, modern, and ATS-friendly. Recruiters' software scans for keywords in a simple structure, so layout clarity and skill highlights matter more than decoration. Keep the design simple and the skills easy to find.",
+     "need": "I'll redesign your resume into a clean, ATS-friendly layout with your key skills easy to spot.",
+     "keys": [
+      "ats-friendly",
+      "clean",
+      "modern"
+     ]
+    }
+   },
    {
     "id": "40872364",
     "title": "Professional Resume for Office Jobs",
@@ -930,7 +964,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 38,
+    "bids": 40,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1062,22 +1096,52 @@
   ],
   "ig": [
    {
+    "id": "40874200",
+    "title": "Desain Postingan Acara Menarik",
+    "brief": "Saya membutuhkan desain postingan media sosial untuk membagikan pengumuman atau acara. Desain akan digunakan untuk Instagram dan Facebook, dengan tampilan yang menarik, jelas, dan sesuai untuk audiens di kedua platform. Hasil akhir yang saya perlukan adalah file desain siap unggah serta file sumber yang dapat diedit.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 40,
+    "posted": "2026-12-18T23:45:47.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants social media post designs for event announcements, sized and styled for Instagram and Facebook, delivered as ready-to-upload files plus editable source files.",
+    "lesson": "ig5",
+    "skill": "Designing posts that read clearly on every platform",
+    "pitch": "Hi, I'd love to design your event announcement posts for Instagram and Facebook. I'll make each one clear and eye-catching, with the key date and details placed so they display well on both platforms. You'll get ready-to-upload files plus editable source files.",
+    "practice": {
+     "q": "The client wants one design for both Instagram and Facebook. What is the most important thing to get right so the post works on both platforms?",
+     "options": [
+      "Use the same size and crop on both",
+      "Keep key text clear and inside a safe central area",
+      "Add as many details and colors as possible"
+     ],
+     "right": 1,
+     "why": "Instagram and Facebook crop and display posts differently, so the event name, date, and key info must sit in a central safe zone. Designing for that makes the post look sharp on both.",
+     "need": "I'll design eye-catching event posts for Instagram and Facebook, with ready-to-upload files and editable source files.",
+     "keys": [
+      "instagram",
+      "facebook",
+      "editable"
+     ]
+    }
+   },
+   {
     "id": "40873759",
     "title": "Facebook and Instagram Marketing",
     "brief": "I need support with social media marketing focused on Facebook and Instagram. The work should help strengthen my brand’s presence through effective content, campaign planning, audience engagement, and performance-focused management. Please outline your approach, the types of content and campaigns you would recommend, and how you will track and report results.",
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 37,
+    "bids": 41,
     "posted": "2026-12-18T15:27:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants Facebook and Instagram marketing: content, campaign planning, audience engagement, and tracked results.",
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal; results are",
-    "pitch": "Hi, I'd love to help your brand grow on Facebook and Instagram. I'll plan a simple content calendar, run one focused campaign, reply to comments, and share a short monthly report on what's working. Would you like me to send a sample plan for your page?",
     "practice": {
      "q": "What does the client REALLY need from this job?",
      "options": [
@@ -1093,7 +1157,11 @@
       "instagram",
       "campaign"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal; results are",
+    "pitch": "Hi, I'd love to help your brand grow on Facebook and Instagram. I'll plan a simple content calendar, run one focused campaign, reply to comments, and share a short monthly report on what's working. Would you like me to send a sample plan for your page?",
+    "ai": true
    },
    {
     "id": "40873405",
@@ -1102,7 +1170,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-18T10:44:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/web-development/Need-Graphic-Designer-Create-Instagram",
@@ -1136,7 +1204,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 55,
+    "bids": 58,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
