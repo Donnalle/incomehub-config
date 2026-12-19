@@ -47,7 +47,7 @@ const TYPES = [
 const SCAM = /\b(registration fee|application fee|pay (a|the|for) |deposit|training fee|uniform fee|send money|whats\s?app me|telegram|crypto|bitcoin|forex|investment|betting|casino|mlm|network marketing|commission only|work from home and earn|earn \$?\d+ (daily|per day))\b/i;
 const SENIOR = /\b(senior|manager|head of|director|lead|supervisor|professional nurse|doctor|pharmacist|lecturer|5\+ years|\d{2,}\s*years)\b/i;
 // Engineer/developer/accountant roles are only kept when they are learnerships or internships.
-const SKILLED = /\b(IT|cyber|governance|compliance|engineer|developer|specialist|accountant)\b/i;
+const SKILLED = /\b(cyber|governance|compliance|engineer|developer|specialist|accountant)\b/i;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const clean = (s) => String(s || "").replace(/<[^>]+>/g, " ").replace(/&nbsp;|&amp;|&#\d+;/g, " ").replace(/\s+/g, " ").trim();
@@ -74,7 +74,7 @@ function keep(j, cc) {
   if (!j.t || !j.url || !/^https:\/\//.test(j.url)) return drop("bad"), false;
   if (SCAM.test(text)) return drop("scam"), false;
   if (SENIOR.test(j.t)) return drop("senior"), false;
-  if (SKILLED.test(j.t) && typeOf(j.t) !== "learnership") return drop("skilled"), false;
+  if ((SKILLED.test(j.t) || /\bIT\b/.test(j.t)) && typeOf(j.t) !== "learnership") return drop("skilled"), false;
   if (j.posted && Date.now() - new Date(j.posted).getTime() > MAX_AGE_D * 864e5) return drop("old"), false;
   j.type = typeOf(j.t) || j.hint || typeOf(j.snip); delete j.hint;
   if (!j.type) return drop("no_type"), false;
