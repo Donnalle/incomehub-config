@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 30
+    "got": 29
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 14
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 29
+    "got": 27
    },
    {
     "svc": "cv",
@@ -172,14 +172,14 @@
    ]
   },
   "reasons": {
-   "off-topic": 811,
-   "excluded": 150,
    "kept": 66,
-   "not english": 12,
-   "too big": 27,
-   "old": 3,
+   "off-topic": 803,
+   "excluded": 159,
+   "not english": 10,
+   "too big": 25,
    "scam": 10,
-   "expert": 4
+   "expert": 4,
+   "old": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 19,
+   "ok": 17,
    "fail": 0,
    "lastError": null,
    "dropped": 16
   }
  },
- "updated": "2026-12-20T17:19:16.320Z",
+ "updated": "2026-12-20T21:34:30.752Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +237,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 21,
+  "wf": 22,
   "cv": 4,
-  "ig": 14
+  "ig": 13
  },
  "services": {
   "wf": [
+   {
+    "id": "40876642",
+    "title": "Luxury Hijab Promotional Poster Design",
+    "brief": "# CLARA FASHION – Promotional Poster Design I am looking for a creative designer to create an attractive and professional promotional poster for my hijab business, **Clara Fashion**. **Business Details:** - Business Name: CLARA FASHION - Products: Shawls and Bawal Hijabs - Product Variety: Available in multiple beautiful colours. - Social Media: Instagram / TikTok – @clarafashion **Design Requirements:** - Elegant, modern, feminine and luxurious theme. - Colour palette: Black, beige and soft grey. - Include the Clara Fashion logo. - Showcase beautiful shawls and bawal hijabs in different colours. - Include the social media username @clarafashion. - Use attractive typography and a clean, prof",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 92,
+    "posted": "2026-12-20T18:23:35.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants an elegant black, beige and grey promo poster for hijab brand Clara Fashion, with logo, product shots and @clarafashion.",
+    "lesson": "wf4",
+    "skill": "Matching the design tone to the client's brand",
+    "pitch": "Hi, I'd love to design your Clara Fashion poster. I'll create an elegant black, beige and grey layout that shows off your shawls and bawal hijabs in their colours, with your logo and @clarafashion clearly placed. Would you like to see a quick concept before I start the final version?",
+    "practice": {
+     "q": "What does the client most need from this poster?",
+     "options": [
+      "A cheap, bright sale flyer full of discount text",
+      "An elegant, luxurious poster showcasing products and the brand handle",
+      "A video ad script for TikTok"
+     ],
+     "right": 1,
+     "why": "The brief stresses luxury, a restrained palette and showing the shawls and bawal hijabs, plus the handle. Cheap sale styling would clash with the premium brand. Lead with what the brand is selling, then the handle.",
+     "need": "I'll design a luxury poster for Clara Fashion in black, beige and grey, with your logo and @clarafashion.",
+     "keys": [
+      "luxurious",
+      "black beige grey",
+      "@clarafashion"
+     ]
+    }
+   },
    {
     "id": "40876174",
     "title": "Professional Graphic Design & Social Media Branding Services",
@@ -250,7 +284,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 38,
+    "bids": 40,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -284,7 +318,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 55,
+    "bids": 61,
     "posted": "2026-12-20T09:18:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
@@ -318,16 +352,12 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 32,
+    "bids": 33,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants premium, polished Reels and posters for cultural arts brand awareness, focused on music, dance and live performances.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a vague brief into a clear deliverable",
-    "pitch": "Hi, I saw you need premium Reels and posters that capture the energy of live music and dance. I can create polished, social-ready designs in one consistent brand style that feels true to your artists. Would you like to see a quick sample concept first?",
     "practice": {
      "q": "What does the client REALLY need from this job?",
      "options": [
@@ -343,7 +373,11 @@
       "live performances",
       "brand style"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a vague brief into a clear deliverable",
+    "pitch": "Hi, I saw you need premium Reels and posters that capture the energy of live music and dance. I can create polished, social-ready designs in one consistent brand style that feels true to your artists. Would you like to see a quick sample concept first?",
+    "ai": true
    },
    {
     "id": "40875791",
@@ -352,16 +386,12 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 61,
+    "bids": 63,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants two matching, polished Instagram awareness posters for a brand or event, delivered as ready-to-post high-res files.",
-    "lesson": "wf5",
-    "skill": "Making two designs read as one campaign",
-    "pitch": "Hi, I can design both Instagram posters so they share the same colours, fonts and layout, so they look like one campaign in the feed. I'll send you the final high-resolution files sized for Instagram, ready to post. Could you tell me the brand colours and the event or brand name you want featured?",
     "practice": {
      "q": "What does the client really need: the two posts to look like one matching set on Instagram, or just two separate pretty designs?",
      "options": [
@@ -377,7 +407,11 @@
       "visual",
       "instagram"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making two designs read as one campaign",
+    "pitch": "Hi, I can design both Instagram posters so they share the same colours, fonts and layout, so they look like one campaign in the feed. I'll send you the final high-resolution files sized for Instagram, ready to post. Could you tell me the brand colours and the event or brand name you want featured?",
+    "ai": true
    },
    {
     "id": "40874335",
@@ -386,7 +420,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 86,
+    "bids": 90,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -522,7 +556,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 133,
+    "bids": 134,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -624,7 +658,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 103,
+    "bids": 104,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -658,7 +692,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
+    "bids": 47,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -794,7 +828,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -862,7 +896,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 78,
+    "bids": 79,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
@@ -935,11 +969,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a professional, shareable PDF catalog of their doors with photos, sizes, colors and technical details.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming exact deliverables before you design",
-    "pitch": "Hi, I'd be glad to help with your door catalog. I'll lay out your photos, sizes, colors and technical details into a clean, easy-to-read PDF you can share online. Could you send the content and tell me the preferred page size and brand colors?",
     "practice": {
      "q": "What does the client actually need delivered?",
      "options": [
@@ -955,7 +985,11 @@
       "photos",
       "technical details"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: confirming exact deliverables before you design",
+    "pitch": "Hi, I'd be glad to help with your door catalog. I'll lay out your photos, sizes, colors and technical details into a clean, easy-to-read PDF you can share online. Could you send the content and tell me the preferred page size and brand colors?",
+    "ai": true
    }
   ],
   "cv": [
@@ -1444,7 +1478,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 84,
+    "bids": 85,
     "posted": "2026-12-15T05:48:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
@@ -1537,40 +1571,6 @@
     "lesson": "ig2",
     "skill": "Consistent brand visuals that sell",
     "pitch": "Hi, I'd love to help build your brand awareness. I'll design a set of Canva posts with consistent colours, fonts and layouts that show your products clearly and fit your identity. Would you like to share your brand colours and a few product photos?",
-    "ai": true
-   },
-   {
-    "id": "40866027",
-    "title": "UK Social Media Outreach Expert",
-    "brief": "looking for expert markekerter that can do out reach engagemen t on socials andbuild communities and reeach otu to influencers and stores. in uk price for this task 50 usd a month not daily!",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 37,
-    "posted": "2026-12-14T13:20:01.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/community-management/Social-Media-Outreach-Expert",
-    "beginner": true,
-    "summary": "UK client wants outreach and community engagement on socials, plus reaching influencers and stores, for $50/month.",
-    "practice": {
-     "q": "What does this client REALLY need from you each month?",
-     "options": [
-      "Daily posts about their products",
-      "Ongoing community building and influencer/store outreach",
-      "Running paid ad campaigns"
-     ],
-     "right": 1,
-     "why": "The brief is about steady, monthly engagement: growing a community and making contact with influencers and stores. Daily posting and paid ads are outside what it asks for. Read the monthly rhythm first, then plan the work around it.",
-     "need": "I'll grow your community and reach out to influencers and stores each month.",
-     "keys": [
-      "outreach",
-      "engagement",
-      "influencers"
-     ]
-    },
-    "lesson": "ig3",
-    "skill": "Matching the work to the monthly rhythm the client wants",
-    "pitch": "Hi, I'd love to help with your social outreach. Each month I'll engage your followers, grow your community, and send personalised messages to influencers and stores that fit your brand. Would a short monthly plan work for you?",
     "ai": true
    }
   ]
