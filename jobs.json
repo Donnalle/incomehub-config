@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 29
+    "got": 27
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 29
+    "got": 30
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 12
+    "got": 14
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 31
+    "got": 29
    },
    {
     "svc": "ig",
@@ -172,13 +172,14 @@
    ]
   },
   "reasons": {
-   "off-topic": 840,
-   "excluded": 158,
-   "kept": 64,
-   "not english": 4,
-   "too big": 20,
+   "off-topic": 848,
+   "excluded": 144,
+   "kept": 65,
+   "not english": 3,
+   "too big": 26,
+   "scam": 10,
    "expert": 5,
-   "old": 2
+   "old": 3
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -226,7 +227,7 @@
    "dropped": 16
   }
  },
- "updated": "2026-12-19T21:15:02.063Z",
+ "updated": "2026-12-20T04:56:22.427Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -249,7 +250,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 58,
+    "bids": 61,
     "posted": "2026-12-19T10:20:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Product-Brochure-Design-40874778",
@@ -283,7 +284,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 61,
+    "bids": 66,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -317,7 +318,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 45,
+    "bids": 47,
     "posted": "2026-12-18T17:30:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
@@ -351,7 +352,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 77,
+    "bids": 78,
     "posted": "2026-12-18T13:31:57.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
@@ -385,7 +386,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 58,
+    "bids": 59,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -419,7 +420,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 131,
+    "bids": 132,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -623,7 +624,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 83,
+    "bids": 84,
     "posted": "2026-12-16T23:26:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist",
@@ -691,7 +692,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 47,
+    "bids": 48,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -895,7 +896,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 98,
+    "bids": 99,
     "posted": "2026-12-15T13:13:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Event-Flyer-Poster-Design",
@@ -931,7 +932,7 @@
     "min": 6,
     "max": 9,
     "cur": "USD",
-    "bids": 10,
+    "bids": 11,
     "posted": "2026-12-19T02:29:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/word/Creating-resume",
@@ -965,7 +966,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 42,
+    "bids": 44,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1033,7 +1034,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 33,
+    "bids": 34,
     "posted": "2026-12-16T23:00:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
@@ -1063,13 +1064,47 @@
   ],
   "ig": [
    {
+    "id": "40874962",
+    "title": "Social Media Design Project",
+    "brief": "Mujhe Instagram, Facebook ya WhatsApp ke liye creative design chahiye. Design visually appealing, brand-friendly aur social media par use ke liye properly sized hona chahiye. Final files editable format ke saath share karein, taake future mein zarurat par changes kiye ja saken.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 56,
+    "posted": "2026-12-19T13:19:26.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Design-Project",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants visually appealing, brand-friendly social media designs for Instagram, Facebook or WhatsApp, properly sized, with editable source files.",
+    "lesson": "ig5",
+    "skill": "Designing posts that fit each platform and stay editable",
+    "pitch": "Hi, I'd love to help with your social media designs. I'll create brand-friendly visuals sized correctly for Instagram, Facebook and WhatsApp, and send you editable source files so you can update them anytime. Would you like to share your brand colours and logo to start?",
+    "practice": {
+     "q": "What does the client really need beyond pretty graphics, so the designs work on each platform and can be changed later?",
+     "options": [
+      "Only the most artistic designs possible",
+      "Platform-sized designs plus editable source files",
+      "One design sent as a single flat image"
+     ],
+     "right": 1,
+     "why": "Good work here means three things together: visuals that fit the brand, exact sizes for each platform, and editable files so the client can update them later. Beauty alone misses the brief. Check the sizes and the file format before you deliver.",
+     "need": "I'll deliver brand-friendly designs sized for Instagram, Facebook and WhatsApp, with editable source files.",
+     "keys": [
+      "instagram",
+      "editable",
+      "brand-friendly"
+     ]
+    }
+   },
+   {
     "id": "40874459",
     "title": "Promotional Social Media Content -- 2",
     "brief": "I need engaging social media posts created to promote my products or services. The content should be clear, visually appealing where relevant, and written to encourage audience interest and action. Please provide polished, platform-ready post copy that aligns with my brand and supports promotional campaigns.",
     "min": 10,
     "max": 10,
     "cur": "USD",
-    "bids": 40,
+    "bids": 41,
     "posted": "2026-12-19T05:53:53.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
@@ -1103,7 +1138,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 46,
+    "bids": 45,
     "posted": "2026-12-18T23:45:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
@@ -1137,7 +1172,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 48,
+    "bids": 50,
     "posted": "2026-12-18T15:27:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
@@ -1375,7 +1410,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 61,
+    "bids": 62,
     "posted": "2026-12-15T05:59:43.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence",
@@ -1409,7 +1444,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 82,
+    "bids": 83,
     "posted": "2026-12-15T05:48:37.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
@@ -1477,7 +1512,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 91,
+    "bids": 93,
     "posted": "2026-12-14T14:39:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
@@ -1537,40 +1572,6 @@
     "skill": "Matching the work to the monthly rhythm the client wants",
     "pitch": "Hi, I'd love to help with your social outreach. Each month I'll engage your followers, grow your community, and send personalised messages to influencers and stores that fit your brand. Would a short monthly plan work for you?",
     "ai": true
-   },
-   {
-    "id": "40865300",
-    "title": "Remove Copyright Infringing Posts",
-    "brief": "I need help deleting copyright infringing posts on Facebook or Instagram. These posts use my photos or videos, which I created myself. Requirements: - Experience with copyright infringement removal - Familiarity with Facebook and Instagram reporting processes - Ability to act quickly and efficiently Ideal Skills: - Knowledge of copyright law - Strong communication skills - Detail-oriented",
-    "min": 26,
-    "max": 319,
-    "cur": "USD",
-    "bids": 35,
-    "posted": "2026-12-14T04:03:08.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/copyright/Remove-Copyright-Infringing-Posts",
-    "beginner": false,
-    "ai": true,
-    "summary": "Client wants someone to report and remove Facebook/Instagram posts that reuse their own photos and videos without permission.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "I can help you get your reused photos and videos taken down from Instagram and Facebook. I'll find each infringing post, file the copyright report through the platform's process, and track it until it's removed. Would you like to send me the links to start?",
-    "practice": {
-     "q": "What does the client REALLY need from a freelancer on this job?",
-     "options": [
-      "Create new photos and videos for them",
-      "Get their copyrighted posts taken down",
-      "Run their Instagram ads and grow followers"
-     ],
-     "right": 1,
-     "why": "Read the brief closely: they already made the content. The job is reporting copyright infringement and getting each copy removed through the platforms' own processes, not making or promoting anything.",
-     "need": "I'll file copyright reports to get your reused photos and videos removed from Instagram and Facebook quickly.",
-     "keys": [
-      "copyright",
-      "photos",
-      "removed"
-     ]
-    }
    }
   ]
  }
