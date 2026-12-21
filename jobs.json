@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 25
+    "got": 28
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 29
+    "got": 27
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 16
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 28
+    "got": 29
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 28
+    "got": 27
    },
    {
     "svc": "ig",
@@ -172,14 +172,14 @@
    ]
   },
   "reasons": {
-   "excluded": 153,
-   "kept": 66,
-   "off-topic": 809,
-   "not english": 9,
-   "too big": 22,
+   "off-topic": 800,
+   "kept": 68,
+   "excluded": 163,
+   "not english": 5,
+   "too big": 18,
+   "old": 4,
    "scam": 13,
-   "expert": 4,
-   "old": 1
+   "expert": 3
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 19,
+   "ok": 23,
    "fail": 0,
    "lastError": null,
-   "dropped": 18
+   "dropped": 20
   }
  },
- "updated": "2026-12-21T05:36:17.254Z",
+ "updated": "2026-12-21T15:12:56.955Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +237,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 22,
-  "cv": 4,
-  "ig": 11
+  "wf": 21,
+  "cv": 5,
+  "ig": 10
  },
  "services": {
   "wf": [
+   {
+    "id": "40877798",
+    "title": "Elegant Director Birthday Graphic",
+    "brief": "I need a professional birthday social media graphic for our director, designed for an Instagram or Facebook post. The style should be elegant and professional, with a polished layout that communicates warm birthday wishes while remaining aligned with a corporate image. Please provide the final design in a high-resolution, social-media-ready format suitable for posting.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 46,
+    "posted": "2026-12-21T14:08:24.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Elegant-Director-Birthday-Graphic",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants an elegant, corporate-style Instagram/Facebook birthday graphic for their director, ready to post.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and matching the tone",
+    "pitch": "Hi, I can design an elegant, corporate-style birthday post for your director, sized for Instagram and Facebook and ready to publish. I'll keep the layout clean and professional while the wishes feel warm. Would you like to share your brand colours and the director's name?",
+    "practice": {
+     "q": "What does the client REALLY need from this graphic?",
+     "options": [
+      "A flashy, colourful party poster",
+      "A polished, on-brand post that honours the director professionally",
+      "A long printed letter to hand out"
+     ],
+     "right": 1,
+     "why": "The brief asks for elegant and corporate, not loud. The post has to feel warm yet professional, sized for social media, and ready to publish without edits.",
+     "need": "I'll create an elegant, brand-aligned birthday post sized for Instagram and Facebook, ready to publish.",
+     "keys": [
+      "elegant",
+      "corporate",
+      "social media"
+     ]
+    }
+   },
    {
     "id": "40876642",
     "title": "Luxury Hijab Promotional Poster Design",
@@ -250,7 +284,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 127,
+    "bids": 153,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -284,7 +318,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 44,
+    "bids": 53,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -318,7 +352,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 34,
+    "bids": 39,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -352,7 +386,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 67,
+    "bids": 77,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -386,7 +420,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 100,
+    "bids": 112,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -522,7 +556,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 134,
+    "bids": 136,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -556,7 +590,7 @@
     "min": 30,
     "max": 100,
     "cur": "USD",
-    "bids": 182,
+    "bids": 183,
     "posted": "2026-12-17T18:47:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Modern-Funk-Soul-Band-Branding",
@@ -590,7 +624,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 63,
+    "bids": 64,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -624,7 +658,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 105,
+    "bids": 107,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -658,7 +692,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -758,9 +792,9 @@
     "title": "Long-Term Designer for Austrian Brand",
     "brief": "**Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austrian company specializing in the collection of deposit bottles and cans from private and business customers. We are looking for a creative, professional and reliable graphic designer for long-term cooperation. **Required design services:** - Flyers and brochures - Instagram and Facebook posts - Social media stories - Advertising banners and posters - Promotional vouchers - Marketing campaign designs - Print and digital advertising materials **Design requirements:** - Modern, professional and creative designs - Consistent corporate identity - Primary brand colors: blue, dark blue and white - All ad",
     "min": 32,
-    "max": 267,
+    "max": 268,
     "cur": "USD",
-    "bids": 133,
+    "bids": 132,
     "posted": "2026-12-16T12:21:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
@@ -794,7 +828,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 50,
+    "bids": 52,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -862,7 +896,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 79,
+    "bids": 80,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
@@ -922,77 +956,43 @@
     "skill": "Turning a vague design request into a clear identity brief",
     "pitch": "Hello, I can design a clean, memorable logo that clearly represents your business identity and works on social media, ads and print. I'll deliver high-quality, fully editable files in the formats you need. Would you like to share your business name and any colours or styles you prefer?",
     "ai": true
-   },
-   {
-    "id": "40868160",
-    "title": "Online Door Catalog Creation",
-    "brief": "I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share online. The catalog should include: - Photos - Sizes - Colors - Technical details I will provide all the necessary information, ready to use. Ideal skills and experience: - Graphic design expertise - Experience creating detailed and visually appealing PDF catalogs - Attention to detail and ability to organize information effectively - Proficiency in design software like Adobe InDesign or similar Looking forward to your bids!",
-    "min": 11,
-    "max": 43,
-    "cur": "USD",
-    "bids": 37,
-    "posted": "2026-12-15T15:10:21.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation",
-    "beginner": true,
-    "summary": "Client wants a professional, shareable PDF catalog of their doors with photos, sizes, colors and technical details.",
-    "practice": {
-     "q": "What does the client actually need delivered?",
-     "options": [
-      "A printed poster of one door design",
-      "A shareable PDF catalog with photos, sizes and specs",
-      "A website built from scratch with online sales"
-     ],
-     "right": 1,
-     "why": "Read the brief closely: they want a PDF catalog that can be shared online, and they supply all the content. Your job is layout and organization, not sales or development. Spotting exactly what's in and out of scope is what wins this kind of job.",
-     "need": "I'll design a clean, shareable PDF catalog for your doors with photos, sizes, colors and specs laid out clearly.",
-     "keys": [
-      "pdf catalog",
-      "photos",
-      "technical details"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming exact deliverables before you design",
-    "pitch": "Hi, I'd be glad to help with your door catalog. I'll lay out your photos, sizes, colors and technical details into a clean, easy-to-read PDF you can share online. Could you send the content and tell me the preferred page size and brand colors?",
-    "ai": true
-   },
-   {
-    "id": "40868161",
-    "title": "Online Door Catalog Creation -- 2",
-    "brief": "I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share online. The catalog should include: - Photos - Sizes - Colors - Technical details I will provide all the necessary information, ready to use. Ideal skills and experience: - Graphic design expertise - Experience creating detailed and visually appealing PDF catalogs - Attention to detail and ability to organize information effectively - Proficiency in design software like Adobe InDesign or similar Looking forward to your bids!",
-    "min": 11,
-    "max": 43,
-    "cur": "USD",
-    "bids": 34,
-    "posted": "2026-12-15T15:10:20.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants a professional, shareable PDF catalog of their doors with photos, sizes, colors and technical details, using info they supply.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming exactly what to deliver",
-    "pitch": "Hi, I'd love to build your door catalog as a clean, shareable PDF. I'll arrange your photos, sizes, colors and technical details into easy-to-scan pages with consistent layout. Could you send the content and any brand colors you'd like me to use?",
-    "practice": {
-     "q": "What does the client actually need delivered, based on the brief?",
-     "options": [
-      "A printed flyer with one door on it",
-      "A shareable PDF catalog laid out from supplied content",
-      "A website built from scratch for the doors"
-     ],
-     "right": 1,
-     "why": "The client supplies all content and wants an organized, shareable PDF. Layout and clear structure matter more than fancy design. Read the deliverable carefully before you bid.",
-     "need": "I'll lay out your door catalog as a clean, shareable PDF with photos, sizes and specs.",
-     "keys": [
-      "pdf catalog",
-      "photos",
-      "technical details"
-     ]
-    }
    }
   ],
   "cv": [
+   {
+    "id": "40877815",
+    "title": "Polish My Office Resume",
+    "brief": "I need help creating a polished, professional resume for office or business roles. I plan to use it for several jobs within the same field, so the content should be adaptable while clearly presenting my experience, skills, and value. The main focus is writing or improving the wording throughout the resume. I need clear, effective language that strengthens my professional summary, work experience, and achievements without overstating anything. The final deliverable should be a well-written, ready-to-use resume with a clean, logical structure.",
+    "min": 10,
+    "max": 200,
+    "cur": "USD",
+    "bids": 87,
+    "posted": "2026-12-21T14:22:23.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a polished, adaptable office/business resume that clearly shows experience and skills without overstating.",
+    "lesson": "cv2",
+    "skill": "Matching the resume to the job's real goal",
+    "pitch": "Hi, I read your brief and I can write a clean, adaptable office resume that shows your real experience and skills clearly, without overstating anything. I'll tighten your summary, work experience, and achievements so you can reuse it across roles.",
+    "practice": {
+     "q": "What does the client REALLY need from this resume?",
+     "options": [
+      "A resume they can reuse across similar office roles",
+      "A fancy design with photos and graphics",
+      "A list of every job they have ever had"
+     ],
+     "right": 0,
+     "why": "The brief stresses reusability across several jobs in one field, clear wording, and no overstating. Design and listing everything miss the point. Read the brief for the real goal before you write a word.",
+     "need": "I'll polish your office resume into a clear, reusable version that presents your real experience with confidence.",
+     "keys": [
+      "office",
+      "resume",
+      "adaptable"
+     ]
+    }
+   },
    {
     "id": "40874291",
     "title": "Creating resume",
@@ -1034,7 +1034,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 46,
+    "bids": 50,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1066,9 +1066,9 @@
     "title": "Two ATS-Friendly UK CVs",
     "brief": "I need two professional, ATS-friendly CVs written in a UK style for customer service and administration roles. I have some relevant experience of up to three years, and the CVs should present my background clearly to improve my chances of being shortlisted. Please create one strong general CV suitable for a range of customer service and administration vacancies, plus a second CV tailored to a specific job advert that I will provide. Both documents should use relevant UK job-market keywords, clear formatting, and achievement-focused content while remaining easy for applicant tracking systems to scan.",
     "min": 26,
-    "max": 319,
+    "max": 320,
     "cur": "USD",
-    "bids": 77,
+    "bids": 78,
     "posted": "2026-12-17T20:45:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs",
@@ -1102,7 +1102,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 35,
+    "bids": 36,
     "posted": "2026-12-16T23:00:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
@@ -1132,13 +1132,47 @@
   ],
   "ig": [
    {
+    "id": "40876851",
+    "title": "Social Media Outreach for Four Brands -- 2",
+    "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 53,
+    "posted": "2026-12-20T23:24:59.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants Instagram, TikTok, Facebook and YouTube posts for 4 brands, aiming for maximum reach, for $47/month total.",
+    "lesson": "ig5",
+    "skill": "Writing posts that reach the widest audience",
+    "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
+    "practice": {
+     "q": "What does the client most need you to focus on?",
+     "options": [
+      "Maximum reach across all four platforms",
+      "Posting on the client's personal accounts",
+      "Filming video content for each brand"
+     ],
+     "right": 0,
+     "why": "The client says they want maximum reach, not personal account work. Read the goal first, then the scope. Video filming isn't part of this job.",
+     "need": "I'll plan and post reach-focused content for all four of your brands on Instagram.",
+     "keys": [
+      "maximum",
+      "reach",
+      "four"
+     ]
+    }
+   },
+   {
     "id": "40874459",
     "title": "Promotional Social Media Content -- 2",
     "brief": "I need engaging social media posts created to promote my products or services. The content should be clear, visually appealing where relevant, and written to encourage audience interest and action. Please provide polished, platform-ready post copy that aligns with my brand and supports promotional campaigns.",
     "min": 10,
     "max": 10,
     "cur": "USD",
-    "bids": 49,
+    "bids": 50,
     "posted": "2026-12-19T05:53:53.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
@@ -1172,7 +1206,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 45,
+    "bids": 44,
     "posted": "2026-12-18T23:45:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
@@ -1240,7 +1274,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 70,
+    "bids": 71,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
@@ -1308,7 +1342,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 43,
+    "bids": 44,
     "posted": "2026-12-16T17:40:56.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Social-Media-Content-Creator",
@@ -1342,7 +1376,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 53,
+    "bids": 52,
     "posted": "2026-12-16T06:35:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Travel-Social-Content-That-Converts",
@@ -1408,7 +1442,7 @@
     "title": "Claim An Inactive Instagram Username -- 2",
     "brief": "I need someone to help me claim an existing username for a new account.",
     "min": 32,
-    "max": 267,
+    "max": 268,
     "cur": "USD",
     "bids": 23,
     "posted": "2026-12-15T08:42:39.000Z",
@@ -1435,74 +1469,6 @@
     "lesson": "ig2",
     "skill": "Checking a username is truly available before promising it",
     "pitch": "Hi, I can help you claim an inactive Instagram username for your new account. I'll check which handles are truly free, suggest the closest options, and walk you through securing one. Which name are you hoping to get?",
-    "ai": true
-   },
-   {
-    "id": "40867329",
-    "title": "Manage Instagram and LinkedIn Presence",
-    "brief": "I need ongoing freelance support to manage my Instagram and LinkedIn presence and build stronger brand awareness and trust with business owners and decision-makers. You will create engaging content, including post designs, carousels, creatives, captions, and relevant written content. The content should reflect a balanced mix of: - Educational tips and industry insights - Behind-the-scenes and company culture - Customer stories and success highlights I also need you to plan and manage a content calendar, handle regular posting across both platforms, and help improve reach and engagement over time. Please share your portfolio or examples of previous social media management work, especially Ins",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 62,
-    "posted": "2026-12-15T05:59:43.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Manage-Instagram-LinkedIn-Presence",
-    "beginner": false,
-    "summary": "Client wants ongoing Instagram and LinkedIn management: content creation, a content calendar, regular posting, and growing reach to build trust with business decision-makers.",
-    "practice": {
-     "q": "What does this client really need from a social media freelancer?",
-     "options": [
-      "Only pretty designs posted daily",
-      "A content plan that builds trust with decision-makers",
-      "Paid ads to get quick follower growth"
-     ],
-     "right": 1,
-     "why": "The brief asks for trust with business owners, not just looks. Pick the option that plans a balanced mix of content around that goal, not just visuals or quick growth tactics.",
-     "need": "I'll plan a balanced content calendar for Instagram and LinkedIn that builds trust with your decision-makers.",
-     "keys": [
-      "trust",
-      "content calendar",
-      "linkedin"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Planning content that builds trust over time",
-    "pitch": "I can help you build trust with business owners on Instagram and LinkedIn. I'll plan a balanced content calendar mixing educational tips, behind-the-scenes posts, and customer stories, then design the posts and write the captions. Would a two-week trial plan work for you?",
-    "ai": true
-   },
-   {
-    "id": "40867314",
-    "title": "Promotional Social Media Designs",
-    "brief": "I need social media posts or ads designed to promote my products or services. The visuals should be engaging, professional, and aligned with my brand so they encourage attention and conversions. Please provide polished, ready-to-use social media design files suitable for posting or advertising.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 85,
-    "posted": "2026-12-15T05:48:37.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Social-Media-Designs",
-    "beginner": false,
-    "summary": "Client wants engaging, on-brand social media posts or ads that promote their products or services and drive conversions.",
-    "practice": {
-     "q": "What does the client REALLY need from these posts?",
-     "options": [
-      "Pretty visuals that look good on their own",
-      "Posts that make the offer clear and push people to act",
-      "Lots of different designs to test random styles"
-     ],
-     "right": 1,
-     "why": "Good design here is judged by results, not looks alone. A post that is attractive but hides the offer or the call to action won't convert. Start by asking what the product is, what the offer is, and what the viewer should do next.",
-     "need": "I'll design on-brand posts and ads with a clear offer and call to action, built to convert.",
-     "keys": [
-      "promote",
-      "conversions",
-      "brand"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for promotional social media designs. I'll create on-brand posts and ads where the offer and call to action are impossible to miss, so your visuals drive conversions, not just likes. Could you share your brand colours, logo, and the offer you want to promote first?",
     "ai": true
    }
   ]
