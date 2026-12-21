@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 29
+    "got": 25
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 30
+    "got": 29
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 14
+    "got": 15
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 27
+    "got": 28
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 29
+    "got": 28
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
+   "excluded": 153,
    "kept": 66,
-   "off-topic": 803,
-   "excluded": 159,
-   "not english": 10,
-   "too big": 25,
-   "scam": 10,
+   "off-topic": 809,
+   "not english": 9,
+   "too big": 22,
+   "scam": 13,
    "expert": 4,
    "old": 1
   },
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 17,
+   "ok": 19,
    "fail": 0,
    "lastError": null,
-   "dropped": 16
+   "dropped": 18
   }
  },
- "updated": "2026-12-20T21:34:30.752Z",
+ "updated": "2026-12-21T05:36:17.254Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -239,7 +239,7 @@
  "counts": {
   "wf": 22,
   "cv": 4,
-  "ig": 13
+  "ig": 11
  },
  "services": {
   "wf": [
@@ -250,16 +250,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 92,
+    "bids": 127,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants an elegant black, beige and grey promo poster for hijab brand Clara Fashion, with logo, product shots and @clarafashion.",
-    "lesson": "wf4",
-    "skill": "Matching the design tone to the client's brand",
-    "pitch": "Hi, I'd love to design your Clara Fashion poster. I'll create an elegant black, beige and grey layout that shows off your shawls and bawal hijabs in their colours, with your logo and @clarafashion clearly placed. Would you like to see a quick concept before I start the final version?",
     "practice": {
      "q": "What does the client most need from this poster?",
      "options": [
@@ -275,7 +271,11 @@
       "black beige grey",
       "@clarafashion"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Matching the design tone to the client's brand",
+    "pitch": "Hi, I'd love to design your Clara Fashion poster. I'll create an elegant black, beige and grey layout that shows off your shawls and bawal hijabs in their colours, with your logo and @clarafashion clearly placed. Would you like to see a quick concept before I start the final version?",
+    "ai": true
    },
    {
     "id": "40876174",
@@ -284,7 +284,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 40,
+    "bids": 44,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -312,47 +312,13 @@
     "ai": true
    },
    {
-    "id": "40876036",
-    "title": "Luxury Apartment Sales Brochure Design",
-    "brief": "I need a modern and luxurious brochure to promote my apartments for sale. The brochure should include: - Apartment photos and key features - Floor plans and apartment sizes - Location map and nearby amenities Ideal skills and experience: - Graphic design expertise - Experience with luxury real estate marketing - Ability to create clean, modern layouts Please provide a portfolio with similar work. The selected freelancer will handle all design work for this brochure.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 61,
-    "posted": "2026-12-20T09:18:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
-    "beginner": false,
-    "summary": "Client wants a modern luxury brochure for apartment sales: photos, features, floor plans, sizes, and location map.",
-    "practice": {
-     "q": "What does the client really need this brochure to do?",
-     "options": [
-      "Show off the design software skills",
-      "Make buyers want to book a viewing",
-      "List every detail of the building"
-     ],
-     "right": 1,
-     "why": "A brochure is a sales tool. Start by asking what action the reader should take, then let every photo and floor plan support that goal. Clean layout matters, but persuasion comes first.",
-     "need": "I'll design a clean, premium brochure that makes buyers want to book a viewing.",
-     "keys": [
-      "apartment",
-      "floor plans",
-      "location map"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client around the buyer's action",
-    "pitch": "Hi, I'd love to design your luxury apartment brochure. I'll create a clean, premium layout that puts your photos, floor plans, and location map front and center, so buyers feel drawn to book a viewing. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
     "id": "40875886",
     "title": "Premium Cultural Arts Content",
     "brief": "I need premium Reels and posters that build brand awareness around cultural arts, with a strong focus on music, dance, and live performances. The content should feel visually polished, creative, and engaging for an audience interested in cultural arts. Please create social-ready Reels and poster designs that capture the energy, identity, and storytelling of live artistic experiences while maintaining a consistent premium brand style.",
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 33,
+    "bids": 34,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -386,7 +352,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 63,
+    "bids": 67,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -420,7 +386,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 90,
+    "bids": 100,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -488,7 +454,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 77,
+    "bids": 79,
     "posted": "2026-12-18T13:31:57.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
@@ -522,7 +488,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 62,
+    "bids": 64,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -624,7 +590,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 62,
+    "bids": 63,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -658,7 +624,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 104,
+    "bids": 105,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -692,7 +658,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 47,
+    "bids": 48,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -726,7 +692,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 52,
+    "bids": 53,
     "posted": "2026-12-17T08:20:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/real-estate/Professional-Commercial-Property",
@@ -794,7 +760,7 @@
     "min": 32,
     "max": 267,
     "cur": "USD",
-    "bids": 134,
+    "bids": 133,
     "posted": "2026-12-16T12:21:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
@@ -828,7 +794,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 49,
+    "bids": 50,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -964,7 +930,7 @@
     "min": 11,
     "max": 43,
     "cur": "USD",
-    "bids": 36,
+    "bids": 37,
     "posted": "2026-12-15T15:10:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation",
@@ -990,6 +956,40 @@
     "skill": "Briefing the client: confirming exact deliverables before you design",
     "pitch": "Hi, I'd be glad to help with your door catalog. I'll lay out your photos, sizes, colors and technical details into a clean, easy-to-read PDF you can share online. Could you send the content and tell me the preferred page size and brand colors?",
     "ai": true
+   },
+   {
+    "id": "40868161",
+    "title": "Online Door Catalog Creation -- 2",
+    "brief": "I'm looking for a freelancer to design a professional PDF catalog for our doors, which we can share online. The catalog should include: - Photos - Sizes - Colors - Technical details I will provide all the necessary information, ready to use. Ideal skills and experience: - Graphic design expertise - Experience creating detailed and visually appealing PDF catalogs - Attention to detail and ability to organize information effectively - Proficiency in design software like Adobe InDesign or similar Looking forward to your bids!",
+    "min": 11,
+    "max": 43,
+    "cur": "USD",
+    "bids": 34,
+    "posted": "2026-12-15T15:10:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/catalog-design/Online-Door-Catalog-Creation-40868161",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a professional, shareable PDF catalog of their doors with photos, sizes, colors and technical details, using info they supply.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: confirming exactly what to deliver",
+    "pitch": "Hi, I'd love to build your door catalog as a clean, shareable PDF. I'll arrange your photos, sizes, colors and technical details into easy-to-scan pages with consistent layout. Could you send the content and any brand colors you'd like me to use?",
+    "practice": {
+     "q": "What does the client actually need delivered, based on the brief?",
+     "options": [
+      "A printed flyer with one door on it",
+      "A shareable PDF catalog laid out from supplied content",
+      "A website built from scratch for the doors"
+     ],
+     "right": 1,
+     "why": "The client supplies all content and wants an organized, shareable PDF. Layout and clear structure matter more than fancy design. Read the deliverable carefully before you bid.",
+     "need": "I'll lay out your door catalog as a clean, shareable PDF with photos, sizes and specs.",
+     "keys": [
+      "pdf catalog",
+      "photos",
+      "technical details"
+     ]
+    }
    }
   ],
   "cv": [
@@ -1034,7 +1034,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 45,
+    "bids": 46,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1503,74 +1503,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I read your brief for promotional social media designs. I'll create on-brand posts and ads where the offer and call to action are impossible to miss, so your visuals drive conversions, not just likes. Could you share your brand colours, logo, and the offer you want to promote first?",
-    "ai": true
-   },
-   {
-    "id": "40867286",
-    "title": "Manage Agriculture Social Media Daily",
-    "brief": "I need ongoing social media management for our agriculture trading company across Facebook, Instagram and LinkedIn. The accounts should remain active with relevant daily posts focused on our products, services and company updates. I can provide photos, videos and customer testimonials for the content. You will be responsible for turning these materials into engaging posts, writing suitable captions and maintaining a consistent, professional presence across all three platforms. Please have at least 1 to 2 years of social media management experience, preferably with experience creating content for agriculture, trading or related business sectors.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 57,
-    "posted": "2026-12-15T05:33:22.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Manage-Agriculture-Social-Media-Daily",
-    "beginner": false,
-    "summary": "Client wants daily posts for Facebook, Instagram and LinkedIn for their agriculture trading company, built from their photos, videos and testimonials.",
-    "practice": {
-     "q": "Beyond posting daily, what does the client really need from these accounts?",
-     "options": [
-      "Just filling the feeds with any content",
-      "Consistent, relevant posts that show products and build trust",
-      "Paid ads to reach new customers quickly"
-     ],
-     "right": 1,
-     "why": "The brief stresses active, relevant, professional presence that promotes products, services and updates. Turning their materials into clear, sales-focused posts is the core job, not just volume.",
-     "need": "I'll turn your photos and testimonials into daily posts for all three platforms, with clear captions.",
-     "keys": [
-      "daily",
-      "testimonials",
-      "professional"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Turning real business material into posts that sell",
-    "pitch": "Hi, I'd love to manage your agriculture accounts on Facebook, Instagram and LinkedIn. I'll turn your product photos and customer testimonials into daily posts with clear, professional captions that keep your pages active. Would you like to see a sample post from your own materials?",
-    "ai": true
-   },
-   {
-    "id": "40866131",
-    "title": "Canva Instagram Posts for Brand Awareness",
-    "brief": "I need professional, eye-catching Instagram content created in Canva to build brand awareness. The focus should be on attractive, consistent branding and clear visuals that represent my products or services effectively. Please create polished product or service posts that are engaging, aligned with my brand identity, and ready to publish on Instagram. The final designs should be high quality, visually cohesive, and delivered on time.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 95,
-    "posted": "2026-12-14T14:39:56.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/canva/Canva-Instagram-Posts-for-Brand",
-    "beginner": false,
-    "summary": "Client wants polished, on-brand Instagram product/service posts made in Canva to build brand awareness, delivered on time.",
-    "practice": {
-     "q": "What does the client REALLY need from these posts?",
-     "options": [
-      "Many random trendy designs fast",
-      "Consistent, on-brand visuals that represent their products clearly",
-      "Only one post with a discount code"
-     ],
-     "right": 1,
-     "why": "The brief stresses consistent branding and clear visuals for products or services. Matching a visual system to the brand matters more than volume or trends. Keep every post recognisable at a glance.",
-     "need": "I'll create on-brand Canva posts that make your products look consistent and clear.",
-     "keys": [
-      "brand",
-      "consistent",
-      "products"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Consistent brand visuals that sell",
-    "pitch": "Hi, I'd love to help build your brand awareness. I'll design a set of Canva posts with consistent colours, fonts and layouts that show your products clearly and fit your identity. Would you like to share your brand colours and a few product photos?",
     "ai": true
    }
   ]
