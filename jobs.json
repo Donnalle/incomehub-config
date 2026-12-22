@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 24
+    "got": 25
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 29
+    "got": 32
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 21
+    "got": 10
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "excluded": 167,
-   "off-topic": 812,
+   "off-topic": 823,
    "kept": 65,
-   "not english": 9,
-   "too big": 17,
-   "scam": 8,
+   "excluded": 126,
+   "too big": 22,
+   "not english": 5,
+   "scam": 7,
    "expert": 2
   },
   "ownerKeys": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 23,
+   "ok": 26,
    "fail": 0,
    "lastError": null,
-   "dropped": 21
+   "dropped": 20
   }
  },
- "updated": "2026-12-22T00:31:59.481Z",
+ "updated": "2026-12-22T13:57:18.876Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -238,41 +238,109 @@
  "counts": {
   "wf": 21,
   "cv": 6,
-  "ig": 10
+  "ig": 11
  },
  "services": {
   "wf": [
    {
-    "id": "40877918",
-    "title": "Large In-Store Brand Banners",
-    "brief": "I need professionally designed large-format banners for display inside my store. The banners should promote the store brand or support a new opening, with a clear, eye-catching layout that remains effective when viewed from a distance. Please create print-ready artwork suitable for big-size banner production. The design should be visually strong, aligned with the store’s branding, and easy for customers to understand at a glance.",
+    "id": "40879159",
+    "title": "Customer Product Catalogue PDF",
+    "brief": "I need a visually appealing and organized downloadable PDF product catalogue for my customers. The catalogue should include high-quality product photos and detailed descriptions. Requirements: - Create a comprehensive PDF layout - Include high-quality product images - Write detailed product descriptions - Ensure easy navigation and a professional look Ideal Skills: - Graphic design - Proficiency in PDF creation - Experience with product catalogues Looking for someone with a keen eye for design and attention to detail.",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 52,
-    "posted": "2026-12-21T15:52:31.000Z",
+    "bids": 35,
+    "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Large-Store-Brand-Banners",
+    "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
     "beginner": true,
     "ai": true,
-    "summary": "Client wants large, distance-readable in-store banners promoting their store brand and a new opening, print-ready.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design bold large-format banners that stay readable from across your store and highlight your new opening. I'll deliver print-ready artwork matched to your brand colours and logo. Would you like to share your brand assets and the key message?",
+    "summary": "Client wants a visually polished, well-organized downloadable PDF catalogue with high-quality product photos and detailed descriptions.",
+    "lesson": "wf4",
+    "skill": "Understanding what the client really needs before designing",
+    "pitch": "Hi, I read your brief for a product catalogue PDF and I can help. I'll lay out a clean, easy-to-navigate PDF with sharp product photos and clear, detailed descriptions that make customers want to buy. Would you like to see a sample layout first?",
     "practice": {
-     "q": "What does the client REALLY need a banner to do for shoppers standing across the store?",
+     "q": "What does the client REALLY need from this catalogue?",
      "options": [
-      "Show every product detail in small text",
-      "Be readable at a glance and promote the opening",
-      "Look like a photo with no words"
+      "Just a list of product names and prices",
+      "An easy-to-browse, professional-looking PDF that sells the products",
+      "A website built from scratch with a shopping cart"
      ],
      "right": 1,
-     "why": "Banners are read from metres away, so one headline and one clear offer matter more than detail. Keep text huge, the brand clear, and the message simple.",
-     "need": "I'll design bold, distance-readable banners that promote your store and new opening, print-ready.",
+     "why": "The brief is about a catalogue customers can browse easily and that looks professional. Prices alone or a full website miss the point. Focus on layout, clear photos and descriptions that make buyers want to order.",
+     "need": "I'll design a clean, easy-to-browse PDF catalogue with sharp product photos and clear descriptions.",
      "keys": [
-      "large",
-      "distance",
-      "new opening"
+      "pdf",
+      "product",
+      "professional"
+     ]
+    }
+   },
+   {
+    "id": "40879004",
+    "title": "Medical Lab Promotional Design Package",
+    "brief": "I need a cohesive logo, business promotion pamphlet, and poster design for a medical lab, with the main focus on promoting specific test packages and offers to individual patients and families. The promotional designs should clearly highlight: - Full body health check-up packages - Blood tests and diabetes screening - Home sample collection and diagnostic tests The final designs should feel professional, trustworthy, easy to understand, and suitable for medical marketing. Please provide print-ready files for the pamphlet and poster, along with editable source files and logo variations for future use.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 66,
+    "posted": "2026-12-22T10:43:10.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Medical-Lab-Promotional-Design-Package",
+    "beginner": false,
+    "ai": true,
+    "summary": "Medical lab wants a logo, pamphlet, and poster promoting health check-up, blood/diabetes test, and home collection offers.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can design a trustworthy logo, pamphlet, and poster that make your health check-up, diabetes screening, and home collection offers easy to spot at a glance. I'll deliver print-ready PDFs plus editable source files and logo variations. Would you like me to start with the poster layout?",
+    "practice": {
+     "q": "What does the client most need the designs to do?",
+     "options": [
+      "Look artistic and unique",
+      "Make test offers clear and easy to act on",
+      "Cover every test the lab offers"
+     ],
+     "right": 1,
+     "why": "Patients scan a poster in seconds, so the packages and offers must be the first thing they see. Trust comes from clean layout and plain wording, not decoration. Lead with the offer, then the reason to act.",
+     "need": "I'll make your test offers impossible to miss, with a clean, trustworthy logo and pamphlet.",
+     "keys": [
+      "test packages",
+      "home sample",
+      "trustworthy"
+     ]
+    }
+   },
+   {
+    "id": "40878988",
+    "title": "Promotional Graphic Design Needed",
+    "brief": "I need a compelling graphic design to promote my product or service. The final design should be visually appealing, clear, and aligned with the intended promotional message. Please share relevant examples of your previous promotional design work and deliver the final files in suitable high-quality formats.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 70,
+    "posted": "2026-12-22T10:27:11.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client needs a visually appealing, clear promo graphic that matches their promotional message, delivered in high-quality files.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for a promotional graphic and I can make a clean, eye-catching design that puts your offer front and centre, so it's readable at a glance on WhatsApp and in print. I'll deliver print-ready and screen-ready files in high-quality formats.",
+    "practice": {
+     "q": "What does the client REALLY need from this design?",
+     "options": [
+      "A fancy, artistic poster with lots of colour",
+      "A clear design that makes the offer and message obvious at a glance",
+      "A full brand identity with logo and colour guide"
+     ],
+     "right": 1,
+     "why": "Clients hire promo design to get attention and a clear message fast. Beauty matters, but if the offer isn't obvious in seconds, the design has failed its job.",
+     "need": "I'll create a clear, eye-catching promo design that puts your offer front and centre.",
+     "keys": [
+      "promotional",
+      "clear",
+      "high-quality"
      ]
     }
    },
@@ -283,7 +351,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 173,
+    "bids": 190,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -315,9 +383,9 @@
     "title": "Professional Graphic Design & Social Media Branding Services",
     "brief": "I am looking for professional and creative graphic design solutions to establish a strong, consistent, and recognizable brand identity across digital and print platforms. The project involves creating visually appealing social media graphics, promotional advertisements, marketing banners, flyers, brochures, and posters for platforms such as Instagram, Facebook, TikTok, and YouTube. The designs should reflect the brand's identity, communicate its message effectively, capture audience attention, and help increase brand awareness and engagement. The ideal designer should have a strong understanding of visual communication, typography, color combinations, branding, and modern design trends. **De",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
-    "bids": 53,
+    "bids": 58,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -349,7 +417,7 @@
     "title": "Premium Cultural Arts Content",
     "brief": "I need premium Reels and posters that build brand awareness around cultural arts, with a strong focus on music, dance, and live performances. The content should feel visually polished, creative, and engaging for an audience interested in cultural arts. Please create social-ready Reels and poster designs that capture the energy, identity, and storytelling of live artistic experiences while maintaining a consistent premium brand style.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
     "bids": 40,
     "posted": "2026-12-20T06:51:19.000Z",
@@ -385,7 +453,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 80,
+    "bids": 82,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -417,7 +485,7 @@
     "title": "General Health Information Static Post And Brochure",
     "brief": "I need a clear, engaging healthcare brochure that gives the general public useful general health information. The design and content should be easy to understand, visually approachable, and suitable for sharing with a broad audience. Please deliver a polished, print-ready brochure layout with well-organized content and readable typography.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
     "bids": 114,
     "posted": "2026-12-19T04:00:38.000Z",
@@ -451,9 +519,9 @@
     "title": "Ongoing Shop Design Support",
     "brief": "I need a permanent graphic designer to create flyers, posters, and banners for my shop. The designs will be used both in print and online, so they should be adapted appropriately for each format. For every project, I need both finished files and editable design files for future changes. Please share your phone number if you are interested in ongoing work.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
-    "bids": 50,
+    "bids": 52,
     "posted": "2026-12-18T17:30:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
@@ -485,9 +553,9 @@
     "title": "Eye-Catching Poster Design",
     "brief": "I need a professionally designed poster. The final deliverable should be a high-quality, print-ready poster file, along with the editable source file. Please create a clear, visually engaging design that can be easily reviewed and approved before final delivery.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
-    "bids": 79,
+    "bids": 81,
     "posted": "2026-12-18T13:31:57.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
@@ -521,7 +589,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 65,
+    "bids": 68,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -555,7 +623,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 138,
+    "bids": 141,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -623,7 +691,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 66,
+    "bids": 69,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -691,7 +759,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 49,
+    "bids": 50,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -791,9 +859,9 @@
     "title": "Long-Term Designer for Austrian Brand",
     "brief": "**Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austrian company specializing in the collection of deposit bottles and cans from private and business customers. We are looking for a creative, professional and reliable graphic designer for long-term cooperation. **Required design services:** - Flyers and brochures - Instagram and Facebook posts - Social media stories - Advertising banners and posters - Promotional vouchers - Marketing campaign designs - Print and digital advertising materials **Design requirements:** - Modern, professional and creative designs - Consistent corporate identity - Primary brand colors: blue, dark blue and white - All ad",
     "min": 32,
-    "max": 267,
+    "max": 268,
     "cur": "USD",
-    "bids": 132,
+    "bids": 133,
     "posted": "2026-12-16T12:21:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
@@ -827,7 +895,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 51,
+    "bids": 55,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -887,74 +955,6 @@
     "skill": "Turning a vague style brief into a clear layout",
     "pitch": "Hi, I'd love to design your premium cafe menu. I'll create an elegant print layout with clear prices, short ingredient descriptions, and your logo and contact details placed neatly. Would you like to share your current logo and a sample item list to start?",
     "ai": true
-   },
-   {
-    "id": "40869092",
-    "title": "Elegant Cafe Menu Design -- 2",
-    "brief": "I need a printed table menu for our cafe, designed in an elegant and premium style. The menu should include: - Food and drink names with prices - Short descriptions and ingredient details - Cafe logo, contact details, and social media Ideal skills and experience: - Graphic design expertise - Experience in creating elegant, premium-style menus - Proficiency in layout design for printed materials",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 81,
-    "posted": "2026-12-16T04:50:13.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
-    "beginner": false,
-    "summary": "Client wants an elegant, premium printed table menu with items, prices, descriptions, and logo and contact details.",
-    "practice": {
-     "q": "What does the client really need the menu to do for their customers?",
-     "options": [
-      "Look cheap so prices seem low",
-      "Look premium and make ordering easy",
-      "Show only the logo and contact info"
-     ],
-     "right": 1,
-     "why": "A premium menu is judged by layout, spacing, and clear hierarchy, not decoration. Make prices easy to scan and keep the style restrained so it feels upscale. Think about what a guest needs to decide quickly.",
-     "need": "I'll design an elegant, easy-to-read printed table menu for your cafe with clear pricing.",
-     "keys": [
-      "elegant",
-      "premium",
-      "printed"
-     ]
-    },
-    "lesson": "wf3",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your elegant cafe table menu. I'll create a clean, premium layout with clear item names, prices, short descriptions, and your logo and contact details, print-ready. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40868459",
-    "title": "Business Logo aur Branding Design",
-    "brief": "Main apne business ke liye professional logo, poster ya branding design banwana chahta hoon. Business ka naam final hai aur design uski identity ko clearly represent kare. Mujhe creative, clean aur memorable design chahiye jo social media, advertising aur print materials par use kiya ja sake. Final files high-quality aur editable format mein den.",
-    "min": 135,
-    "max": 406,
-    "cur": "USD",
-    "bids": 68,
-    "posted": "2026-12-15T18:25:49.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/branding/Business-Logo-aur-Branding-Design",
-    "beginner": false,
-    "summary": "Client wants a professional, editable logo/branding design for their business, usable on social media, ads and print.",
-    "practice": {
-     "q": "What does the client REALLY need beyond just 'a logo'?",
-     "options": [
-      "Just a pretty picture to post online",
-      "A clear, memorable identity that works across all their materials",
-      "The cheapest design file possible"
-     ],
-     "right": 1,
-     "why": "They want a design that represents their business identity and works across social media, ads and print. Focus on clarity and consistency, not just looks, and deliver editable high-quality files.",
-     "need": "I'll create a clean, memorable logo that works across social media, ads and print, with editable files.",
-     "keys": [
-      "logo",
-      "identity",
-      "editable"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Turning a vague design request into a clear identity brief",
-    "pitch": "Hello, I can design a clean, memorable logo that clearly represents your business identity and works on social media, ads and print. I'll deliver high-quality, fully editable files in the formats you need. Would you like to share your business name and any colours or styles you prefer?",
-    "ai": true
    }
   ],
   "cv": [
@@ -963,18 +963,14 @@
     "title": "Professional Administrative Resume Creation",
     "brief": "I need a polished, professional, and well-organized resume tailored for Administrative or office support positions. I am applying for my first office role, so the resume should present my transferable strengths honestly while making a strong first impression. Please emphasize my Office software and computer skills using clear, impactful language. The final resume should be accurate, easy to read, professionally formatted, and suitable for multiple office and business opportunities.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
-    "bids": 18,
+    "bids": 24,
     "posted": "2026-12-21T16:15:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a professional, well-organized first resume for admin/office support roles, highlighting office software and computer skills.",
-    "lesson": "cv3",
-    "skill": "Making your strongest skills impossible to miss",
-    "pitch": "Hi, I read your brief for a first admin resume that highlights office software and computer skills. I'll create a clean, honest one-page resume that puts your Word, Excel and computer strengths right at the top. Would you like me to start with your work history or your skills list?",
     "practice": {
      "q": "What does the client most need from this resume?",
      "options": [
@@ -990,7 +986,11 @@
       "computer skills",
       "first office role"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Making your strongest skills impossible to miss",
+    "pitch": "Hi, I read your brief for a first admin resume that highlights office software and computer skills. I'll create a clean, honest one-page resume that puts your Word, Excel and computer strengths right at the top. Would you like me to start with your work history or your skills list?",
+    "ai": true
    },
    {
     "id": "40877815",
@@ -999,7 +999,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 129,
+    "bids": 143,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1065,7 +1065,7 @@
     "title": "Professional Resume for Office Jobs",
     "brief": "I need a clear, professional personal profile or resume for Deepak Jatav to support applications for office or customer service roles. The resume should present my skills, experience, education, and relevant strengths in a polished, job-ready format. Please ensure the content is easy to read, professionally written, and suitable for submitting to employers.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
     "bids": 52,
     "posted": "2026-12-17T20:53:02.000Z",
@@ -1099,9 +1099,9 @@
     "title": "Two ATS-Friendly UK CVs",
     "brief": "I need two professional, ATS-friendly CVs written in a UK style for customer service and administration roles. I have some relevant experience of up to three years, and the CVs should present my background clearly to improve my chances of being shortlisted. Please create one strong general CV suitable for a range of customer service and administration vacancies, plus a second CV tailored to a specific job advert that I will provide. Both documents should use relevant UK job-market keywords, clear formatting, and achievement-focused content while remaining easy for applicant tracking systems to scan.",
     "min": 26,
-    "max": 319,
+    "max": 320,
     "cur": "USD",
-    "bids": 78,
+    "bids": 79,
     "posted": "2026-12-17T20:45:16.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Two-ATS-Friendly-CVs",
@@ -1133,9 +1133,9 @@
     "title": "Data Analyst Resume Preparation",
     "brief": "I am pursuing a BCA with an A++ aggregate and need help with resume and job preparation for data analysis roles. Please create a professional, ATS-friendly resume that highlights my Skills in Excel, SQL, and Power BI. The resume should present my BCA education, relevant technical strengths, and any applicable academic or practical experience clearly for entry-level data analyst opportunities.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
-    "bids": 36,
+    "bids": 38,
     "posted": "2026-12-16T23:00:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
@@ -1165,13 +1165,115 @@
   ],
   "ig": [
    {
+    "id": "40879244",
+    "title": "Create AI Tools Narrated Video",
+    "brief": "I need a video with narration introducing useful AI tools for beginners who want to learn about AI. The video should explore ChatGPT, Gemini and Canva, showing real-life examples of tasks each tool can help with. The content should communicate how AI can make everyday digital work easier, support creativity, save time, and help people build new technology and digital skills. Keep the presentation clear, engaging, and beginner-friendly, with a creative and educational feel.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 29,
+    "posted": "2026-12-22T13:37:46.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a narrated video introducing ChatGPT, Gemini and Canva to AI beginners, with real examples of everyday tasks.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can script a clear, friendly narration for your AI tools video, with real-life examples of how ChatGPT, Gemini and Canva save time and boost creativity for beginners. I'll deliver a short script with scene notes ready for your recording. Would you like a sample intro first?",
+    "practice": {
+     "q": "What does the client REALLY need from this video?",
+     "options": [
+      "A detailed technical deep-dive into how AI models work",
+      "A beginner-friendly tour of three tools with practical everyday examples",
+      "A sales pitch selling AI subscriptions to businesses"
+     ],
+     "right": 1,
+     "why": "The brief asks for clear, beginner-friendly, real-life examples across three named tools. Focus on practical tasks and the benefits (time saved, creativity, skills), not technical depth or selling.",
+     "need": "I'll script a beginner-friendly narration showing real tasks in ChatGPT, Gemini and Canva.",
+     "keys": [
+      "beginners",
+      "real-life",
+      "examples"
+     ]
+    }
+   },
+   {
+    "id": "40879233",
+    "title": "Photoshop Social Media & Print Designer",
+    "brief": "Need Photoshop Expert for Social Media Designs, and Print. Please NO CANVA, NO Ai Flyers. Send your work samples and rate per flyer. Thanks",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 112,
+    "posted": "2026-12-22T13:25:47.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Social-Media-Print-Designer",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a Photoshop expert for social media designs and print work, rejecting Canva and AI-generated flyers, and asks for work samples and per-flyer rates.",
+    "lesson": "ig5",
+    "skill": "Showing hand-built craft the client can verify",
+    "pitch": "Hi, I saw you need Photoshop designs for social media and print, with no Canva or AI flyers. I build every layout by hand, from scratch, with clean type and clear offers. I can send a few original samples and my per-flyer rate today. Would that work for your first project?",
+    "practice": {
+     "q": "What does the client REALLY need beyond 'Photoshop designs'?",
+     "options": [
+      "Cheapest possible flyers, any tool",
+      "Hand-built Photoshop designs with real craft",
+      "Templates from Canva, edited quickly"
+     ],
+     "right": 1,
+     "why": "The brief explicitly bans Canva and AI flyers, so they want original, hand-built Photoshop work. Show that craft in your samples, not just a rate.",
+     "need": "I'll build original Photoshop social and print designs, with no Canva or AI templates.",
+     "keys": [
+      "photoshop",
+      "social",
+      "print"
+     ]
+    }
+   },
+   {
+    "id": "40879031",
+    "title": "Create Three Instagram Reels",
+    "brief": "I need 3 Instagram Reels created from my videos using simple, clean cuts. Please add background music only, with no captions. The final reels should be formatted for Instagram and delivered ready to post.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 48,
+    "posted": "2026-12-22T11:02:25.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/video-editing/Create-Three-Instagram-Reels",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants 3 Instagram Reels cut from their existing videos, with simple clean cuts, background music only, no captions, ready to post.",
+    "lesson": "ig5",
+    "skill": "Matching the deliverable exactly to the brief",
+    "pitch": "Hi, I'd love to help with your three Instagram Reels. I'll cut your videos into clean, simple edits with background music only, no captions, formatted for Instagram and delivered ready to post. Would you like me to start with a sample reel?",
+    "practice": {
+     "q": "What does the client actually need delivered, and what do they NOT want added?",
+     "options": [
+      "Three finished vertical reels with music, no captions",
+      "Three reels with captions and a voiceover added",
+      "Three long-form videos edited for YouTube"
+     ],
+     "right": 0,
+     "why": "Read the brief closely: the key constraints are three reels, music only, and no captions. Naming the exact deliverable and what's excluded shows you understood the job and avoids costly revisions.",
+     "need": "I'll cut your videos into three clean, music-backed Reels, formatted for Instagram and ready to post.",
+     "keys": [
+      "three reels",
+      "background music",
+      "ready to post"
+     ]
+    }
+   },
+   {
     "id": "40876851",
     "title": "Social Media Outreach for Four Brands -- 2",
     "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-20T23:24:59.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four",
@@ -1205,7 +1307,7 @@
     "min": 10,
     "max": 10,
     "cur": "USD",
-    "bids": 50,
+    "bids": 51,
     "posted": "2026-12-19T05:53:53.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
@@ -1239,7 +1341,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 44,
+    "bids": 45,
     "posted": "2026-12-18T23:45:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
@@ -1271,7 +1373,7 @@
     "title": "Facebook and Instagram Marketing",
     "brief": "I need support with social media marketing focused on Facebook and Instagram. The work should help strengthen my brand’s presence through effective content, campaign planning, audience engagement, and performance-focused management. Please outline your approach, the types of content and campaigns you would recommend, and how you will track and report results.",
     "min": 135,
-    "max": 406,
+    "max": 404,
     "cur": "USD",
     "bids": 51,
     "posted": "2026-12-18T15:27:15.000Z",
@@ -1409,7 +1511,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 52,
+    "bids": 53,
     "posted": "2026-12-16T06:35:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Travel-Social-Content-That-Converts",
@@ -1434,74 +1536,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I read your brief for travel content that drives bookings. I'll create polished Instagram and Facebook posts that spotlight your current offers, each with a clear call to action to enquire or book. Would you like to see three sample posts for your top destination first?",
-    "ai": true
-   },
-   {
-    "id": "40868078",
-    "title": "SaaS Social Content for Lead Growth",
-    "brief": "I need engaging social media posts for a SaaS product, with the main goal of bringing in new leads and sign-ups. The content should communicate the product’s value clearly, capture attention quickly, and encourage viewers to take action. Please create platform-ready concepts and copy that feel polished, on-brand, and suited to SaaS marketing.",
-    "min": 9,
-    "max": 32,
-    "cur": "USD",
-    "bids": 79,
-    "posted": "2026-12-15T14:15:09.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-marketing/SaaS-Social-Content-for-Lead",
-    "beginner": true,
-    "summary": "Client wants engaging Instagram posts for a SaaS product to drive new leads and sign-ups with clear value and calls to action.",
-    "practice": {
-     "q": "What is the main goal of these posts according to the client?",
-     "options": [
-      "Build brand awareness only",
-      "Bring in new leads and sign-ups",
-      "Recruit new team members"
-     ],
-     "right": 1,
-     "why": "The brief's core goal is leads and sign-ups, so every post should be built to drive a clear action, not just look nice. Focus on the value and the call to action first.",
-     "need": "I'll write scroll-stopping SaaS posts that turn viewers into sign-ups.",
-     "keys": [
-      "leads",
-      "sign-ups",
-      "value"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "I read your brief for SaaS posts aimed at new leads and sign-ups. I'll write three post concepts, each with a hook, a clear product benefit, and a direct call to action that makes the next step obvious. Would you like me to start with a sample post?",
-    "ai": true
-   },
-   {
-    "id": "40867552",
-    "title": "Claim An Inactive Instagram Username -- 2",
-    "brief": "I need someone to help me claim an existing username for a new account.",
-    "min": 32,
-    "max": 267,
-    "cur": "USD",
-    "bids": 23,
-    "posted": "2026-12-15T08:42:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-networking/Claim-Inactive-Instagram-Username",
-    "beginner": false,
-    "summary": "Client wants help claiming an existing inactive Instagram username for a new account.",
-    "practice": {
-     "q": "What does the client REALLY need: a brand-new username idea, or help getting an unused existing handle for their account?",
-     "options": [
-      "Brainstorm brand-new username ideas",
-      "Find and claim an unused existing username",
-      "Recover a hacked account's username"
-     ],
-     "right": 1,
-     "why": "The brief says 'claim an existing username', so the task is finding an inactive handle and securing it for the new account, not inventing one. Check that the name is truly free and available before you promise anything.",
-     "need": "I'll help you find and claim an inactive username that fits your new account.",
-     "keys": [
-      "claim",
-      "inactive",
-      "username"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Checking a username is truly available before promising it",
-    "pitch": "Hi, I can help you claim an inactive Instagram username for your new account. I'll check which handles are truly free, suggest the closest options, and walk you through securing one. Which name are you hoping to get?",
     "ai": true
    }
   ]
