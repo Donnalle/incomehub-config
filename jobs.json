@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 28
+    "got": 24
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 27
+    "got": 24
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 16
+    "got": 17
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 27
+    "got": 21
    },
    {
     "svc": "ig",
@@ -172,14 +172,13 @@
    ]
   },
   "reasons": {
-   "off-topic": 800,
-   "kept": 68,
-   "excluded": 163,
-   "not english": 5,
-   "too big": 18,
-   "old": 4,
-   "scam": 13,
-   "expert": 3
+   "excluded": 167,
+   "off-topic": 812,
+   "kept": 65,
+   "not english": 9,
+   "too big": 17,
+   "scam": 8,
+   "expert": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -224,10 +223,10 @@
    "ok": 23,
    "fail": 0,
    "lastError": null,
-   "dropped": 20
+   "dropped": 21
   }
  },
- "updated": "2026-12-21T15:12:56.955Z",
+ "updated": "2026-12-22T00:31:59.481Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -238,42 +237,42 @@
  },
  "counts": {
   "wf": 21,
-  "cv": 5,
+  "cv": 6,
   "ig": 10
  },
  "services": {
   "wf": [
    {
-    "id": "40877798",
-    "title": "Elegant Director Birthday Graphic",
-    "brief": "I need a professional birthday social media graphic for our director, designed for an Instagram or Facebook post. The style should be elegant and professional, with a polished layout that communicates warm birthday wishes while remaining aligned with a corporate image. Please provide the final design in a high-resolution, social-media-ready format suitable for posting.",
+    "id": "40877918",
+    "title": "Large In-Store Brand Banners",
+    "brief": "I need professionally designed large-format banners for display inside my store. The banners should promote the store brand or support a new opening, with a clear, eye-catching layout that remains effective when viewed from a distance. Please create print-ready artwork suitable for big-size banner production. The design should be visually strong, aligned with the store’s branding, and easy for customers to understand at a glance.",
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
-    "posted": "2026-12-21T14:08:24.000Z",
+    "bids": 52,
+    "posted": "2026-12-21T15:52:31.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Elegant-Director-Birthday-Graphic",
+    "url": "https://www.freelancer.com/projects/print-design/Large-Store-Brand-Banners",
     "beginner": true,
     "ai": true,
-    "summary": "Client wants an elegant, corporate-style Instagram/Facebook birthday graphic for their director, ready to post.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and matching the tone",
-    "pitch": "Hi, I can design an elegant, corporate-style birthday post for your director, sized for Instagram and Facebook and ready to publish. I'll keep the layout clean and professional while the wishes feel warm. Would you like to share your brand colours and the director's name?",
+    "summary": "Client wants large, distance-readable in-store banners promoting their store brand and a new opening, print-ready.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design bold large-format banners that stay readable from across your store and highlight your new opening. I'll deliver print-ready artwork matched to your brand colours and logo. Would you like to share your brand assets and the key message?",
     "practice": {
-     "q": "What does the client REALLY need from this graphic?",
+     "q": "What does the client REALLY need a banner to do for shoppers standing across the store?",
      "options": [
-      "A flashy, colourful party poster",
-      "A polished, on-brand post that honours the director professionally",
-      "A long printed letter to hand out"
+      "Show every product detail in small text",
+      "Be readable at a glance and promote the opening",
+      "Look like a photo with no words"
      ],
      "right": 1,
-     "why": "The brief asks for elegant and corporate, not loud. The post has to feel warm yet professional, sized for social media, and ready to publish without edits.",
-     "need": "I'll create an elegant, brand-aligned birthday post sized for Instagram and Facebook, ready to publish.",
+     "why": "Banners are read from metres away, so one headline and one clear offer matter more than detail. Keep text huge, the brand clear, and the message simple.",
+     "need": "I'll design bold, distance-readable banners that promote your store and new opening, print-ready.",
      "keys": [
-      "elegant",
-      "corporate",
-      "social media"
+      "large",
+      "distance",
+      "new opening"
      ]
     }
    },
@@ -284,7 +283,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 153,
+    "bids": 173,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -352,7 +351,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 39,
+    "bids": 40,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -386,7 +385,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 77,
+    "bids": 80,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -420,7 +419,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 112,
+    "bids": 114,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -522,7 +521,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 64,
+    "bids": 65,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -556,7 +555,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 136,
+    "bids": 138,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -590,7 +589,7 @@
     "min": 30,
     "max": 100,
     "cur": "USD",
-    "bids": 183,
+    "bids": 182,
     "posted": "2026-12-17T18:47:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Modern-Funk-Soul-Band-Branding",
@@ -624,7 +623,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 64,
+    "bids": 66,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -658,7 +657,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 107,
+    "bids": 110,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -726,7 +725,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 53,
+    "bids": 52,
     "posted": "2026-12-17T08:20:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/real-estate/Professional-Commercial-Property",
@@ -760,7 +759,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-16T23:26:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist",
@@ -792,7 +791,7 @@
     "title": "Long-Term Designer for Austrian Brand",
     "brief": "**Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austrian company specializing in the collection of deposit bottles and cans from private and business customers. We are looking for a creative, professional and reliable graphic designer for long-term cooperation. **Required design services:** - Flyers and brochures - Instagram and Facebook posts - Social media stories - Advertising banners and posters - Promotional vouchers - Marketing campaign designs - Print and digital advertising materials **Design requirements:** - Modern, professional and creative designs - Consistent corporate identity - Primary brand colors: blue, dark blue and white - All ad",
     "min": 32,
-    "max": 268,
+    "max": 267,
     "cur": "USD",
     "bids": 132,
     "posted": "2026-12-16T12:21:48.000Z",
@@ -828,7 +827,7 @@
     "min": 6,
     "max": 6,
     "cur": "USD",
-    "bids": 52,
+    "bids": 51,
     "posted": "2026-12-16T11:45:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
@@ -862,7 +861,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 119,
+    "bids": 117,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design",
@@ -896,7 +895,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 80,
+    "bids": 81,
     "posted": "2026-12-16T04:50:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/menu-design/Elegant-Cafe-Menu-Design-40869092",
@@ -930,7 +929,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 67,
+    "bids": 68,
     "posted": "2026-12-15T18:25:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Business-Logo-aur-Branding-Design",
@@ -960,22 +959,52 @@
   ],
   "cv": [
    {
+    "id": "40877948",
+    "title": "Professional Administrative Resume Creation",
+    "brief": "I need a polished, professional, and well-organized resume tailored for Administrative or office support positions. I am applying for my first office role, so the resume should present my transferable strengths honestly while making a strong first impression. Please emphasize my Office software and computer skills using clear, impactful language. The final resume should be accurate, easy to read, professionally formatted, and suitable for multiple office and business opportunities.",
+    "min": 135,
+    "max": 406,
+    "cur": "USD",
+    "bids": 18,
+    "posted": "2026-12-21T16:15:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a professional, well-organized first resume for admin/office support roles, highlighting office software and computer skills.",
+    "lesson": "cv3",
+    "skill": "Making your strongest skills impossible to miss",
+    "pitch": "Hi, I read your brief for a first admin resume that highlights office software and computer skills. I'll create a clean, honest one-page resume that puts your Word, Excel and computer strengths right at the top. Would you like me to start with your work history or your skills list?",
+    "practice": {
+     "q": "What does the client most need from this resume?",
+     "options": [
+      "A resume that lists only past job titles",
+      "A clear, honest resume highlighting office software skills",
+      "A cover letter written in a formal tone"
+     ],
+     "right": 1,
+     "why": "Good work. The client wants transferable strengths shown honestly and office software skills front and center. Lead with those, and keep the layout clean and easy to scan.",
+     "need": "I'll build you a clean, honest first resume that puts your office software skills front and centre.",
+     "keys": [
+      "office software",
+      "computer skills",
+      "first office role"
+     ]
+    }
+   },
+   {
     "id": "40877815",
     "title": "Polish My Office Resume",
     "brief": "I need help creating a polished, professional resume for office or business roles. I plan to use it for several jobs within the same field, so the content should be adaptable while clearly presenting my experience, skills, and value. The main focus is writing or improving the wording throughout the resume. I need clear, effective language that strengthens my professional summary, work experience, and achievements without overstating anything. The final deliverable should be a well-written, ready-to-use resume with a clean, logical structure.",
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 87,
+    "bids": 129,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a polished, adaptable office/business resume that clearly shows experience and skills without overstating.",
-    "lesson": "cv2",
-    "skill": "Matching the resume to the job's real goal",
-    "pitch": "Hi, I read your brief and I can write a clean, adaptable office resume that shows your real experience and skills clearly, without overstating anything. I'll tighten your summary, work experience, and achievements so you can reuse it across roles.",
     "practice": {
      "q": "What does the client REALLY need from this resume?",
      "options": [
@@ -991,7 +1020,11 @@
       "resume",
       "adaptable"
      ]
-    }
+    },
+    "lesson": "cv2",
+    "skill": "Matching the resume to the job's real goal",
+    "pitch": "Hi, I read your brief and I can write a clean, adaptable office resume that shows your real experience and skills clearly, without overstating anything. I'll tighten your summary, work experience, and achievements so you can reuse it across roles.",
+    "ai": true
    },
    {
     "id": "40874291",
@@ -1034,7 +1067,7 @@
     "min": 135,
     "max": 406,
     "cur": "USD",
-    "bids": 50,
+    "bids": 52,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1066,7 +1099,7 @@
     "title": "Two ATS-Friendly UK CVs",
     "brief": "I need two professional, ATS-friendly CVs written in a UK style for customer service and administration roles. I have some relevant experience of up to three years, and the CVs should present my background clearly to improve my chances of being shortlisted. Please create one strong general CV suitable for a range of customer service and administration vacancies, plus a second CV tailored to a specific job advert that I will provide. Both documents should use relevant UK job-market keywords, clear formatting, and achievement-focused content while remaining easy for applicant tracking systems to scan.",
     "min": 26,
-    "max": 320,
+    "max": 319,
     "cur": "USD",
     "bids": 78,
     "posted": "2026-12-17T20:45:16.000Z",
@@ -1138,16 +1171,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 53,
+    "bids": 57,
     "posted": "2026-12-20T23:24:59.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants Instagram, TikTok, Facebook and YouTube posts for 4 brands, aiming for maximum reach, for $47/month total.",
-    "lesson": "ig5",
-    "skill": "Writing posts that reach the widest audience",
-    "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
     "practice": {
      "q": "What does the client most need you to focus on?",
      "options": [
@@ -1163,7 +1192,11 @@
       "reach",
       "four"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Writing posts that reach the widest audience",
+    "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
+    "ai": true
    },
    {
     "id": "40874459",
@@ -1442,7 +1475,7 @@
     "title": "Claim An Inactive Instagram Username -- 2",
     "brief": "I need someone to help me claim an existing username for a new account.",
     "min": 32,
-    "max": 268,
+    "max": 267,
     "cur": "USD",
     "bids": 23,
     "posted": "2026-12-15T08:42:39.000Z",
