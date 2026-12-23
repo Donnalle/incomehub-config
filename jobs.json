@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 19
+    "got": 14
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 24
+    "got": 25
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 18
+    "got": 16
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 33
+    "got": 35
    },
    {
     "svc": "cv",
@@ -172,13 +172,13 @@
    ]
   },
   "reasons": {
-   "excluded": 134,
-   "not english": 12,
-   "off-topic": 823,
-   "kept": 57,
-   "too big": 37,
-   "old": 2,
-   "scam": 6,
+   "off-topic": 840,
+   "excluded": 120,
+   "not english": 7,
+   "kept": 55,
+   "too big": 26,
+   "old": 3,
+   "scam": 13,
    "expert": 2
   },
   "ownerKeys": null,
@@ -224,10 +224,10 @@
    "ok": 20,
    "fail": 0,
    "lastError": null,
-   "dropped": 17
+   "dropped": 18
   }
  },
- "updated": "2026-12-23T05:58:16.901Z",
+ "updated": "2026-12-23T13:45:00.519Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,9 +237,9 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 20,
-  "cv": 6,
-  "ig": 13
+  "wf": 18,
+  "cv": 7,
+  "ig": 12
  },
  "services": {
   "wf": [
@@ -250,7 +250,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 44,
+    "bids": 48,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -284,7 +284,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 81,
+    "bids": 87,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -318,7 +318,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 200,
+    "bids": 203,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -391,11 +391,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a modern, luxurious sales brochure for apartments: photos, features, floor plans, sizes, and a location map with nearby amenities.",
-    "lesson": "wf5",
-    "skill": "Leading with the strongest selling point",
-    "pitch": "I'd love to design your luxury apartment brochure. I'll create a clean, modern layout that puts your best photos and key features first, with clear floor plans and a location map of nearby amenities. Would you like to share the photos and apartment details to get started?",
     "practice": {
      "q": "Which part of the brief matters most for selling these apartments, and why?",
      "options": [
@@ -411,7 +407,11 @@
       "floor plans",
       "location map"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Leading with the strongest selling point",
+    "pitch": "I'd love to design your luxury apartment brochure. I'll create a clean, modern layout that puts your best photos and key features first, with clear floor plans and a location map of nearby amenities. Would you like to share the photos and apartment details to get started?",
+    "ai": true
    },
    {
     "id": "40875886",
@@ -454,7 +454,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 89,
+    "bids": 90,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -590,7 +590,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 68,
+    "bids": 69,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -854,77 +854,43 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I'd love to help fill your crafts workshop seats. I'll design eye-catching flyers for local shops and write Facebook and Instagram posts with a clear call to book. Would you like to see a sample flyer for your next session?",
     "ai": true
-   },
-   {
-    "id": "40869740",
-    "title": "Long-Term Designer for Austrian Brand",
-    "brief": "**Professional Graphic Designer for an Austrian Company – Long-Term Cooperation** We are an Austrian company specializing in the collection of deposit bottles and cans from private and business customers. We are looking for a creative, professional and reliable graphic designer for long-term cooperation. **Required design services:** - Flyers and brochures - Instagram and Facebook posts - Social media stories - Advertising banners and posters - Promotional vouchers - Marketing campaign designs - Print and digital advertising materials **Design requirements:** - Modern, professional and creative designs - Consistent corporate identity - Primary brand colors: blue, dark blue and white - All ad",
-    "min": 32,
-    "max": 267,
-    "cur": "USD",
-    "bids": 134,
-    "posted": "2026-12-16T12:21:48.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Long-Term-Designer-for-Austrian",
-    "beginner": false,
-    "summary": "Austrian bottle/can deposit firm wants a long-term graphic designer for flyers, social posts, banners and vouchers in blue/white branding.",
-    "practice": {
-     "q": "What does the client really need from this long-term role?",
-     "options": [
-      "One-off logo design only",
-      "Consistent branded materials across all channels",
-      "Hiring a team to run their ad campaigns"
-     ],
-     "right": 1,
-     "why": "The brief asks for a repeatable, consistent corporate look across many formats, not a single piece. Notice the words 'long-term' and 'consistent identity'. That signals they want a reliable designer who keeps the brand uniform everywhere.",
-     "need": "I'll keep your blue and white branding consistent across every flyer, post and banner.",
-     "keys": [
-      "consistent",
-      "blue",
-      "long-term"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client and matching the brand look",
-    "pitch": "Hello, I saw your need for a reliable designer for flyers, social posts and banners. I'll keep your blue and white branding consistent across every piece I deliver, and I can send a sample layout for one flyer first. Would that be a useful starting point for you?",
-    "ai": true
-   },
-   {
-    "id": "40869688",
-    "title": "Thumbnail design -- 2",
-    "brief": "I need a professionally designed printed flyer or poster for an event. The design should clearly feature the event date, time, location, and ticket details in an engaging, easy-to-read layout. Please provide a print-ready final file with suitable resolution and formatting for professional printing.",
-    "min": 6,
-    "max": 6,
-    "cur": "USD",
-    "bids": 55,
-    "posted": "2026-12-16T11:45:55.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/indesign/Thumbnail-design",
-    "beginner": true,
-    "summary": "Client wants a print-ready event flyer/poster with clear date, time, location and ticket details in an engaging layout.",
-    "practice": {
-     "q": "What does the client REALLY need the flyer to achieve?",
-     "options": [
-      "Look artistic and unique to impress",
-      "Make date, time, place and tickets instantly clear",
-      "Fit as much event info as possible on one page"
-     ],
-     "right": 1,
-     "why": "The brief is about information getting across fast. A flyer that is pretty but leaves people unsure when, where, or how to get tickets fails the client, so clarity of those four details must come first in your layout.",
-     "need": "I'll design a clean, print-ready flyer that makes your date, time, venue and tickets impossible to miss.",
-     "keys": [
-      "date",
-      "time",
-      "tickets"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a print-ready flyer where your event date, time, location and ticket details stand out at a glance. I'll deliver a high-resolution print file with proper bleed and CMYK-ready formatting. Would you like to share the event details and your preferred colours?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40880732",
+    "title": "Resume for Operations Coordination Roles",
+    "brief": "I need a polished, professional resume tailored for a transition into a Project or operations coordination role within the office or administration field. My current experience may be in a different type of office role, so I need the resume to clearly highlight transferable skills such as organization, communication, scheduling, documentation, stakeholder coordination, problem-solving, and administrative support. Please structure the content to align with project and operations coordination job requirements while keeping it accurate and easy for recruiters and ATS systems to review. The final deliverable should be an editable resume in Word format and a polished PDF version.",
+    "min": 20,
+    "max": 150,
+    "cur": "USD",
+    "bids": 39,
+    "posted": "2026-12-23T13:35:45.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/project-management/Resume-for-Operations-Coordination-Roles",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a polished resume to move into project or operations coordination, highlighting transferable admin skills.",
+    "lesson": "cv3",
+    "skill": "Leading with transferable skills, not old job titles",
+    "pitch": "Hi, I read that you're moving into project and operations coordination. I can rebuild your resume so your scheduling, documentation and stakeholder skills lead the page, in an ATS-friendly format. You'll get an editable Word file and a polished PDF. Would you like to see a sample section first?",
+    "practice": {
+     "q": "The client's current role is in a different office field. What is the real goal of this resume?",
+     "options": [
+      "Show a full career history in detail",
+      "Reframe transferable skills for coordination roles",
+      "Make it as short as possible for ATS"
+     ],
+     "right": 1,
+     "why": "Good call. The client is changing fields, so the resume has to lead with transferable skills like scheduling, documentation and stakeholder coordination, not a list of past duties. Recruiters should see the new target role at a glance.",
+     "need": "I'll rework your resume so your organizing and coordination skills lead, in ATS-friendly Word and PDF.",
+     "keys": [
+      "transferable",
+      "coordination",
+      "word"
+     ]
+    }
+   },
    {
     "id": "40877948",
     "title": "Professional Administrative Resume Creation",
@@ -1034,7 +1000,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 55,
+    "bids": 56,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1132,13 +1098,47 @@
   ],
   "ig": [
    {
+    "id": "40880476",
+    "title": "Social Media Brand Awareness Graphics",
+    "brief": "I'm looking for a talented graphic designer to create engaging social media posts and stories. The designs will be used on Instagram, Facebook, and LinkedIn, primarily to build brand awareness. Ideal skills and experience: - Proven experience in creating visually appealing social media graphics - Strong understanding of brand development and visual storytelling - Proficiency in design software (e.g., Adobe Photoshop, Illustrator) - Ability to tailor designs for different social media platforms - Creative mindset with a keen eye for aesthetics - Experience with design trends and audience engagement strategies Please include samples of previous work related to social media brand awareness.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 52,
+    "posted": "2026-12-23T09:44:33.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Brand-Awareness-Graphics",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a graphic designer to create social media posts and stories for Instagram, Facebook and LinkedIn to build brand awareness, plus portfolio samples.",
+    "lesson": "ig5",
+    "skill": "Showing skill when you have no portfolio yet",
+    "pitch": "Hi, I saw you need social media graphics to build brand awareness on Instagram, Facebook and LinkedIn. I'd love to create 3 sample posts for your brand so you can judge my style before we work together. Would you like me to send them over?",
+    "practice": {
+     "q": "The client asks for 'samples of previous work' but a beginner has none yet. What is the smartest way to handle that in the pitch?",
+     "options": [
+      "Claim experience you don't have yet",
+      "Offer a few sample posts made for this brand",
+      "Skip the pitch entirely"
+     ],
+     "right": 1,
+     "why": "Beginners can't fake a portfolio, but they can show their skill by making a few free sample posts for this brand. That proves more than old work would, and it shows you understand their need.",
+     "need": "I'll create 3 sample brand posts for your Instagram and LinkedIn so you can see my style first.",
+     "keys": [
+      "brand",
+      "awareness",
+      "instagram"
+     ]
+    }
+   },
+   {
     "id": "40879631",
     "title": "Canva Children’s Book PDF Layout",
     "brief": "I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and create a print-ready 8.5 × 8.5 inch PDF for a children’s book. The PDF should include only the 24 illustration pages, with no story text, page numbers, or cover page. Please follow my layout guide carefully and ensure every page is correctly sized, clear, and ready for printing.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 280,
+    "bids": 325,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1172,7 +1172,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 36,
+    "bids": 48,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1206,7 +1206,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 59,
+    "bids": 68,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1234,81 +1234,13 @@
     "ai": true
    },
    {
-    "id": "40879233",
-    "title": "Photoshop Social Media & Print Designer",
-    "brief": "Need Photoshop Expert for Social Media Designs, and Print. Please NO CANVA, NO Ai Flyers. Send your work samples and rate per flyer. Thanks",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 168,
-    "posted": "2026-12-22T13:25:47.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Photoshop-Social-Media-Print-Designer",
-    "beginner": false,
-    "summary": "Client wants a Photoshop expert for social media designs and print work, rejecting Canva and AI-generated flyers, and asks for work samples and per-flyer rates.",
-    "practice": {
-     "q": "What does the client REALLY need beyond 'Photoshop designs'?",
-     "options": [
-      "Cheapest possible flyers, any tool",
-      "Hand-built Photoshop designs with real craft",
-      "Templates from Canva, edited quickly"
-     ],
-     "right": 1,
-     "why": "The brief explicitly bans Canva and AI flyers, so they want original, hand-built Photoshop work. Show that craft in your samples, not just a rate.",
-     "need": "I'll build original Photoshop social and print designs, with no Canva or AI templates.",
-     "keys": [
-      "photoshop",
-      "social",
-      "print"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Showing hand-built craft the client can verify",
-    "pitch": "Hi, I saw you need Photoshop designs for social media and print, with no Canva or AI flyers. I build every layout by hand, from scratch, with clean type and clear offers. I can send a few original samples and my per-flyer rate today. Would that work for your first project?",
-    "ai": true
-   },
-   {
-    "id": "40879031",
-    "title": "Create Three Instagram Reels",
-    "brief": "I need 3 Instagram Reels created from my videos using simple, clean cuts. Please add background music only, with no captions. The final reels should be formatted for Instagram and delivered ready to post.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 60,
-    "posted": "2026-12-22T11:02:25.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/video-editing/Create-Three-Instagram-Reels",
-    "beginner": true,
-    "summary": "Client wants 3 Instagram Reels cut from their existing videos, with simple clean cuts, background music only, no captions, ready to post.",
-    "practice": {
-     "q": "What does the client actually need delivered, and what do they NOT want added?",
-     "options": [
-      "Three finished vertical reels with music, no captions",
-      "Three reels with captions and a voiceover added",
-      "Three long-form videos edited for YouTube"
-     ],
-     "right": 0,
-     "why": "Read the brief closely: the key constraints are three reels, music only, and no captions. Naming the exact deliverable and what's excluded shows you understood the job and avoids costly revisions.",
-     "need": "I'll cut your videos into three clean, music-backed Reels, formatted for Instagram and ready to post.",
-     "keys": [
-      "three reels",
-      "background music",
-      "ready to post"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Matching the deliverable exactly to the brief",
-    "pitch": "Hi, I'd love to help with your three Instagram Reels. I'll cut your videos into clean, simple edits with background music only, no captions, formatted for Instagram and delivered ready to post. Would you like me to start with a sample reel?",
-    "ai": true
-   },
-   {
     "id": "40876851",
     "title": "Social Media Outreach for Four Brands -- 2",
     "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 58,
+    "bids": 56,
     "posted": "2026-12-20T23:24:59.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four",
@@ -1347,11 +1279,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Brand-Awareness-Social-Media",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants one visually engaging social ad that builds brand awareness and clearly communicates their brand message, delivered in a cross-platform format.",
-    "lesson": "ig5",
-    "skill": "Making the brand message impossible to miss",
-    "pitch": "Hi, I read your brief for a brand awareness ad and I can create one bold, clean design that puts your brand and core message front and center for social feeds. I'll deliver it sized for Instagram, Facebook, and Stories, ready to post. Which brand colours and logo should I work with?",
     "practice": {
      "q": "What does the client REALLY need from this ad?",
      "options": [
@@ -1367,7 +1295,11 @@
       "awareness",
       "visually"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the brand message impossible to miss",
+    "pitch": "Hi, I read your brief for a brand awareness ad and I can create one bold, clean design that puts your brand and core message front and center for social feeds. I'll deliver it sized for Instagram, Facebook, and Stories, ready to post. Which brand colours and logo should I work with?",
+    "ai": true
    },
    {
     "id": "40874459",
@@ -1444,7 +1376,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 51,
+    "bids": 52,
     "posted": "2026-12-18T15:27:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
@@ -1551,11 +1483,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/branding/Social-Media-Content-Creator",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a content writer for Instagram and Facebook posts that build brand awareness, with visual sense and shareable content.",
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal: writing for awareness",
-    "pitch": "I'd love to help your brand get noticed on Instagram and Facebook. I'll write short, shareable captions paired with clear visual ideas, built around your brand awareness goal. Would you like me to send a sample post for your brand first?",
     "practice": {
      "q": "What is the primary goal these posts must achieve for the client?",
      "options": [
@@ -1571,7 +1499,11 @@
       "awareness",
       "shareable"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal: writing for awareness",
+    "pitch": "I'd love to help your brand get noticed on Instagram and Facebook. I'll write short, shareable captions paired with clear visual ideas, built around your brand awareness goal. Would you like me to send a sample post for your brand first?",
+    "ai": true
    }
   ]
  }
