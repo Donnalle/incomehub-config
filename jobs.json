@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 32
+    "got": 29
    },
    {
     "svc": "cv",
@@ -114,12 +114,12 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 50
+    "got": 49
    },
    {
     "svc": "ig",
     "skills": 4,
-    "got": 1
+    "got": 0
    },
    {
     "svc": "ig",
@@ -172,11 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 850,
-   "excluded": 112,
-   "kept": 53,
+   "kept": 54,
+   "off-topic": 823,
+   "excluded": 113,
    "not english": 7,
-   "too big": 21,
+   "too big": 19,
+   "old": 1,
    "scam": 10,
    "expert": 2
   },
@@ -223,10 +224,10 @@
    "ok": 18,
    "fail": 0,
    "lastError": null,
-   "dropped": 15
+   "dropped": 14
   }
  },
- "updated": "2026-12-23T22:54:16.630Z",
+ "updated": "2026-12-24T06:00:06.541Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +237,114 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 20,
-  "cv": 7,
-  "ig": 11
+  "wf": 22,
+  "cv": 6,
+  "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40881407",
+    "title": "Event Poster Photo Update",
+    "brief": "I need an existing event poster edited by replacing or adding photos. I will provide the new photos to use. Please integrate them cleanly into the current design while maintaining a polished, professional look.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 43,
+    "posted": "2026-12-24T02:59:20.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an existing event poster updated by swapping in or adding their own new photos, cleanly integrated with a polished look.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: confirming exactly what to change and what to keep",
+    "pitch": "Hi, I saw you need new photos placed into your existing event poster. I can swap them in while keeping your layout, spacing and text exactly as they are, so it looks polished and professional. Could you send the original poster file and the new photos?",
+    "practice": {
+     "q": "What is the client REALLY asking for when they send the new photos?",
+     "options": [
+      "Create a brand new poster design from scratch",
+      "Replace or add their photos into the existing layout",
+      "Rewrite the event text and dates on the poster"
+     ],
+     "right": 1,
+     "why": "They already have a design they like. Your job is to slot their new photos into it neatly, matching lighting, crop and spacing, not to redesign it. Ask for the original file and keep the layout intact.",
+     "need": "I'll swap in your new photos and keep your poster's layout looking clean and professional.",
+     "keys": [
+      "new photos",
+      "existing poster",
+      "polished look"
+     ]
+    }
+   },
+   {
+    "id": "40881349",
+    "title": "Modern Elegant Restaurant Menu Design",
+    "brief": "I need a modern and elegant printed menu designed for restaurant tables. The design should look polished, easy to read, and suitable for a professional dining setting. Please include high-quality pictures only for food categories or featured dishes, while keeping the rest of the layout clean and well organized. The final design should be ready for print, with properly formatted files suitable for professional printing.",
+    "min": 21,
+    "max": 174,
+    "cur": "USD",
+    "bids": 192,
+    "posted": "2026-12-24T01:49:39.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a modern, elegant printed restaurant menu for dining tables, with food photos only for categories or featured dishes, print-ready files.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and reading what they actually need",
+    "pitch": "Hi, I'd love to design your restaurant menu. I'll create a clean, elegant layout with photos only for your featured dishes, so it's easy to read at the table. I'll deliver print-ready files ready for your printer. Would you like to see a sample layout first?",
+    "practice": {
+     "q": "What does the client REALLY need from this menu design?",
+     "options": [
+      "Fancy decoration on every page",
+      "Clean, easy-to-read layout that sells the food",
+      "Lots of photos of every single dish"
+     ],
+     "right": 1,
+     "why": "The brief asks for polished, easy to read, and well organized. Photos are limited to featured dishes, so restraint and clarity matter more than decoration. Print-ready files matter too.",
+     "need": "I'll design a clean, elegant print-ready menu with photos only for featured dishes.",
+     "keys": [
+      "elegant",
+      "print-ready",
+      "featured dishes"
+     ]
+    }
+   },
+   {
+    "id": "40881330",
+    "title": "Modern Birthday Flyer Design",
+    "brief": "I need a modern and simple birthday flyer designed. The flyer should clearly include the name, age, date, time, and location. Please provide a polished, visually appealing design suitable for sharing digitally or printing.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 106,
+    "posted": "2026-12-24T01:28:28.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a modern, simple birthday flyer with name, age, date, time and location, polished for digital sharing or print.",
+    "lesson": "wf4",
+    "skill": "Briefing the client",
+    "pitch": "Hi! I'd love to design your modern birthday flyer. I'll make the name, age, date, time and location clear and easy to read, in a clean layout ready for WhatsApp or print. Would you like a colour theme that matches the party?",
+    "practice": {
+     "q": "Which detail is most important to make the flyer useful to guests?",
+     "options": [
+      "The client's favourite colour",
+      "Date, time and location clearly visible",
+      "A long paragraph about the party"
+     ],
+     "right": 1,
+     "why": "Guests need the date, time and place fast. Make those the largest, clearest text so the flyer does its job at a glance.",
+     "need": "I'll design a clean birthday flyer with name, age, date, time and location easy to read.",
+     "keys": [
+      "name",
+      "date",
+      "location"
+     ]
+    }
+   },
    {
     "id": "40881025",
     "title": "Playful A3 Event Poster Design",
@@ -249,16 +352,12 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 61,
+    "bids": 74,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a bright, playful A3 event poster where date, time, and location stand out most, print-ready.",
-    "lesson": "wf4",
-    "skill": "Making the key event info impossible to miss",
-    "pitch": "Hi! I read your brief for a playful A3 event poster. I'll make the date, time and location the boldest, easiest-to-spot part of a bright, colourful design, set up at print-ready resolution. Would you like to share the event details and any colours you love?",
     "practice": {
      "q": "What does the client REALLY need the poster to do first?",
      "options": [
@@ -274,7 +373,11 @@
       "time",
       "location"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Making the key event info impossible to miss",
+    "pitch": "Hi! I read your brief for a playful A3 event poster. I'll make the date, time and location the boldest, easiest-to-spot part of a bright, colourful design, set up at print-ready resolution. Would you like to share the event details and any colours you love?",
+    "ai": true
    },
    {
     "id": "40880842",
@@ -283,16 +386,12 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 82,
+    "bids": 88,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a brochure for their coaching institute promoting exam prep courses and past student success stories to attract school students and parents.",
-    "lesson": "wf4",
-    "skill": "Briefing the client on what the flyer must achieve",
-    "pitch": "Hello, I'd like to design the brochure for your coaching institute. I'll create a clean layout that puts your exam courses and student success stories up front, so parents see the results and want to enrol. Would you like to share your course list and a few success stories to start?",
     "practice": {
      "q": "What does the client REALLY need the brochure to achieve?",
      "options": [
@@ -308,7 +407,11 @@
       "exam",
       "success"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client on what the flyer must achieve",
+    "pitch": "Hello, I'd like to design the brochure for your coaching institute. I'll create a clean layout that puts your exam courses and student success stories up front, so parents see the results and want to enrol. Would you like to share your course list and a few success stories to start?",
+    "ai": true
    },
    {
     "id": "40879159",
@@ -317,7 +420,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 50,
+    "bids": 51,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -385,7 +488,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 206,
+    "bids": 208,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -487,7 +590,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 42,
+    "bids": 43,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -623,7 +726,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 82,
+    "bids": 83,
     "posted": "2026-12-18T13:31:57.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
@@ -759,7 +862,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 76,
+    "bids": 78,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -827,7 +930,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 50,
+    "bids": 52,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -887,40 +990,6 @@
     "skill": "Briefing the client: knowing what the flyer must achieve",
     "pitch": "Hi, I saw your brief for a commercial property brochure. I'll design a clean, eye-catching layout that puts the size, layout and key features up front so buyers get the facts fast. Would you like to see a sample layout first?",
     "ai": true
-   },
-   {
-    "id": "40870488",
-    "title": "Craft Workshop Marketing Specialist",
-    "brief": "I'm looking for a marketing expert to help boost sign-ups for my crafts workshop, targeting adults interested in crafts. Key Responsibilities: - Create engaging content for Facebook and Instagram. - Post on local community websites and groups. - Design and distribute flyers and posters for local shops. Ideal Skills & Experience: - Proven track record in increasing event sign-ups. - Strong knowledge of social media marketing. - Excellent graphic design skills for promotional materials. - Familiarity with local community dynamics.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 86,
-    "posted": "2026-12-16T23:26:38.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Craft-Workshop-Marketing-Specialist",
-    "beginner": false,
-    "summary": "Client wants a marketer to grow sign-ups for a crafts workshop via Facebook/Instagram posts, local groups, and flyers for shops.",
-    "practice": {
-     "q": "What does the client REALLY need most: more followers, or more people signing up for the workshop?",
-     "options": [
-      "More social media followers overall",
-      "More workshop sign-ups from local adults",
-      "A brand logo and colour scheme"
-     ],
-     "right": 1,
-     "why": "Sign-ups are the goal, not likes or followers. Every post and flyer should push people toward booking a seat. Measure success by registrations, not reach.",
-     "need": "I'll create flyers and posts that make booking a workshop seat clear and easy, starting with your next session.",
-     "keys": [
-      "sign-ups",
-      "crafts workshop",
-      "local"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help fill your crafts workshop seats. I'll design eye-catching flyers for local shops and write Facebook and Instagram posts with a clear call to book. Would you like to see a sample flyer for your next session?",
-    "ai": true
    }
   ],
   "cv": [
@@ -936,11 +1005,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a fully human-written, editable CV for a Social Sciences/Humanities PhD application, with no publications, showcasing work experience and skills.",
-    "lesson": "cv3",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for a human-written PhD CV in Social Sciences or Humanities. I'll turn your work experience and skills into a clean, editable CV that presents you strongly without publications. Could you share your current CV and a short summary of your background?",
     "practice": {
      "q": "What does the client REALLY need from this CV, given they have no publications?",
      "options": [
@@ -956,7 +1021,11 @@
       "cv",
       "human-written"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for a human-written PhD CV in Social Sciences or Humanities. I'll turn your work experience and skills into a clean, editable CV that presents you strongly without publications. Could you share your current CV and a short summary of your background?",
+    "ai": true
    },
    {
     "id": "40877948",
@@ -999,7 +1068,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 156,
+    "bids": 157,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1127,43 +1196,43 @@
     "skill": "Matching a CV to the job advert's keywords",
     "pitch": "Hi, I can help you get two UK-style CVs ready: a general one for customer service and admin roles, and one tailored to your specific advert. Both will be clearly formatted and easy for applicant tracking systems to read, with achievement-focused content from your three years of experience.",
     "ai": true
-   },
-   {
-    "id": "40870455",
-    "title": "Data Analyst Resume Preparation",
-    "brief": "I am pursuing a BCA with an A++ aggregate and need help with resume and job preparation for data analysis roles. Please create a professional, ATS-friendly resume that highlights my Skills in Excel, SQL, and Power BI. The resume should present my BCA education, relevant technical strengths, and any applicable academic or practical experience clearly for entry-level data analyst opportunities.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 38,
-    "posted": "2026-12-16T23:00:24.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation",
-    "beginner": false,
-    "summary": "Client wants an ATS-friendly entry-level resume for data analyst roles, showing BCA, Excel, SQL, and Power BI.",
-    "practice": {
-     "q": "What does the client really need from this resume?",
-     "options": [
-      "A generic CV listing every skill they have",
-      "An ATS-friendly resume that makes Excel, SQL and Power BI easy to spot",
-      "A full portfolio website with live dashboards"
-     ],
-     "right": 1,
-     "why": "Good call: the client is entry-level, so the resume must be scannable by ATS software and show their BCA plus the three named tools clearly. Don't pad it with everything; lead with what data analyst recruiters search for.",
-     "need": "I'll build an ATS-friendly resume that puts your BCA, Excel, SQL and Power BI front and center.",
-     "keys": [
-      "ats-friendly",
-      "excel",
-      "power bi"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for an entry-level data analyst resume built around your BCA, Excel, SQL and Power BI. I'll structure it to be ATS-friendly, with skills and projects easy for recruiters to scan. Would you like me to start with your education section or your technical skills?",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40881444",
+    "title": "Beautiful Social Media Graphics",
+    "brief": "I need a set of beautiful, eye-catching social media graphics designed for Instagram and Facebook. The visuals should feel polished, engaging, and suitable for each platform’s format. Please provide the final designs in high-resolution, ready-to-post formats, along with editable source files.",
+    "min": 16,
+    "max": 135,
+    "cur": "USD",
+    "bids": 68,
+    "posted": "2026-12-24T03:42:41.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Beautiful-Social-Media-Graphics",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants polished, eye-catching Instagram and Facebook graphics in platform-correct sizes, delivered high-res plus editable source files.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need eye-catching Instagram and Facebook graphics. I'll design a set sized correctly for each platform, with a clear message in every post, and deliver high-resolution files plus editable sources. Would you like to see a sample of my layouts first?",
+    "practice": {
+     "q": "What does the client REALLY need beyond 'pretty' graphics?",
+     "options": [
+      "Just attractive colours and fonts",
+      "Posts that suit each platform and drive action",
+      "The cheapest design possible"
+     ],
+     "right": 1,
+     "why": "Beautiful alone isn't enough. Each post needs the right format for each platform and a clear message that makes people act. Pretty graphics that ignore the platform will underperform, so design for both looks and purpose.",
+     "need": "I'll make platform-sized posts that look polished and carry a clear message.",
+     "keys": [
+      "instagram",
+      "facebook",
+      "editable"
+     ]
+    }
+   },
    {
     "id": "40880476",
     "title": "Social Media Brand Awareness Graphics",
@@ -1171,7 +1240,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 64,
+    "bids": 69,
     "posted": "2026-12-23T09:44:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Brand-Awareness-Graphics",
@@ -1205,7 +1274,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 343,
+    "bids": 344,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1239,7 +1308,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 50,
+    "bids": 51,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1409,7 +1478,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 46,
+    "bids": 47,
     "posted": "2026-12-18T23:45:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
@@ -1477,7 +1546,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 72,
+    "bids": 73,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
@@ -1511,7 +1580,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-17T14:48:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-Network-Growth",
