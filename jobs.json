@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 17
+    "got": 18
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 22
+    "got": 21
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 17
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 29
+    "got": 28
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 49
+    "got": 46
    },
    {
     "svc": "ig",
@@ -172,14 +172,13 @@
    ]
   },
   "reasons": {
-   "kept": 54,
-   "off-topic": 823,
-   "excluded": 113,
-   "not english": 7,
-   "too big": 19,
-   "old": 1,
-   "scam": 10,
-   "expert": 2
+   "excluded": 145,
+   "off-topic": 789,
+   "kept": 55,
+   "not english": 6,
+   "too big": 26,
+   "scam": 8,
+   "expert": 5
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
-   "fail": 0,
-   "lastError": null,
-   "dropped": 14
+   "ok": 16,
+   "fail": 1,
+   "lastError": "no json: {\"model\":\"claude-haiku-5-5\",\"id\":\"msg_011CiLfAcYSqBTqNLo92GGmv\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[{\"type\":\"text\",\"text\":\"Looking at this brief, the core problem is that it asks a beginner to run promotions for a client using their own personal Android phone and personal phone number, wi",
+   "dropped": 12
   }
  },
- "updated": "2026-12-24T06:00:06.541Z",
+ "updated": "2026-12-24T13:49:59.230Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -238,11 +237,45 @@
  },
  "counts": {
   "wf": 22,
-  "cv": 6,
-  "ig": 12
+  "cv": 7,
+  "ig": 14
  },
  "services": {
   "wf": [
+   {
+    "id": "40881618",
+    "title": "Modern Birthday Invitation Design -- 2",
+    "brief": "I’m looking for a talented designer to craft a sleek, modern birthday invitation that feels fresh and sophisticated rather than playful or ornate. The project is strictly an invitation design—no accompanying posters or social posts this time—so all of our attention can be on perfecting a single, standout piece. Here’s what I have in mind: • A clean, contemporary layout that balances imagery and typography • A refined colour palette (think tasteful contrasts, nothing garish) • Print-ready and screen-ready files delivered on time, with the editable source included (AI or PSD) I’ll supply wording, any logos or photos you need, and a quick turnaround on feedback so we can keep momentum. In retur",
+    "min": 6,
+    "max": 11,
+    "cur": "USD",
+    "bids": 52,
+    "posted": "2026-12-24T06:39:24.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/invitation-design/Modern-Birthday-Invitation-Design-40881618",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a sleek, modern birthday invitation: clean layout, refined palette, print and screen files with editable AI/PSD source.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: pinning down exact deliverables",
+    "pitch": "I'd love to design your modern birthday invitation with a clean layout, refined colour contrast, and print and screen files plus the editable AI or PSD source. I can work fast on your feedback so we keep momentum. Would you like to share the wording and any logos or photos first?",
+    "practice": {
+     "q": "Which deliverables does the client actually want for this job?",
+     "options": [
+      "Invitation plus posters and social posts",
+      "One invitation, print and screen files, editable source",
+      "A full brand identity and social media kit"
+     ],
+     "right": 1,
+     "why": "The brief says invitation only, no posters or posts. Read the deliverables list closely so you don't overdeliver or miss the editable source file.",
+     "need": "I'll design a sleek, modern birthday invitation with print, screen and editable AI/PSD files.",
+     "keys": [
+      "birthday",
+      "invitation",
+      "editable"
+     ]
+    }
+   },
    {
     "id": "40881407",
     "title": "Event Poster Photo Update",
@@ -250,16 +283,12 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 43,
+    "bids": 62,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants an existing event poster updated by swapping in or adding their own new photos, cleanly integrated with a polished look.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming exactly what to change and what to keep",
-    "pitch": "Hi, I saw you need new photos placed into your existing event poster. I can swap them in while keeping your layout, spacing and text exactly as they are, so it looks polished and professional. Could you send the original poster file and the new photos?",
     "practice": {
      "q": "What is the client REALLY asking for when they send the new photos?",
      "options": [
@@ -275,7 +304,11 @@
       "existing poster",
       "polished look"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: confirming exactly what to change and what to keep",
+    "pitch": "Hi, I saw you need new photos placed into your existing event poster. I can swap them in while keeping your layout, spacing and text exactly as they are, so it looks polished and professional. Could you send the original poster file and the new photos?",
+    "ai": true
    },
    {
     "id": "40881349",
@@ -284,16 +317,12 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 192,
+    "bids": 253,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a modern, elegant printed restaurant menu for dining tables, with food photos only for categories or featured dishes, print-ready files.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and reading what they actually need",
-    "pitch": "Hi, I'd love to design your restaurant menu. I'll create a clean, elegant layout with photos only for your featured dishes, so it's easy to read at the table. I'll deliver print-ready files ready for your printer. Would you like to see a sample layout first?",
     "practice": {
      "q": "What does the client REALLY need from this menu design?",
      "options": [
@@ -309,7 +338,11 @@
       "print-ready",
       "featured dishes"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client and reading what they actually need",
+    "pitch": "Hi, I'd love to design your restaurant menu. I'll create a clean, elegant layout with photos only for your featured dishes, so it's easy to read at the table. I'll deliver print-ready files ready for your printer. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40881330",
@@ -318,16 +351,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 106,
+    "bids": 133,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a modern, simple birthday flyer with name, age, date, time and location, polished for digital sharing or print.",
-    "lesson": "wf4",
-    "skill": "Briefing the client",
-    "pitch": "Hi! I'd love to design your modern birthday flyer. I'll make the name, age, date, time and location clear and easy to read, in a clean layout ready for WhatsApp or print. Would you like a colour theme that matches the party?",
     "practice": {
      "q": "Which detail is most important to make the flyer useful to guests?",
      "options": [
@@ -343,7 +372,11 @@
       "date",
       "location"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client",
+    "pitch": "Hi! I'd love to design your modern birthday flyer. I'll make the name, age, date, time and location clear and easy to read, in a clean layout ready for WhatsApp or print. Would you like a colour theme that matches the party?",
+    "ai": true
    },
    {
     "id": "40881025",
@@ -352,7 +385,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 74,
+    "bids": 82,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -386,7 +419,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 88,
+    "bids": 94,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -420,7 +453,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 51,
+    "bids": 52,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -454,7 +487,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 89,
+    "bids": 90,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -488,7 +521,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 208,
+    "bids": 213,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -556,7 +589,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-20T09:18:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
@@ -658,7 +691,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 114,
+    "bids": 115,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -760,7 +793,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 69,
+    "bids": 71,
     "posted": "2026-12-18T13:21:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Logo-Banner-Design-40873611",
@@ -794,7 +827,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 143,
+    "bids": 144,
     "posted": "2026-12-17T19:04:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/brochure-design/Modern-Minimalist-Cafe-Menu",
@@ -862,7 +895,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 78,
+    "bids": 80,
     "posted": "2026-12-17T16:58:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Luxury-Jewellery-Shop-Flyer-Design",
@@ -896,7 +929,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 112,
+    "bids": 113,
     "posted": "2026-12-17T16:28:47.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Elegant-Cafe-Menu-Design",
@@ -930,7 +963,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 52,
+    "bids": 53,
     "posted": "2026-12-17T15:13:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Brand-Promotion-Design-Package",
@@ -956,43 +989,43 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I read your brief and I can build a matching flyer, poster, brochure and banner set using your brand colours and fonts, so the offer stands out everywhere. I'll deliver print-ready and web-ready files plus editable source files. Would you like me to start with a quick mockup of the flyer?",
     "ai": true
-   },
-   {
-    "id": "40871157",
-    "title": "Professional Commercial Property Brochure Design",
-    "brief": "I'm seeking a skilled designer to create an attractive and informative brochure for a commercial property aimed at attracting potential buyers. Key Requirements: - The brochure should be visually appealing and professionally designed. - It should prominently highlight the property size, layout, and features. Ideal Skills and Experience: - Proven graphic design experience, especially in real estate or commercial properties. - Strong portfolio showcasing previous brochure designs. - Ability to create layouts that effectively communicate complex information. - Attention to detail and creativity.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 53,
-    "posted": "2026-12-17T08:20:22.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/real-estate/Professional-Commercial-Property",
-    "beginner": true,
-    "summary": "Client wants an attractive, professional brochure for a commercial property that clearly shows size, layout, and features to attract buyers.",
-    "practice": {
-     "q": "What does the client REALLY need the brochure to do?",
-     "options": [
-      "Look pretty so it gets shared widely",
-      "Convince buyers by clearly presenting size, layout and features",
-      "List every detail of the building's history"
-     ],
-     "right": 1,
-     "why": "The brief is about attracting buyers, so the design must make the key facts (size, layout, features) quick to find and compelling. Pretty alone won't sell the property.",
-     "need": "I'll design a clear, eye-catching brochure that puts your property's size, layout and features front and centre.",
-     "keys": [
-      "size",
-      "layout",
-      "features"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: knowing what the flyer must achieve",
-    "pitch": "Hi, I saw your brief for a commercial property brochure. I'll design a clean, eye-catching layout that puts the size, layout and key features up front so buyers get the facts fast. Would you like to see a sample layout first?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40881948",
+    "title": "Student Resume for Business Internship",
+    "brief": "I need a polished student or internship resume tailored for Business, marketing, or finance opportunities. I already have my education details, projects, and volunteer work ready to share. Please create a clear, professional, applicant-friendly resume that highlights my relevant skills, academic background, projects, and volunteer experience in a strong format suitable for internship applications. The final deliverable should be an editable resume file and a PDF version.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 64,
+    "posted": "2026-12-24T11:56:32.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a polished student CV for business, marketing, or finance internships, built from their education, projects, and volunteer work.",
+    "lesson": "cv3",
+    "skill": "Structuring a CV that fits one page and gets skimmed",
+    "pitch": "Hi, I read your brief for a student CV for business and finance internships. I'll turn your education, projects, and volunteer work into a clean one-page CV, delivered as an editable file and a PDF. Would you like me to start with a quick draft for your review?",
+    "practice": {
+     "q": "What does the client REALLY need from this CV?",
+     "options": [
+      "A long CV listing every job they've ever had",
+      "A clean, one-page student CV aimed at internships",
+      "A cover letter written for a specific company"
+     ],
+     "right": 1,
+     "why": "Internship recruiters skim fast. A tight one-page CV that puts education, projects, and volunteering first, in an editable and PDF format, is what gets read and called back.",
+     "need": "I'll build a one-page internship CV from your education, projects, and volunteer work, in Word and PDF.",
+     "keys": [
+      "student",
+      "internship",
+      "business"
+     ]
+    }
+   },
    {
     "id": "40878365",
     "title": "Human-Written PhD CV",
@@ -1000,7 +1033,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 46,
+    "bids": 48,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -1034,7 +1067,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 26,
+    "bids": 27,
     "posted": "2026-12-21T16:15:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
@@ -1068,7 +1101,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 157,
+    "bids": 158,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1136,7 +1169,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 56,
+    "bids": 57,
     "posted": "2026-12-17T20:53:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Professional-Resume-for-Office-Jobs",
@@ -1168,7 +1201,7 @@
     "title": "Two ATS-Friendly UK CVs",
     "brief": "I need two professional, ATS-friendly CVs written in a UK style for customer service and administration roles. I have some relevant experience of up to three years, and the CVs should present my background clearly to improve my chances of being shortlisted. Please create one strong general CV suitable for a range of customer service and administration vacancies, plus a second CV tailored to a specific job advert that I will provide. Both documents should use relevant UK job-market keywords, clear formatting, and achievement-focused content while remaining easy for applicant tracking systems to scan.",
     "min": 26,
-    "max": 319,
+    "max": 320,
     "cur": "USD",
     "bids": 79,
     "posted": "2026-12-17T20:45:16.000Z",
@@ -1200,22 +1233,52 @@
   ],
   "ig": [
    {
+    "id": "40881745",
+    "title": "Instagram Images for Food or Beauty",
+    "brief": "I need engaging Instagram images to promote food or beauty products. The visuals should be polished, attention-grabbing, and aligned with a strong promotional social media style that encourages interest in the products or services. Please provide ready-to-post Instagram creatives with clear, appealing layouts and designs suitable for product promotion.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 62,
+    "posted": "2026-12-24T08:35:52.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Instagram-Images-for-Food-Beauty",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants polished, attention-grabbing Instagram images promoting food or beauty products, ready to post.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can create eye-catching Instagram post designs for your food or beauty products, with a clear headline and offer so people know what to do next. I'll deliver three ready-to-post layouts sized for feed and stories. Would you like to see a sample before we start?",
+    "practice": {
+     "q": "What does the client REALLY need from these images?",
+     "options": [
+      "Pretty photos that look nice on their own",
+      "Eye-catching creatives that make the product offer clear and push people to act",
+      "Long captions explaining every ingredient"
+     ],
+     "right": 1,
+     "why": "The brief asks for images that drive interest in the product, not just pretty pictures. A post has to stop the scroll and make the offer obvious. Beauty alone won't sell it.",
+     "need": "I'll design scroll-stopping food or beauty post graphics with a clear product offer.",
+     "keys": [
+      "promote",
+      "product",
+      "attention-grabbing"
+     ]
+    }
+   },
+   {
     "id": "40881444",
     "title": "Beautiful Social Media Graphics",
     "brief": "I need a set of beautiful, eye-catching social media graphics designed for Instagram and Facebook. The visuals should feel polished, engaging, and suitable for each platform’s format. Please provide the final designs in high-resolution, ready-to-post formats, along with editable source files.",
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 68,
+    "bids": 84,
     "posted": "2026-12-24T03:42:41.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Beautiful-Social-Media-Graphics",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants polished, eye-catching Instagram and Facebook graphics in platform-correct sizes, delivered high-res plus editable source files.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I saw you need eye-catching Instagram and Facebook graphics. I'll design a set sized correctly for each platform, with a clear message in every post, and deliver high-resolution files plus editable sources. Would you like to see a sample of my layouts first?",
     "practice": {
      "q": "What does the client REALLY need beyond 'pretty' graphics?",
      "options": [
@@ -1231,40 +1294,10 @@
       "facebook",
       "editable"
      ]
-    }
-   },
-   {
-    "id": "40880476",
-    "title": "Social Media Brand Awareness Graphics",
-    "brief": "I'm looking for a talented graphic designer to create engaging social media posts and stories. The designs will be used on Instagram, Facebook, and LinkedIn, primarily to build brand awareness. Ideal skills and experience: - Proven experience in creating visually appealing social media graphics - Strong understanding of brand development and visual storytelling - Proficiency in design software (e.g., Adobe Photoshop, Illustrator) - Ability to tailor designs for different social media platforms - Creative mindset with a keen eye for aesthetics - Experience with design trends and audience engagement strategies Please include samples of previous work related to social media brand awareness.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 69,
-    "posted": "2026-12-23T09:44:33.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Social-Media-Brand-Awareness-Graphics",
-    "beginner": true,
-    "summary": "Client wants a graphic designer to create social media posts and stories for Instagram, Facebook and LinkedIn to build brand awareness, plus portfolio samples.",
-    "practice": {
-     "q": "The client asks for 'samples of previous work' but a beginner has none yet. What is the smartest way to handle that in the pitch?",
-     "options": [
-      "Claim experience you don't have yet",
-      "Offer a few sample posts made for this brand",
-      "Skip the pitch entirely"
-     ],
-     "right": 1,
-     "why": "Beginners can't fake a portfolio, but they can show their skill by making a few free sample posts for this brand. That proves more than old work would, and it shows you understand their need.",
-     "need": "I'll create 3 sample brand posts for your Instagram and LinkedIn so you can see my style first.",
-     "keys": [
-      "brand",
-      "awareness",
-      "instagram"
-     ]
     },
     "lesson": "ig5",
-    "skill": "Showing skill when you have no portfolio yet",
-    "pitch": "Hi, I saw you need social media graphics to build brand awareness on Instagram, Facebook and LinkedIn. I'd love to create 3 sample posts for your brand so you can judge my style before we work together. Would you like me to send them over?",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need eye-catching Instagram and Facebook graphics. I'll design a set sized correctly for each platform, with a clear message in every post, and deliver high-resolution files plus editable sources. Would you like to see a sample of my layouts first?",
     "ai": true
    },
    {
@@ -1274,7 +1307,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 344,
+    "bids": 345,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1308,7 +1341,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 51,
+    "bids": 55,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1342,7 +1375,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 72,
+    "bids": 74,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1368,6 +1401,37 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can script a clear, friendly narration for your AI tools video, with real-life examples of how ChatGPT, Gemini and Canva save time and boost creativity for beginners. I'll deliver a short script with scene notes ready for your recording. Would you like a sample intro first?",
     "ai": true
+   },
+   {
+    "id": "40877657",
+    "title": "Part-Time Social Media Promotion Assistant",
+    "brief": "Part-Time Social Media Promotion on Instagram, Facebook, YouTube Shorts and optionally TikTok. You must use your own (Android) phone for promotions. If you already have an account you must use a new profile, with your phone and phone number. Part-time job, only 3 hours a/day. Meaning they can have other jobs as well. Might be also an evening job for them. Budget for only 3 hours a/day = $100 /mo Within the 3 hours /day, you should: - Create simple videos, using random text and photos found via Bing Search - Upload Videos on Instagram Reels, Facebook Reels, Youtube Shorts (3 videos a/day) - 3 Videos on 3 Platforms - results in 9 videos, while they only have to make 3 videos + - Scroll through",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 72,
+    "posted": "2026-12-21T11:35:58.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Promotion",
+    "beginner": false,
+    "summary": "Part-Time Social Media Promotion on Instagram, Facebook, YouTube Shorts and optionally TikTok.",
+    "practice": {
+     "q": "What should your pitch mention first?",
+     "options": [
+      "Their business and what they post",
+      "Your follower count",
+      "Your lowest price"
+     ],
+     "right": 0,
+     "why": "They want posts that fit their business. Mention it by name in your first line.",
+     "need": "I'll make posts that look like your brand and get noticed.",
+     "keys": [
+      "part-time",
+      "social"
+     ]
+    },
+    "lesson": "ig5",
+    "skill": ""
    },
    {
     "id": "40876851",
@@ -1402,6 +1466,40 @@
     "skill": "Writing posts that reach the widest audience",
     "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
     "ai": true
+   },
+   {
+    "id": "40876839",
+    "title": "Social Media Outreach for Four Brands",
+    "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 48,
+    "posted": "2026-12-20T23:06:06.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-for-Four",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants Instagram/TikTok/Facebook/YouTube outreach for 4 brands at $47/month, aiming for maximum reach. No posting on their accounts.",
+    "lesson": "ig2",
+    "skill": "Scoping an offer to what you can deliver",
+    "pitch": "Hi, I can help your 4 brands get more reach and engagement on Instagram each month for $47. I'll plan and write posts for each brand and track what performs. Would you like me to send a sample plan for one brand first?",
+    "practice": {
+     "q": "What does the client REALLY need you to deliver each month?",
+     "options": [
+      "Full posting on all four platforms",
+      "Reach and engagement for 4 brands",
+      "Running their ad budgets"
+     ],
+     "right": 1,
+     "why": "The brief says the client won't give you account access, so you can't post for them. What they want is reach and engagement across four brands. Be clear about what you can deliver for that price before you accept.",
+     "need": "I'll grow reach and engagement for your 4 brands on Instagram each month.",
+     "keys": [
+      "reach",
+      "engagement",
+      "four brands"
+     ]
+    }
    },
    {
     "id": "40876082",
@@ -1546,7 +1644,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 73,
+    "bids": 74,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
@@ -1580,7 +1678,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 82,
+    "bids": 83,
     "posted": "2026-12-17T14:48:15.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-Network-Growth",
