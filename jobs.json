@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 24
+    "got": 25
    },
    {
     "svc": "wf",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 40
+    "got": 44
    },
    {
     "svc": "ig",
@@ -172,11 +172,12 @@
    ]
   },
   "reasons": {
-   "kept": 45,
-   "off-topic": 789,
-   "excluded": 138,
-   "not english": 12,
-   "too big": 29,
+   "off-topic": 841,
+   "kept": 48,
+   "excluded": 94,
+   "not english": 10,
+   "too big": 19,
+   "old": 1,
    "scam": 7,
    "expert": 4
   },
@@ -220,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 11,
+   "ok": 16,
    "fail": 0,
    "lastError": null,
-   "dropped": 10
+   "dropped": 14
   }
  },
- "updated": "2026-12-25T05:57:05.868Z",
+ "updated": "2026-12-25T13:42:54.151Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,7 +237,7 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 18,
+  "wf": 17,
   "cv": 5,
   "ig": 12
  },
@@ -249,16 +250,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 39,
+    "bids": 55,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a print-ready, high-res lightbox ad for a cafe promoting one dessert, legible from a distance.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a lightbox ad that makes your featured dessert the clear focal point, readable from across the street. You'll get a print-ready high-res file sized to your box plus the editable source. Would you like to send the dessert photo and brand colours?",
     "practice": {
      "q": "What matters most on a lightbox ad seen from across the street?",
      "options": [
@@ -274,7 +271,11 @@
       "dessert",
       "distance"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a lightbox ad that makes your featured dessert the clear focal point, readable from across the street. You'll get a print-ready high-res file sized to your box plus the editable source. Would you like to send the dessert photo and brand colours?",
+    "ai": true
    },
    {
     "id": "40882317",
@@ -283,7 +284,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 203,
+    "bids": 230,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -317,7 +318,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 27,
+    "bids": 29,
     "posted": "2026-12-24T16:03:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design",
@@ -351,7 +352,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 71,
+    "bids": 73,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -385,7 +386,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 293,
+    "bids": 303,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -419,7 +420,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 152,
+    "bids": 159,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -453,7 +454,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 87,
+    "bids": 89,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -487,7 +488,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 97,
+    "bids": 99,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -555,7 +556,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 92,
+    "bids": 93,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -589,7 +590,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 217,
+    "bids": 220,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -623,7 +624,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 61,
+    "bids": 62,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -657,7 +658,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 83,
+    "bids": 84,
     "posted": "2026-12-20T09:18:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
@@ -691,7 +692,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 44,
+    "bids": 46,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -725,7 +726,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 93,
+    "bids": 94,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -759,7 +760,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 116,
+    "bids": 117,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -793,7 +794,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 52,
+    "bids": 53,
     "posted": "2026-12-18T17:30:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
@@ -819,40 +820,6 @@
     "skill": "Briefing the client on formats and deliverables",
     "pitch": "I'd love to help with your shop's flyers, posters, and banners. I'll make each design sized for both print and online, and send you finished files plus editable versions so future changes are easy. Would you like to start with a flyer for your next promotion?",
     "ai": true
-   },
-   {
-    "id": "40873625",
-    "title": "Eye-Catching Poster Design",
-    "brief": "I need a professionally designed poster. The final deliverable should be a high-quality, print-ready poster file, along with the editable source file. Please create a clear, visually engaging design that can be easily reviewed and approved before final delivery.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 85,
-    "posted": "2026-12-18T13:31:57.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
-    "beginner": false,
-    "summary": "Client wants a professional, print-ready poster plus editable source file, clear and visually engaging, reviewable before final delivery.",
-    "practice": {
-     "q": "Before designing, what should you confirm with the client first?",
-     "options": [
-      "Their favourite colours only",
-      "Size, purpose, key message, and deadline",
-      "Whether they want it printed today"
-     ],
-     "right": 1,
-     "why": "Print-ready means knowing the exact size, where it will be displayed, the one message it must communicate, and when it's due. Get these in writing before you start, or revisions will eat your time.",
-     "need": "I'll deliver a print-ready poster and editable source file, with a review round before final files.",
-     "keys": [
-      "print-ready",
-      "editable",
-      "approved"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client before designing",
-    "pitch": "Hi, I can design your poster as a print-ready file plus an editable source file, so you can review and approve it before final delivery. First, could you tell me the poster size, where it will be displayed, and the main message you want people to remember?",
-    "ai": true
    }
   ],
   "cv": [
@@ -863,7 +830,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 93,
+    "bids": 111,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -897,7 +864,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 49,
+    "bids": 51,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -931,7 +898,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 28,
+    "bids": 30,
     "posted": "2026-12-21T16:15:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
@@ -965,7 +932,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 160,
+    "bids": 162,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -999,7 +966,7 @@
     "min": 6,
     "max": 9,
     "cur": "USD",
-    "bids": 12,
+    "bids": 13,
     "posted": "2026-12-19T02:29:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/word/Creating-resume",
@@ -1029,13 +996,81 @@
   ],
   "ig": [
    {
+    "id": "40883085",
+    "title": "Ongoing Social Media Creative Support",
+    "brief": "I need ongoing creative support focused on graphic design for social media and marketing. The work will include creating polished, engaging visual content along with social media posts and captions tailored for Instagram and Facebook. I want designs and copy that feel consistent with my brand, are ready to publish, and support ongoing marketing campaigns. Please be comfortable creating attention-grabbing social graphics and writing clear, audience-friendly captions for regular content needs.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 51,
+    "posted": "2026-12-25T11:23:17.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants ongoing Instagram/Facebook graphics and captions that stay on-brand, look polished, and support marketing campaigns.",
+    "lesson": "ig5",
+    "skill": "Making every post ready to publish and on-brand",
+    "pitch": "Hi, I'd love to support your ongoing social content. I'll create on-brand Instagram and Facebook graphics with clear, friendly captions you can publish on schedule, and I'll keep your look consistent from post to post. Would it help if I sent a sample set of three posts first?",
+    "practice": {
+     "q": "What does this client REALLY need from you on an ongoing basis?",
+     "options": [
+      "One-off logo design for a new brand",
+      "Consistent on-brand posts and captions for regular publishing",
+      "Running paid ad campaigns and analytics reports"
+     ],
+     "right": 1,
+     "why": "The brief asks for ongoing, ready-to-publish content that stays consistent with the brand. Logos and ad analytics aren't part of it. Focus on repeatable, on-brand posts you can deliver on schedule.",
+     "need": "I'll create on-brand Instagram and Facebook graphics and captions you can publish on schedule.",
+     "keys": [
+      "ongoing",
+      "on-brand",
+      "captions"
+     ]
+    }
+   },
+   {
+    "id": "40882978",
+    "title": "Improve Canva Text Clarity",
+    "brief": "I need the existing design at https://canva.link/g1qjw4x85z3fwmz edited and improved, with the main focus on text, wording, and readability. Please refine the copy so it explains the product or service clearly while remaining easy to read within the current Canva design. The updated text should feel polished, concise, and visually suitable for the layout.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 77,
+    "posted": "2026-12-25T10:36:34.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants existing Canva Instagram design's text rewritten for clarity, readability, and concise polish.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for clearer text on your Canva post. I can tighten the wording so your product or service is clear at a glance and fits the layout without crowding. Would you like me to send a revised version for your review?",
+    "practice": {
+     "q": "What does the client most need from this job?",
+     "options": [
+      "Add new graphics and colours to the design",
+      "Rewrite the text so the offer is clear and easy to read",
+      "Write a full Instagram content calendar"
+     ],
+     "right": 1,
+     "why": "The brief focuses on text, wording, and readability inside the existing layout. Redesigning visuals or planning content goes beyond what was asked. Stay on the words and make them fit.",
+     "need": "I'll tighten your Canva post copy so the offer reads clearly at a glance.",
+     "keys": [
+      "text",
+      "readability",
+      "canva"
+     ]
+    }
+   },
+   {
     "id": "40882398",
     "title": "مصمم كاروسيل إنستغرام للقهوة المختصة Free Instagram Carousel Designer for Coffee",
     "brief": "We are Harvestina, a specialty green coffee brand based in Saudi Arabia, looking for a creative graphic designer for long-term collaboration on Instagram educational content. Our content focuses on educating coffee roasters and coffee enthusiasts about specialty coffee, from the farm to the cup. **Content topics:** - Coffee origins and growing regions - Coffee varieties - Coffee processing methods - Green coffee quality and grading - Coffee farming and harvesting - Green coffee storage and logistics - Coffee industry knowledge **Design requirements:** - Educational Instagram carousel posts (4–8 slides per post). - Professional, clean, and modern editorial design. - Authentic, high-quality ph",
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 92,
+    "bids": 110,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1063,47 +1098,13 @@
     "ai": true
    },
    {
-    "id": "40881745",
-    "title": "Instagram Images for Food or Beauty",
-    "brief": "I need engaging Instagram images to promote food or beauty products. The visuals should be polished, attention-grabbing, and aligned with a strong promotional social media style that encourages interest in the products or services. Please provide ready-to-post Instagram creatives with clear, appealing layouts and designs suitable for product promotion.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 74,
-    "posted": "2026-12-24T08:35:52.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Instagram-Images-for-Food-Beauty",
-    "beginner": false,
-    "summary": "Client wants polished, attention-grabbing Instagram images promoting food or beauty products, ready to post.",
-    "practice": {
-     "q": "What does the client REALLY need from these images?",
-     "options": [
-      "Pretty photos that look nice on their own",
-      "Eye-catching creatives that make the product offer clear and push people to act",
-      "Long captions explaining every ingredient"
-     ],
-     "right": 1,
-     "why": "The brief asks for images that drive interest in the product, not just pretty pictures. A post has to stop the scroll and make the offer obvious. Beauty alone won't sell it.",
-     "need": "I'll design scroll-stopping food or beauty post graphics with a clear product offer.",
-     "keys": [
-      "promote",
-      "product",
-      "attention-grabbing"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can create eye-catching Instagram post designs for your food or beauty products, with a clear headline and offer so people know what to do next. I'll deliver three ready-to-post layouts sized for feed and stories. Would you like to see a sample before we start?",
-    "ai": true
-   },
-   {
     "id": "40879631",
     "title": "Canva Children’s Book PDF Layout",
     "brief": "I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and create a print-ready 8.5 × 8.5 inch PDF for a children’s book. The PDF should include only the 24 illustration pages, with no story text, page numbers, or cover page. Please follow my layout guide carefully and ensure every page is correctly sized, clear, and ready for printing.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 353,
+    "bids": 359,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1171,7 +1172,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 77,
+    "bids": 79,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1400,40 +1401,6 @@
     "lesson": "ig2",
     "skill": "Pretty isn't the goal; results are",
     "pitch": "Hi, I'd love to help your brand grow on Facebook and Instagram. I'll plan a simple content calendar, run one focused campaign, reply to comments, and share a short monthly report on what's working. Would you like me to send a sample plan for your page?",
-    "ai": true
-   },
-   {
-    "id": "40873213",
-    "title": "I need a freelancer for copywriting and basic graphic design work. Work Needed: - Short copywriting for posts, ads and WhatsApp messages - Basic graphic design for social media posts - Simple and clean designs, short work I will provide details for each t",
-    "brief": "More details: What kind of business or products will the posts and designs mainly promote? This question was skipped by the user Which social media platforms will you mainly use the content on? Whtsap, linkedin upwork How soon do you need your project completed? Within 2-3 days, regular work",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 76,
-    "posted": "2026-12-18T09:03:05.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
-    "beginner": true,
-    "summary": "Client wants short copy for posts, ads and WhatsApp messages plus simple, clean social graphics, delivered in 2-3 days.",
-    "practice": {
-     "q": "The client skipped the product question. What should you do before writing?",
-     "options": [
-      "Start writing right away using generic lines",
-      "Ask what the business sells and who buys it",
-      "Design first, then guess the message"
-     ],
-     "right": 1,
-     "why": "Without knowing what they sell and who buys, your copy will be generic. A quick question about the product and audience is what makes posts sell. Ask before you write.",
-     "need": "I'll write punchy copy and clean graphics for your WhatsApp, LinkedIn and Upwork posts in 2-3 days.",
-     "keys": [
-      "copy",
-      "graphics",
-      "whatsapp"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your posts, ads and WhatsApp messages. I'll deliver short, clean copy and simple graphics for WhatsApp, LinkedIn and Upwork within 2-3 days. What product or service should I focus on first?",
     "ai": true
    }
   ]
