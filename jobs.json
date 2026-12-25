@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 17
+    "got": 14
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 25
+    "got": 27
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 16
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 44
+    "got": 41
    },
    {
     "svc": "ig",
@@ -172,12 +172,11 @@
    ]
   },
   "reasons": {
+   "excluded": 104,
    "off-topic": 841,
-   "kept": 48,
-   "excluded": 94,
+   "kept": 47,
    "not english": 10,
-   "too big": 19,
-   "old": 1,
+   "too big": 21,
    "scam": 7,
    "expert": 4
   },
@@ -221,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 16,
+   "ok": 15,
    "fail": 0,
    "lastError": null,
-   "dropped": 14
+   "dropped": 13
   }
  },
- "updated": "2026-12-25T13:42:54.151Z",
+ "updated": "2026-12-25T22:51:32.683Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,8 +236,8 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 17,
-  "cv": 5,
+  "wf": 16,
+  "cv": 6,
   "ig": 12
  },
  "services": {
@@ -250,7 +249,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 55,
+    "bids": 64,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -284,7 +283,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 230,
+    "bids": 240,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -318,7 +317,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 29,
+    "bids": 31,
     "posted": "2026-12-24T16:03:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design",
@@ -386,7 +385,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 303,
+    "bids": 306,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -420,7 +419,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 159,
+    "bids": 165,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -454,7 +453,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 89,
+    "bids": 91,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -522,7 +521,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 53,
+    "bids": 54,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -590,7 +589,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 220,
+    "bids": 224,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -658,7 +657,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 84,
+    "bids": 85,
     "posted": "2026-12-20T09:18:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
@@ -692,7 +691,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 46,
+    "bids": 47,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -760,7 +759,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 117,
+    "bids": 118,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -786,43 +785,43 @@
     "skill": "Briefing the client: turning a vague request into clear content",
     "pitch": "I can build a clear, print-ready health brochure with short sections, plain language, and readable typography that anyone can follow. I'll send you a draft layout with organized content for your review. Would you like it in A4 or A5 format?",
     "ai": true
-   },
-   {
-    "id": "40873905",
-    "title": "Ongoing Shop Design Support",
-    "brief": "I need a permanent graphic designer to create flyers, posters, and banners for my shop. The designs will be used both in print and online, so they should be adapted appropriately for each format. For every project, I need both finished files and editable design files for future changes. Please share your phone number if you are interested in ongoing work.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 53,
-    "posted": "2026-12-18T17:30:55.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Ongoing-Shop-Design-Support",
-    "beginner": false,
-    "summary": "Shop owner wants a permanent designer for flyers, posters, and banners, adapted for print and online, with finished and editable files.",
-    "practice": {
-     "q": "Beyond pretty visuals, what does this client most need from every design so it works for both print and online?",
-     "options": [
-      "Maximum artistic detail in every design",
-      "Each format adapted, plus editable source files",
-      "One identical file used everywhere"
-     ],
-     "right": 1,
-     "why": "The client asked for two things: formats adapted for print and online, and editable files for future changes. Pretty visuals alone miss both. Always deliver a finished file and an editable source for each format.",
-     "need": "I'll deliver adapted flyers, posters and banners for print and online, with editable source files for every project.",
-     "keys": [
-      "print",
-      "online",
-      "editable"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client on formats and deliverables",
-    "pitch": "I'd love to help with your shop's flyers, posters, and banners. I'll make each design sized for both print and online, and send you finished files plus editable versions so future changes are easy. Would you like to start with a flyer for your next promotion?",
-    "ai": true
    }
   ],
   "cv": [
+   {
+    "id": "40883544",
+    "title": "Student Resume for Business Internship",
+    "brief": "I need a polished student or internship resume tailored for Business, marketing, or finance opportunities. I already have my education details, projects, and volunteer work ready to share. Please create a clear, professional, applicant-friendly resume that highlights my relevant skills, academic background, projects, and volunteer experience in a strong format suitable for internship applications. The final deliverable should be an editable resume file and a PDF version.",
+    "min": 9,
+    "max": 32,
+    "cur": "USD",
+    "bids": 60,
+    "posted": "2026-12-25T20:20:14.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a polished business/marketing/finance internship resume, editable and as PDF, built from their education, projects and volunteer work.",
+    "lesson": "cv4",
+    "skill": "Interviewing your client to pin down the target role",
+    "pitch": "Hi, I saw you need a student resume for business, marketing or finance internships. I'll build a clean, tailored resume from your education, projects and volunteer work, delivered as an editable file and a PDF. Which internship types are you targeting first?",
+    "practice": {
+     "q": "What does the client actually need delivered for this job?",
+     "options": [
+      "Just a general one-page CV template",
+      "An editable resume plus a matching PDF tailored to business internships",
+      "A cover letter and LinkedIn profile rewrite"
+     ],
+     "right": 1,
+     "why": "Good read. The brief asks for two file formats and a resume aimed at business, marketing or finance roles. Always check the exact format and target field before you start.",
+     "need": "I'll build a tailored business internship resume in editable and PDF formats from your education and projects.",
+     "keys": [
+      "business",
+      "internship",
+      "pdf"
+     ]
+    }
+   },
    {
     "id": "40881948",
     "title": "Student Resume for Business Internship",
@@ -830,7 +829,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 111,
+    "bids": 122,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -932,7 +931,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 162,
+    "bids": 163,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -996,22 +995,52 @@
   ],
   "ig": [
    {
+    "id": "40883347",
+    "title": "Modern Logo and Instagram Design",
+    "brief": "I need a clean, modern logo design that brings my brand idea to life and creates a strong visual identity. I also need an Instagram promotional post designed to promote a product or service. The design should be eye-catching, professional, and suitable for Instagram’s format. Please provide polished, editable design files along with ready-to-use final exports.",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 59,
+    "posted": "2026-12-25T16:12:40.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/instagram-marketing/Modern-Logo-Instagram-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a clean modern logo for their brand idea plus an eye-catching Instagram promo post for a product or service, with editable files.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a clean, modern logo for your brand and an eye-catching Instagram promo post sized for the feed. You'll get editable source files plus ready-to-post exports. Which product or service would you like the post to promote?",
+    "practice": {
+     "q": "What does the client really need delivered: a logo alone, or a logo plus an Instagram post that sells something?",
+     "options": [
+      "Just a logo, sent as a flat image",
+      "A logo plus one Instagram promo post, editable and exported",
+      "A full brand book with ten Instagram templates"
+     ],
+     "right": 1,
+     "why": "Both pieces are asked for, and the post must be sized for Instagram and ready to use. Editable source files plus clean exports cover the brief. A logo alone misses half of it, and a brand book goes beyond scope.",
+     "need": "I'll design a clean modern logo and an Instagram promo post, both editable and ready to post.",
+     "keys": [
+      "logo",
+      "instagram",
+      "editable"
+     ]
+    }
+   },
+   {
     "id": "40883085",
     "title": "Ongoing Social Media Creative Support",
     "brief": "I need ongoing creative support focused on graphic design for social media and marketing. The work will include creating polished, engaging visual content along with social media posts and captions tailored for Instagram and Facebook. I want designs and copy that feel consistent with my brand, are ready to publish, and support ongoing marketing campaigns. Please be comfortable creating attention-grabbing social graphics and writing clear, audience-friendly captions for regular content needs.",
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 51,
+    "bids": 70,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants ongoing Instagram/Facebook graphics and captions that stay on-brand, look polished, and support marketing campaigns.",
-    "lesson": "ig5",
-    "skill": "Making every post ready to publish and on-brand",
-    "pitch": "Hi, I'd love to support your ongoing social content. I'll create on-brand Instagram and Facebook graphics with clear, friendly captions you can publish on schedule, and I'll keep your look consistent from post to post. Would it help if I sent a sample set of three posts first?",
     "practice": {
      "q": "What does this client REALLY need from you on an ongoing basis?",
      "options": [
@@ -1027,7 +1056,11 @@
       "on-brand",
       "captions"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making every post ready to publish and on-brand",
+    "pitch": "Hi, I'd love to support your ongoing social content. I'll create on-brand Instagram and Facebook graphics with clear, friendly captions you can publish on schedule, and I'll keep your look consistent from post to post. Would it help if I sent a sample set of three posts first?",
+    "ai": true
    },
    {
     "id": "40882978",
@@ -1036,16 +1069,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 77,
+    "bids": 96,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants existing Canva Instagram design's text rewritten for clarity, readability, and concise polish.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for clearer text on your Canva post. I can tighten the wording so your product or service is clear at a glance and fits the layout without crowding. Would you like me to send a revised version for your review?",
     "practice": {
      "q": "What does the client most need from this job?",
      "options": [
@@ -1061,7 +1090,11 @@
       "readability",
       "canva"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for clearer text on your Canva post. I can tighten the wording so your product or service is clear at a glance and fits the layout without crowding. Would you like me to send a revised version for your review?",
+    "ai": true
    },
    {
     "id": "40882398",
@@ -1070,7 +1103,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 110,
+    "bids": 121,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1104,7 +1137,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 359,
+    "bids": 362,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1138,7 +1171,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 55,
+    "bids": 56,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1172,7 +1205,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 79,
+    "bids": 80,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1367,40 +1400,6 @@
     "lesson": "ig5",
     "skill": "Designing posts that read clearly on every platform",
     "pitch": "Hi, I'd love to design your event announcement posts for Instagram and Facebook. I'll make each one clear and eye-catching, with the key date and details placed so they display well on both platforms. You'll get ready-to-upload files plus editable source files.",
-    "ai": true
-   },
-   {
-    "id": "40873759",
-    "title": "Facebook and Instagram Marketing",
-    "brief": "I need support with social media marketing focused on Facebook and Instagram. The work should help strengthen my brand’s presence through effective content, campaign planning, audience engagement, and performance-focused management. Please outline your approach, the types of content and campaigns you would recommend, and how you will track and report results.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 52,
-    "posted": "2026-12-18T15:27:15.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/instagram-marketing/Facebook-Instagram-Marketing-40873759",
-    "beginner": false,
-    "summary": "Client wants Facebook and Instagram marketing: content, campaign planning, audience engagement, and tracked results.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Pretty photos posted daily",
-      "A steady plan that drives followers to buy",
-      "Only a logo design for the pages"
-     ],
-     "right": 1,
-     "why": "Good work here means posts, campaigns, and replies that lead to real sales, and tracking proves it. Pretty alone won't earn the job.",
-     "need": "I'll plan Facebook and Instagram content that drives engagement and tracks results for your brand.",
-     "keys": [
-      "facebook",
-      "instagram",
-      "campaign"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal; results are",
-    "pitch": "Hi, I'd love to help your brand grow on Facebook and Instagram. I'll plan a simple content calendar, run one focused campaign, reply to comments, and share a short monthly report on what's working. Would you like me to send a sample plan for your page?",
     "ai": true
    }
   ]
