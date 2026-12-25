@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 16
+    "got": 17
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 16
+    "got": 15
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 26
+    "got": 23
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 42
+    "got": 40
    },
    {
     "svc": "ig",
@@ -172,14 +172,13 @@
    ]
   },
   "reasons": {
+   "kept": 45,
    "off-topic": 789,
-   "kept": 46,
-   "excluded": 148,
-   "not english": 13,
-   "too big": 23,
+   "excluded": 138,
+   "not english": 12,
+   "too big": 29,
    "scam": 7,
-   "expert": 5,
-   "old": 1
+   "expert": 4
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 14,
+   "ok": 11,
    "fail": 0,
    "lastError": null,
-   "dropped": 11
+   "dropped": 10
   }
  },
- "updated": "2026-12-24T22:51:17.744Z",
+ "updated": "2026-12-25T05:57:05.868Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +236,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 17,
+  "wf": 18,
   "cv": 5,
-  "ig": 13
+  "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40882573",
+    "title": "Cafe Lightbox Dessert Advertisement",
+    "brief": "I need a professionally designed advertisement for a cafe lightbox display, focused on promoting a specific food or dessert item. The design should be visually appealing from a distance and suitable for illuminated lightbox printing. Please create a polished, high-quality layout that highlights the featured item clearly while fitting a cafe environment. I will provide the product details, images, branding, and any required text. The final deliverable should include a print-ready, high-resolution design file suitable for the lightbox dimensions, along with the editable source file.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 39,
+    "posted": "2026-12-25T00:08:10.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a print-ready, high-res lightbox ad for a cafe promoting one dessert, legible from a distance.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a lightbox ad that makes your featured dessert the clear focal point, readable from across the street. You'll get a print-ready high-res file sized to your box plus the editable source. Would you like to send the dessert photo and brand colours?",
+    "practice": {
+     "q": "What matters most on a lightbox ad seen from across the street?",
+     "options": [
+      "A long list of every menu item",
+      "One featured dessert, large and clear",
+      "Small text with the cafe's full history"
+     ],
+     "right": 1,
+     "why": "Lightbox ads get a few seconds of attention from a distance. One big, clear featured item with minimal text works; crowded menus and tiny text get ignored.",
+     "need": "I'll design a bold, readable lightbox ad that makes your featured dessert the star.",
+     "keys": [
+      "lightbox",
+      "dessert",
+      "distance"
+     ]
+    }
+   },
    {
     "id": "40882317",
     "title": "Elegant A5 Clinic Booklet Design in Canva – 12 Pages",
@@ -250,16 +283,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 167,
+    "bids": 203,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a 12-page A5 aesthetic clinic booklet in Canva with treatments and pricing, print-ready PDF, editable file, and QR booking codes.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: finding the real goal behind the design",
-    "pitch": "Hi, I can design your 12-page A5 clinic booklet in Canva so new clients can quickly find treatments and prices. I'll deliver an editable file, a print-ready PDF with bleed, and working booking QR codes, and I'll send the cover and one inside page for your approval first.",
     "practice": {
      "q": "What is the one thing the client needs most from this booklet, beyond looking pretty?",
      "options": [
@@ -275,7 +304,11 @@
       "pricing",
       "clients"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: finding the real goal behind the design",
+    "pitch": "Hi, I can design your 12-page A5 clinic booklet in Canva so new clients can quickly find treatments and prices. I'll deliver an editable file, a print-ready PDF with bleed, and working booking QR codes, and I'll send the cover and one inside page for your approval first.",
+    "ai": true
    },
    {
     "id": "40882207",
@@ -284,16 +317,12 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 22,
+    "bids": 27,
     "posted": "2026-12-24T16:03:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a technical product catalogue for a three-wheeler vehicle, covering specs, models, colours and options to help dealers sell.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: reading what the catalogue must achieve",
-    "pitch": "Hi, I read your brief for the three-wheeler catalogue and I understand it needs to help dealers sell with clear specs, models and options. I'll deliver a clean, easy-to-scan layout that presents engine, load and colour details attractively. Would you like to see a sample page first?",
     "practice": {
      "q": "What is the main purpose of this catalogue, according to the client?",
      "options": [
@@ -309,7 +338,11 @@
       "dealer",
       "specifications"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: reading what the catalogue must achieve",
+    "pitch": "Hi, I read your brief for the three-wheeler catalogue and I understand it needs to help dealers sell with clear specs, models and options. I'll deliver a clean, easy-to-scan layout that presents engine, load and colour details attractively. Would you like to see a sample page first?",
+    "ai": true
    },
    {
     "id": "40881407",
@@ -318,7 +351,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 66,
+    "bids": 71,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -352,7 +385,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 290,
+    "bids": 293,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -386,7 +419,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 145,
+    "bids": 152,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -420,7 +453,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 85,
+    "bids": 87,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -454,7 +487,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 96,
+    "bids": 97,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -488,7 +521,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 52,
+    "bids": 53,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -522,7 +555,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 91,
+    "bids": 92,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -590,7 +623,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 60,
+    "bids": 61,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -658,7 +691,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 43,
+    "bids": 44,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -692,7 +725,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 92,
+    "bids": 93,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -726,7 +759,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 115,
+    "bids": 116,
     "posted": "2026-12-19T04:00:38.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
@@ -794,7 +827,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 84,
+    "bids": 85,
     "posted": "2026-12-18T13:31:57.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Eye-Catching-Poster-Design-40873625",
@@ -830,7 +863,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 86,
+    "bids": 93,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -864,7 +897,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -932,7 +965,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 158,
+    "bids": 160,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1002,16 +1035,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 72,
+    "bids": 92,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
     "beginner": true,
-    "ai": true,
     "summary": "Design educational Instagram carousels (4-8 slides) for a Saudi specialty green coffee brand, covering origins, processing, and grading.",
-    "lesson": "ig2",
-    "skill": "Making the teaching clear, not just pretty",
-    "pitch": "I'd like to design clean, consistent educational carousels for Harvestina, starting with a 6-slide post on processing methods that walks readers from farm to cup. Each slide will have one clear idea, a readable hierarchy, and a consistent visual style. Would you like to see a sample layout first?",
     "practice": {
      "q": "What does Harvestina really need from a designer on this job?",
      "options": [
@@ -1027,7 +1056,11 @@
       "carousel",
       "specialty"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Making the teaching clear, not just pretty",
+    "pitch": "I'd like to design clean, consistent educational carousels for Harvestina, starting with a 6-slide post on processing methods that walks readers from farm to cup. Each slide will have one clear idea, a readable hierarchy, and a consistent visual style. Would you like to see a sample layout first?",
+    "ai": true
    },
    {
     "id": "40881745",
@@ -1036,7 +1069,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 72,
+    "bids": 74,
     "posted": "2026-12-24T08:35:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Instagram-Images-for-Food-Beauty",
@@ -1064,47 +1097,13 @@
     "ai": true
    },
    {
-    "id": "40881444",
-    "title": "Beautiful Social Media Graphics",
-    "brief": "I need a set of beautiful, eye-catching social media graphics designed for Instagram and Facebook. The visuals should feel polished, engaging, and suitable for each platform’s format. Please provide the final designs in high-resolution, ready-to-post formats, along with editable source files.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 86,
-    "posted": "2026-12-24T03:42:41.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Beautiful-Social-Media-Graphics",
-    "beginner": false,
-    "summary": "Client wants polished, eye-catching Instagram and Facebook graphics in platform-correct sizes, delivered high-res plus editable source files.",
-    "practice": {
-     "q": "What does the client REALLY need beyond 'pretty' graphics?",
-     "options": [
-      "Just attractive colours and fonts",
-      "Posts that suit each platform and drive action",
-      "The cheapest design possible"
-     ],
-     "right": 1,
-     "why": "Beautiful alone isn't enough. Each post needs the right format for each platform and a clear message that makes people act. Pretty graphics that ignore the platform will underperform, so design for both looks and purpose.",
-     "need": "I'll make platform-sized posts that look polished and carry a clear message.",
-     "keys": [
-      "instagram",
-      "facebook",
-      "editable"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I saw you need eye-catching Instagram and Facebook graphics. I'll design a set sized correctly for each platform, with a clear message in every post, and deliver high-resolution files plus editable sources. Would you like to see a sample of my layouts first?",
-    "ai": true
-   },
-   {
     "id": "40879631",
     "title": "Canva Children’s Book PDF Layout",
     "brief": "I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and create a print-ready 8.5 × 8.5 inch PDF for a children’s book. The PDF should include only the 24 illustration pages, with no story text, page numbers, or cover page. Please follow my layout guide carefully and ensure every page is correctly sized, clear, and ready for printing.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 351,
+    "bids": 353,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1274,7 +1273,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 42,
+    "bids": 43,
     "posted": "2026-12-20T10:00:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Brand-Awareness-Social-Media",
@@ -1308,7 +1307,7 @@
     "min": 10,
     "max": 10,
     "cur": "USD",
-    "bids": 51,
+    "bids": 52,
     "posted": "2026-12-19T05:53:53.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
@@ -1410,7 +1409,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 75,
+    "bids": 76,
     "posted": "2026-12-18T09:03:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/need-freelancer-for-copywriting-basic",
