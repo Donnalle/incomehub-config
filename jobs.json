@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 14
+    "got": 10
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 16
+    "got": 18
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 22
+    "got": 24
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 44
+    "got": 45
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "excluded": 112,
-   "off-topic": 823,
-   "kept": 47,
-   "not english": 7,
-   "too big": 24,
-   "scam": 12,
+   "not english": 8,
+   "excluded": 100,
+   "off-topic": 834,
+   "kept": 49,
+   "too big": 26,
+   "scam": 15,
    "expert": 4
   },
   "ownerKeys": null,
@@ -226,7 +226,7 @@
    "dropped": 13
   }
  },
- "updated": "2026-12-26T05:50:00.876Z",
+ "updated": "2026-12-26T12:58:38.519Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,8 +237,8 @@
  },
  "counts": {
   "wf": 17,
-  "cv": 5,
-  "ig": 12
+  "cv": 6,
+  "ig": 13
  },
  "services": {
   "wf": [
@@ -249,16 +249,12 @@
     "min": 10,
     "max": 11,
     "cur": "USD",
-    "bids": 9,
+    "bids": 12,
     "posted": "2026-12-26T00:38:49.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Desain-Poster-dan-Konten-Promosi",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a promotional poster for a product/service plus Instagram/Facebook posts to boost sales, clean, professional, ready to publish.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a clean promotional poster and matching Instagram/Facebook posts that put your offer front and center, with one clear call to action so customers know what to do next. Would you like to share your product details and price so I can start a quick draft?",
     "practice": {
      "q": "What does the client REALLY need most: a pretty design, or something that makes people act and buy?",
      "options": [
@@ -274,7 +270,11 @@
       "penjualan",
       "media sosial"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a clean promotional poster and matching Instagram/Facebook posts that put your offer front and center, with one clear call to action so customers know what to do next. Would you like to share your product details and price so I can start a quick draft?",
+    "ai": true
    },
    {
     "id": "40883635",
@@ -283,16 +283,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 54,
+    "bids": 64,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a print-ready, modern tumbler design with a pink keychain and pink ribbon for an online shop listing, plus editable source file.",
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a request into the exact deliverable",
-    "pitch": "Hi, I can create a modern pink tumbler design with a pink keychain and ribbon, sized for your online listings and print. You'll get a high-resolution print-ready file plus the editable source so you can make changes later. Would you like a quick preview before I finish?",
     "practice": {
      "q": "What does the client REALLY need from this design?",
      "options": [
@@ -308,7 +304,11 @@
       "tumbler",
       "print-ready"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into the exact deliverable",
+    "pitch": "Hi, I can create a modern pink tumbler design with a pink keychain and ribbon, sized for your online listings and print. You'll get a high-resolution print-ready file plus the editable source so you can make changes later. Would you like a quick preview before I finish?",
+    "ai": true
    },
    {
     "id": "40882573",
@@ -317,7 +317,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 64,
+    "bids": 67,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -351,7 +351,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 245,
+    "bids": 250,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -419,7 +419,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 73,
+    "bids": 75,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -453,7 +453,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 307,
+    "bids": 311,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -487,7 +487,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 167,
+    "bids": 168,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -521,7 +521,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 92,
+    "bids": 95,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -555,7 +555,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 99,
+    "bids": 101,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -657,7 +657,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 224,
+    "bids": 227,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -759,7 +759,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 47,
+    "bids": 48,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -823,13 +823,47 @@
   ],
   "cv": [
    {
+    "id": "40884078",
+    "title": "Professional ATS-Friendly Resume Design and Formatting",
+    "brief": "I am looking for an experienced freelancer to create a professional, modern, and ATS-friendly resume. Requirements: - Create a clean and professional resume design. - Highlight my education, skills, and work experience. - Include my six months of freelance computer experience. - Highlight data entry, data handling, transcription, and audio evaluation skills. - Include my AI data evaluation project experience (Project Aether). - Use professional formatting suitable for IT, data entry, and AI-related jobs. - Ensure the resume is ATS-friendly and recruiter-ready. Deliverables: - Editable Microsoft Word (.docx) file. - High-quality PDF file. - Professional formatting with clear sections. - Final",
+    "min": 135,
+    "max": 404,
+    "cur": "USD",
+    "bids": 19,
+    "posted": "2026-12-26T09:09:04.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants an ATS-friendly, modern CV in .docx and PDF, highlighting data entry, transcription, and AI evaluation work.",
+    "lesson": "cv3",
+    "skill": "Reading the brief for every deliverable",
+    "pitch": "Hi, I can build your ATS-friendly CV as an editable .docx and a high-quality PDF, with clear sections. I'll put your data entry, transcription and Project Aether AI evaluation work front and centre so IT and AI recruiters see it fast. Would you like a quick look at my sample layout first?",
+    "practice": {
+     "q": "Which format does the client need delivered, and what must the CV prioritise?",
+     "options": [
+      "Only a PDF, with skills listed first",
+      "A .docx and PDF, with data and AI work highlighted",
+      "A LinkedIn profile, with a short bio"
+     ],
+     "right": 1,
+     "why": "The brief asks for two file formats and specific skills to highlight. Read every deliverable and requirement before you decide what to build. Missing one costs you the job.",
+     "need": "I'll design your ATS-friendly CV in editable .docx and PDF, with data and AI work up front.",
+     "keys": [
+      "ats-friendly",
+      "docx",
+      "project aether"
+     ]
+    }
+   },
+   {
     "id": "40883544",
     "title": "Student Resume for Business Internship",
     "brief": "I need a polished student or internship resume tailored for Business, marketing, or finance opportunities. I already have my education details, projects, and volunteer work ready to share. Please create a clear, professional, applicant-friendly resume that highlights my relevant skills, academic background, projects, and volunteer experience in a strong format suitable for internship applications. The final deliverable should be an editable resume file and a PDF version.",
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 82,
+    "bids": 96,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -863,7 +897,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 125,
+    "bids": 128,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -897,7 +931,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 51,
+    "bids": 53,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -965,7 +999,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 163,
+    "bids": 165,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -995,22 +1029,86 @@
   ],
   "ig": [
    {
+    "id": "40882996",
+    "title": "Caption Instagram Santai dan Reflektif",
+    "brief": "Saya ingin mengembangkan paragraf yang saya berikan menjadi caption Instagram dengan gaya bahasa santai dan dekat. Inti pesannya tetap tentang menulis sebagai cara untuk mengurai pikiran, menguji gagasan, memahami sudut pandang lain, serta menyederhanakan hal-hal rumit menjadi cerita atau argumen yang mudah dipahami. Caption perlu terasa personal, natural, dan relatable untuk audiens Instagram, tanpa menghilangkan nuansa reflektif dari tulisan asli. Hasil akhir harus siap diposting dan tetap enak dibaca.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 19,
+    "posted": "2026-12-26T10:57:25.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-writing/Caption-Instagram-Santai-dan-Reflektif",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a relaxed, personal Instagram caption from their paragraph about writing as a way to untangle thoughts, keeping the reflective tone.",
+    "lesson": "ig5",
+    "skill": "Keeping the message while changing the voice",
+    "pitch": "Hi! I read your brief and I can turn your paragraph into a relaxed, personal Instagram caption that keeps its reflective core about writing to untangle your thoughts. I'll deliver a ready-to-post version that still reads naturally. Would you like to see a sample first?",
+    "practice": {
+     "q": "What does the client REALLY need the caption to keep from the original paragraph?",
+     "options": [
+      "Only the facts and figures",
+      "The reflective tone and core message",
+      "A sales pitch to readers"
+     ],
+     "right": 1,
+     "why": "The brief asks for a casual, personal caption, but the reflective feel of the original must survive. Adding a hard sell or dropping the message misses the point.",
+     "need": "I'll turn your paragraph into a casual, reflective Instagram caption that keeps its core message.",
+     "keys": [
+      "reflective",
+      "casual",
+      "caption"
+     ]
+    }
+   },
+   {
+    "id": "40884046",
+    "title": "Social Media Content Management",
+    "brief": "I need ongoing social media management for Instagram and Facebook, including creating and scheduling regular content. The content should be a mix of images, videos, and stories that keeps both accounts active, consistent, and engaging. Please handle post creation, captions, basic content planning, scheduling, and day-to-day account management.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 36,
+    "posted": "2026-12-26T08:32:39.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants ongoing Instagram and Facebook management: regular images, videos, and stories with captions, planning, and scheduling.",
+    "lesson": "ig5",
+    "skill": "Planning consistent posts that keep accounts active",
+    "pitch": "I can keep your Instagram and Facebook active with a regular mix of images, short videos, stories, and captions, all planned and scheduled ahead. I'll send a simple monthly content calendar for your approval first. Would a posting schedule of three to four times a week work for you?",
+    "practice": {
+     "q": "What does the client REALLY need from this ongoing work?",
+     "options": [
+      "One viral post to go big once",
+      "Steady, consistent posting that keeps both accounts active",
+      "A full paid ad campaign with budget"
+     ],
+     "right": 1,
+     "why": "Ongoing management means consistency. Keeping both accounts active and engaging on a regular schedule matters more than a single big post, and ads or strategy are outside this brief.",
+     "need": "I'll keep your Instagram and Facebook active with scheduled posts, stories, and captions.",
+     "keys": [
+      "instagram",
+      "facebook",
+      "scheduling"
+     ]
+    }
+   },
+   {
     "id": "40883791",
     "title": "Facebook Monetization Support",
     "brief": "I am originally from India and currently living in New Zealand. I am looking for an experienced and professional freelancer who specializes in Facebook (Meta) advertising, Facebook content monetization, AI-generated content production and audience growth. Please read the attached document carefully before submitting your proposal.",
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 52,
+    "bids": 69,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
     "beginner": false,
-    "ai": true,
     "summary": "Client needs a freelancer for Facebook ads, content monetization, AI-generated content, and audience growth, with a document to read first.",
-    "lesson": "ig5",
-    "skill": "Reading the whole brief before bidding",
-    "pitch": "Hi, I'd love to help with your Facebook monetization and audience growth. I've read your brief and will follow the attached document closely, starting with how your current content is performing. Would it be helpful if I sent a short plan for your first two weeks?",
     "practice": {
      "q": "Which part of the brief matters most before you bid: the ads, the monetization, or reading the attached document?",
      "options": [
@@ -1026,7 +1124,11 @@
       "monetization",
       "audience"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Reading the whole brief before bidding",
+    "pitch": "Hi, I'd love to help with your Facebook monetization and audience growth. I've read your brief and will follow the attached document closely, starting with how your current content is performing. Would it be helpful if I sent a short plan for your first two weeks?",
+    "ai": true
    },
    {
     "id": "40883347",
@@ -1035,7 +1137,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 66,
+    "bids": 79,
     "posted": "2026-12-25T16:12:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Modern-Logo-Instagram-Design",
@@ -1069,7 +1171,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 77,
+    "bids": 84,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1103,7 +1205,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 104,
+    "bids": 109,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1137,7 +1239,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 126,
+    "bids": 129,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1171,7 +1273,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 367,
+    "bids": 370,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1366,40 +1468,6 @@
     "lesson": "ig5",
     "skill": "Making the brand message impossible to miss",
     "pitch": "Hi, I read your brief for a brand awareness ad and I can create one bold, clean design that puts your brand and core message front and center for social feeds. I'll deliver it sized for Instagram, Facebook, and Stories, ready to post. Which brand colours and logo should I work with?",
-    "ai": true
-   },
-   {
-    "id": "40874459",
-    "title": "Promotional Social Media Content -- 2",
-    "brief": "I need engaging social media posts created to promote my products or services. The content should be clear, visually appealing where relevant, and written to encourage audience interest and action. Please provide polished, platform-ready post copy that aligns with my brand and supports promotional campaigns.",
-    "min": 10,
-    "max": 10,
-    "cur": "USD",
-    "bids": 52,
-    "posted": "2026-12-19T05:53:53.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/Promotional-Social-Media-Content",
-    "beginner": true,
-    "summary": "Client wants engaging, visually appealing social media posts that promote their products or services and drive audience action.",
-    "practice": {
-     "q": "What does this client REALLY need from each post?",
-     "options": [
-      "Pretty photos with no clear message",
-      "Clear copy that makes the offer and a call to action obvious",
-      "Long essays about the company's history"
-     ],
-     "right": 1,
-     "why": "Good promo posts are clear first. Beautiful visuals help, but the post must say what you're offering and what the reader should do next. Lead with the offer, then add a clear call to action.",
-     "need": "I'll write clear, action-driven post copy that promotes your products with a strong call to action.",
-     "keys": [
-      "promote",
-      "products",
-      "action"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi! I'd love to help promote your products on social media. I'll write clear, engaging post copy that highlights your offers and ends with a strong call to action that gets people buying. Would you like me to send a sample post for one of your products?",
     "ai": true
    }
   ]
