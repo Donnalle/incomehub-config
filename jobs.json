@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 27
+    "got": 28
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 23
+    "got": 22
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 41
+    "got": 44
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "excluded": 104,
-   "off-topic": 841,
+   "excluded": 112,
+   "off-topic": 823,
    "kept": 47,
-   "not english": 10,
-   "too big": 21,
-   "scam": 7,
+   "not english": 7,
+   "too big": 24,
+   "scam": 12,
    "expert": 4
   },
   "ownerKeys": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 15,
+   "ok": 16,
    "fail": 0,
    "lastError": null,
    "dropped": 13
   }
  },
- "updated": "2026-12-25T22:51:32.683Z",
+ "updated": "2026-12-26T05:50:00.876Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +236,80 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 16,
-  "cv": 6,
+  "wf": 17,
+  "cv": 5,
   "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40883664",
+    "title": "Desain Poster dan Konten Promosi",
+    "brief": "Saya membutuhkan desain poster promosi produk atau jasa serta konten Instagram/Facebook untuk mendukung peningkatan penjualan dan promosi bisnis. Desain perlu dibuat menarik, profesional, dan mudah dipahami, dengan visual yang sesuai untuk kebutuhan promosi. Hasil akhir diharapkan siap digunakan untuk publikasi di media sosial maupun materi promosi lainnya.",
+    "min": 10,
+    "max": 11,
+    "cur": "USD",
+    "bids": 9,
+    "posted": "2026-12-26T00:38:49.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Desain-Poster-dan-Konten-Promosi",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a promotional poster for a product/service plus Instagram/Facebook posts to boost sales, clean, professional, ready to publish.",
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a clean promotional poster and matching Instagram/Facebook posts that put your offer front and center, with one clear call to action so customers know what to do next. Would you like to share your product details and price so I can start a quick draft?",
+    "practice": {
+     "q": "What does the client REALLY need most: a pretty design, or something that makes people act and buy?",
+     "options": [
+      "A beautiful, artistic design with lots of detail",
+      "One clear offer with a strong call to action",
+      "Many different designs to choose from"
+     ],
+     "right": 1,
+     "why": "Promotional posts exist to drive sales, so the offer and the next step must be instantly clear. Beauty helps, but a clear offer that people can act on is what this client is paying for.",
+     "need": "I'll make a clear poster and social posts that show your offer and make people want to buy.",
+     "keys": [
+      "promosi",
+      "penjualan",
+      "media sosial"
+     ]
+    }
+   },
+   {
+    "id": "40883635",
+    "title": "Modern Pink Tumbler Design",
+    "brief": "I need a simple, modern tumbler design for sale in an online shop. The artwork should feature both a pink keychain and a pink ribbon in a clean, appealing composition suitable for product listings and printing. Please provide the final design in high-resolution, print-ready format, along with the editable source file.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 54,
+    "posted": "2026-12-25T23:33:55.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a print-ready, modern tumbler design with a pink keychain and pink ribbon for an online shop listing, plus editable source file.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: turning a request into the exact deliverable",
+    "pitch": "Hi, I can create a modern pink tumbler design with a pink keychain and ribbon, sized for your online listings and print. You'll get a high-resolution print-ready file plus the editable source so you can make changes later. Would you like a quick preview before I finish?",
+    "practice": {
+     "q": "What does the client REALLY need from this design?",
+     "options": [
+      "A clean, product-ready image that sells the tumbler online",
+      "A full brand identity with logo and colour guide",
+      "A video ad showing the tumbler in use"
+     ],
+     "right": 0,
+     "why": "The brief asks for a clean, appealing composition for product listings and print. Focus on making the tumbler and its pink accents look sharp and sellable, not on branding or video, which are outside this job.",
+     "need": "I'll deliver a clean, print-ready pink tumbler design with keychain and ribbon, plus the editable source file.",
+     "keys": [
+      "pink",
+      "tumbler",
+      "print-ready"
+     ]
+    }
+   },
    {
     "id": "40882573",
     "title": "Cafe Lightbox Dessert Advertisement",
@@ -283,7 +351,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 240,
+    "bids": 245,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -385,7 +453,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 306,
+    "bids": 307,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -419,7 +487,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 165,
+    "bids": 167,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -453,7 +521,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 91,
+    "bids": 92,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -751,40 +819,6 @@
     "skill": "Making two designs read as one campaign",
     "pitch": "Hi, I can design both Instagram posters so they share the same colours, fonts and layout, so they look like one campaign in the feed. I'll send you the final high-resolution files sized for Instagram, ready to post. Could you tell me the brand colours and the event or brand name you want featured?",
     "ai": true
-   },
-   {
-    "id": "40874335",
-    "title": "General Health Information Static Post And Brochure",
-    "brief": "I need a clear, engaging healthcare brochure that gives the general public useful general health information. The design and content should be easy to understand, visually approachable, and suitable for sharing with a broad audience. Please deliver a polished, print-ready brochure layout with well-organized content and readable typography.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 118,
-    "posted": "2026-12-19T04:00:38.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-illustrator/General-Health-Information-Static-Post",
-    "beginner": false,
-    "summary": "Client wants a clear, visually approachable, print-ready general health info brochure for broad public sharing.",
-    "practice": {
-     "q": "What does the client really need from this brochure?",
-     "options": [
-      "Dense medical details for doctors",
-      "Clear, simple health info anyone can read",
-      "A hiring ad for health workers"
-     ],
-     "right": 1,
-     "why": "Public health brochures succeed when a stranger can grasp the key message in seconds. Focus on plain language, short sections, and readable type, not clinical detail.",
-     "need": "I'll design a clear, print-ready health brochure with easy-to-read content and approachable visuals.",
-     "keys": [
-      "general health",
-      "print-ready",
-      "easy to understand"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a vague request into clear content",
-    "pitch": "I can build a clear, print-ready health brochure with short sections, plain language, and readable typography that anyone can follow. I'll send you a draft layout with organized content for your review. Would you like it in A4 or A5 format?",
-    "ai": true
    }
   ],
   "cv": [
@@ -795,16 +829,12 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 60,
+    "bids": 82,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a polished business/marketing/finance internship resume, editable and as PDF, built from their education, projects and volunteer work.",
-    "lesson": "cv4",
-    "skill": "Interviewing your client to pin down the target role",
-    "pitch": "Hi, I saw you need a student resume for business, marketing or finance internships. I'll build a clean, tailored resume from your education, projects and volunteer work, delivered as an editable file and a PDF. Which internship types are you targeting first?",
     "practice": {
      "q": "What does the client actually need delivered for this job?",
      "options": [
@@ -820,7 +850,11 @@
       "internship",
       "pdf"
      ]
-    }
+    },
+    "lesson": "cv4",
+    "skill": "Interviewing your client to pin down the target role",
+    "pitch": "Hi, I saw you need a student resume for business, marketing or finance internships. I'll build a clean, tailored resume from your education, projects and volunteer work, delivered as an editable file and a PDF. Which internship types are you targeting first?",
+    "ai": true
    },
    {
     "id": "40881948",
@@ -829,7 +863,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 122,
+    "bids": 125,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -957,43 +991,43 @@
     "skill": "Matching the resume to the job's real goal",
     "pitch": "Hi, I read your brief and I can write a clean, adaptable office resume that shows your real experience and skills clearly, without overstating anything. I'll tighten your summary, work experience, and achievements so you can reuse it across roles.",
     "ai": true
-   },
-   {
-    "id": "40874291",
-    "title": "Creating resume",
-    "brief": "Looking for a clean, modern, and ATS-friendly resume that helps you stand out to recruiters? I can help you create or redesign your resume so it looks sharp, organized, and ready to apply. With a Master's degree in Computer Science and 7 years of experience in teaching, administration, and professional documentation, I know how to structure information clearly and highlight your strongest skills. What I Offer: • New resume creation from scratch • Redesigning and formatting existing resumes/CVs • Clean, modern layouts that are easy to read • Proofreading for grammar, spelling, and alignment • Final delivery in editable Word (.docx) and PDF formats Why Work With Me? • Fast turnaround and clear",
-    "min": 6,
-    "max": 9,
-    "cur": "USD",
-    "bids": 13,
-    "posted": "2026-12-19T02:29:17.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/word/Creating-resume",
-    "beginner": true,
-    "summary": "Client wants a clean, modern, ATS-friendly resume created or redesigned, delivered as editable Word and PDF.",
-    "practice": {
-     "q": "What does the client most need from this job, and what is the one thing that would make a recruiter notice the resume?",
-     "options": [
-      "A fancy design with heavy graphics and colors",
-      "A clear, ATS-friendly layout that highlights key skills",
-      "Rewriting the candidate's career history from scratch"
-     ],
-     "right": 1,
-     "why": "The brief stresses clean, modern, and ATS-friendly. Recruiters' software scans for keywords in a simple structure, so layout clarity and skill highlights matter more than decoration. Keep the design simple and the skills easy to find.",
-     "need": "I'll redesign your resume into a clean, ATS-friendly layout with your key skills easy to spot.",
-     "keys": [
-      "ats-friendly",
-      "clean",
-      "modern"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Structuring a resume that scans well for recruiters",
-    "pitch": "Hi, I read that you need a clean, modern, ATS-friendly resume that stands out to recruiters. I'll restructure your experience and skills into an easy-to-scan layout, then proofread it and deliver it in editable Word and PDF. Would you like me to start with your current resume?",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40883791",
+    "title": "Facebook Monetization Support",
+    "brief": "I am originally from India and currently living in New Zealand. I am looking for an experienced and professional freelancer who specializes in Facebook (Meta) advertising, Facebook content monetization, AI-generated content production and audience growth. Please read the attached document carefully before submitting your proposal.",
+    "min": 135,
+    "max": 405,
+    "cur": "USD",
+    "bids": 52,
+    "posted": "2026-12-26T04:33:35.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client needs a freelancer for Facebook ads, content monetization, AI-generated content, and audience growth, with a document to read first.",
+    "lesson": "ig5",
+    "skill": "Reading the whole brief before bidding",
+    "pitch": "Hi, I'd love to help with your Facebook monetization and audience growth. I've read your brief and will follow the attached document closely, starting with how your current content is performing. Would it be helpful if I sent a short plan for your first two weeks?",
+    "practice": {
+     "q": "Which part of the brief matters most before you bid: the ads, the monetization, or reading the attached document?",
+     "options": [
+      "Running Facebook ads only",
+      "Reading the attached document first",
+      "Writing AI content for free"
+     ],
+     "right": 1,
+     "why": "The brief says to read the attached document carefully before submitting. Clients often bury key requirements there, so skipping it gets you rejected even with good skills.",
+     "need": "I'll read your attached document first, then outline how I'd grow your Facebook audience and monetization.",
+     "keys": [
+      "facebook",
+      "monetization",
+      "audience"
+     ]
+    }
+   },
    {
     "id": "40883347",
     "title": "Modern Logo and Instagram Design",
@@ -1001,16 +1035,12 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 59,
+    "bids": 66,
     "posted": "2026-12-25T16:12:40.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram-marketing/Modern-Logo-Instagram-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a clean modern logo for their brand idea plus an eye-catching Instagram promo post for a product or service, with editable files.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a clean, modern logo for your brand and an eye-catching Instagram promo post sized for the feed. You'll get editable source files plus ready-to-post exports. Which product or service would you like the post to promote?",
     "practice": {
      "q": "What does the client really need delivered: a logo alone, or a logo plus an Instagram post that sells something?",
      "options": [
@@ -1026,7 +1056,11 @@
       "instagram",
       "editable"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design a clean, modern logo for your brand and an eye-catching Instagram promo post sized for the feed. You'll get editable source files plus ready-to-post exports. Which product or service would you like the post to promote?",
+    "ai": true
    },
    {
     "id": "40883085",
@@ -1035,7 +1069,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 70,
+    "bids": 77,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1069,7 +1103,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 96,
+    "bids": 104,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1103,7 +1137,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 121,
+    "bids": 126,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1137,7 +1171,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 362,
+    "bids": 367,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1366,40 +1400,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi! I'd love to help promote your products on social media. I'll write clear, engaging post copy that highlights your offers and ends with a strong call to action that gets people buying. Would you like me to send a sample post for one of your products?",
-    "ai": true
-   },
-   {
-    "id": "40874200",
-    "title": "Desain Postingan Acara Menarik",
-    "brief": "Saya membutuhkan desain postingan media sosial untuk membagikan pengumuman atau acara. Desain akan digunakan untuk Instagram dan Facebook, dengan tampilan yang menarik, jelas, dan sesuai untuk audiens di kedua platform. Hasil akhir yang saya perlukan adalah file desain siap unggah serta file sumber yang dapat diedit.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 48,
-    "posted": "2026-12-18T23:45:47.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Desain-Postingan-Acara-Menarik",
-    "beginner": false,
-    "summary": "Client wants social media post designs for event announcements, sized and styled for Instagram and Facebook, delivered as ready-to-upload files plus editable source files.",
-    "practice": {
-     "q": "The client wants one design for both Instagram and Facebook. What is the most important thing to get right so the post works on both platforms?",
-     "options": [
-      "Use the same size and crop on both",
-      "Keep key text clear and inside a safe central area",
-      "Add as many details and colors as possible"
-     ],
-     "right": 1,
-     "why": "Instagram and Facebook crop and display posts differently, so the event name, date, and key info must sit in a central safe zone. Designing for that makes the post look sharp on both.",
-     "need": "I'll design eye-catching event posts for Instagram and Facebook, with ready-to-upload files and editable source files.",
-     "keys": [
-      "instagram",
-      "facebook",
-      "editable"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Designing posts that read clearly on every platform",
-    "pitch": "Hi, I'd love to design your event announcement posts for Instagram and Facebook. I'll make each one clear and eye-catching, with the key date and details placed so they display well on both platforms. You'll get ready-to-upload files plus editable source files.",
     "ai": true
    }
   ]
