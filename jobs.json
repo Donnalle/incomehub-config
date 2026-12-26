@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 10
+    "got": 9
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 28
+    "got": 26
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 18
+    "got": 17
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 24
+    "got": 23
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 45
+    "got": 47
    },
    {
     "svc": "ig",
@@ -172,13 +172,13 @@
    ]
   },
   "reasons": {
-   "not english": 8,
-   "excluded": 100,
-   "off-topic": 834,
-   "kept": 49,
-   "too big": 26,
-   "scam": 15,
-   "expert": 4
+   "kept": 52,
+   "not english": 7,
+   "excluded": 97,
+   "off-topic": 810,
+   "too big": 22,
+   "scam": 11,
+   "expert": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 16,
+   "ok": 18,
    "fail": 0,
    "lastError": null,
-   "dropped": 13
+   "dropped": 16
   }
  },
- "updated": "2026-12-26T12:58:38.519Z",
+ "updated": "2026-12-26T21:46:59.907Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,45 +236,79 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 17,
+  "wf": 18,
   "cv": 6,
-  "ig": 13
+  "ig": 12
  },
  "services": {
   "wf": [
    {
-    "id": "40883664",
-    "title": "Desain Poster dan Konten Promosi",
-    "brief": "Saya membutuhkan desain poster promosi produk atau jasa serta konten Instagram/Facebook untuk mendukung peningkatan penjualan dan promosi bisnis. Desain perlu dibuat menarik, profesional, dan mudah dipahami, dengan visual yang sesuai untuk kebutuhan promosi. Hasil akhir diharapkan siap digunakan untuk publikasi di media sosial maupun materi promosi lainnya.",
-    "min": 10,
-    "max": 11,
+    "id": "40884684",
+    "title": "Traditional Astrology Brochure Design",
+    "brief": "I need my ready brochure content designed into a professional, attractive A4 astrology consultation brochure that follows the colour theme of my visiting card. The visual style should feel Traditional and spiritual while remaining clear, polished, and suitable for prospective clients. Please use only copyright-free photos or images that complement the design. The final artwork must be fully print-ready, with appropriate print specifications such as high-resolution graphics, CMYK colour mode, bleed, margins, and correct file setup for professional printing. I would also welcome practical suggestions or improvement points that can enhance the brochure’s appearance and readability. The brochure",
+    "min": 8,
+    "max": 32,
     "cur": "USD",
-    "bids": 12,
-    "posted": "2026-12-26T00:38:49.000Z",
+    "bids": 36,
+    "posted": "2026-12-26T19:16:43.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Desain-Poster-dan-Konten-Promosi",
+    "url": "https://www.freelancer.com/projects/print-design/Traditional-Astrology-Brochure-Design",
     "beginner": true,
-    "summary": "Client wants a promotional poster for a product/service plus Instagram/Facebook posts to boost sales, clean, professional, ready to publish.",
+    "ai": true,
+    "summary": "Client wants an A4 traditional, spiritual astrology consultation brochure, print-ready in CMYK with bleed, matching their visiting card colours.",
+    "lesson": "wf4",
+    "skill": "Briefing the client on print specs and brand match",
+    "pitch": "Hi, I can design your A4 astrology consultation brochure to match your visiting card's colours, with a clean, traditional look that feels spiritual yet easy to read. I'll deliver a print-ready file in CMYK with bleed, margins and high-resolution, copyright-free images.",
     "practice": {
-     "q": "What does the client REALLY need most: a pretty design, or something that makes people act and buy?",
+     "q": "What does the client REALLY need beyond a pretty brochure?",
      "options": [
-      "A beautiful, artistic design with lots of detail",
-      "One clear offer with a strong call to action",
-      "Many different designs to choose from"
+      "Just a colourful A4 layout with any images",
+      "A print-ready file that matches the card and reads clearly",
+      "A website design with astrology animations"
      ],
      "right": 1,
-     "why": "Promotional posts exist to drive sales, so the offer and the next step must be instantly clear. Beauty helps, but a clear offer that people can act on is what this client is paying for.",
-     "need": "I'll make a clear poster and social posts that show your offer and make people want to buy.",
+     "why": "The brief asks for more than decoration: it needs print specs (CMYK, bleed, margins, high-res) and a look that matches the visiting card. A pretty layout alone would fail at the printer. Check the print requirements first.",
+     "need": "I'll design your A4 astrology brochure to match your card, print-ready in CMYK with bleed.",
      "keys": [
-      "promosi",
-      "penjualan",
-      "media sosial"
+      "a4",
+      "cmyk",
+      "bleed"
      ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a clean promotional poster and matching Instagram/Facebook posts that put your offer front and center, with one clear call to action so customers know what to do next. Would you like to share your product details and price so I can start a quick draft?",
-    "ai": true
+    }
+   },
+   {
+    "id": "40884575",
+    "title": "Luxury Nightclub Social Media Designer — 12 posts/month, ongoing",
+    "brief": "Blondies Cabaret is a high-end lounge/club in Calgary. We need 12 designs per month, each delivered in Instagram Story (9:16) and square post (1:1) sizes. Same design, two sizes. Style: high-end Las Vegas lounge — black, gold, cinematic, premium. Reference attached: match this layout and mood, but elevate the typography to a refined Vegas lounge standard — elegant, letterspaced, gold-accented. Not neon EDM flyer style, not cheap-looking. You must source or create all imagery yourself (AI-generated imagery is fine). We provide the text for each post and our logo; you do all graphic design work in Photoshop with layered source files. Budget: $200 USD/month ongoing. Paid trial first: one design",
+    "min": 100,
+    "max": 250,
+    "cur": "USD",
+    "bids": 143,
+    "posted": "2026-12-26T17:15:52.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
+    "beginner": false,
+    "ai": true,
+    "summary": "Design 12 monthly luxury lounge posts (9:16 & 1:1) in black/gold Vegas style, all imagery sourced or AI-made.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and confirming deliverables",
+    "pitch": "I'd love to design Blondies Cabaret's monthly posts in the black-and-gold Vegas lounge style you described. I'll deliver each design in both 9:16 and 1:1 with layered Photoshop files, starting with the paid trial. Would you like to see a sample direction first?",
+    "practice": {
+     "q": "Which deliverable matters most to this client beyond just making the designs look good?",
+     "options": [
+      "Two sizes per design, layered Photoshop files",
+      "Using only the client's own stock photos",
+      "Writing the captions and posting schedule"
+     ],
+     "right": 0,
+     "why": "The brief asks for each design in both sizes plus layered source files, and the client supplies the text, so your job is the layout and the finished files. Captions and posting aren't part of it.",
+     "need": "I'll deliver two sizes per design, with layered Photoshop files, for Blondies' 12 monthly posts.",
+     "keys": [
+      "two sizes",
+      "layered",
+      "gold"
+     ]
+    }
    },
    {
     "id": "40883635",
@@ -283,7 +317,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 64,
+    "bids": 70,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -317,7 +351,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 67,
+    "bids": 68,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -351,7 +385,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 250,
+    "bids": 258,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -385,7 +419,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 31,
+    "bids": 32,
     "posted": "2026-12-24T16:03:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design",
@@ -453,7 +487,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 311,
+    "bids": 316,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -487,7 +521,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 168,
+    "bids": 172,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -521,7 +555,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 95,
+    "bids": 99,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -657,7 +691,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 227,
+    "bids": 228,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -691,7 +725,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 62,
+    "bids": 63,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -793,7 +827,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 94,
+    "bids": 97,
     "posted": "2026-12-20T05:28:08.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
@@ -829,16 +863,12 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 19,
+    "bids": 26,
     "posted": "2026-12-26T09:09:04.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants an ATS-friendly, modern CV in .docx and PDF, highlighting data entry, transcription, and AI evaluation work.",
-    "lesson": "cv3",
-    "skill": "Reading the brief for every deliverable",
-    "pitch": "Hi, I can build your ATS-friendly CV as an editable .docx and a high-quality PDF, with clear sections. I'll put your data entry, transcription and Project Aether AI evaluation work front and centre so IT and AI recruiters see it fast. Would you like a quick look at my sample layout first?",
     "practice": {
      "q": "Which format does the client need delivered, and what must the CV prioritise?",
      "options": [
@@ -854,7 +884,11 @@
       "docx",
       "project aether"
      ]
-    }
+    },
+    "lesson": "cv3",
+    "skill": "Reading the brief for every deliverable",
+    "pitch": "Hi, I can build your ATS-friendly CV as an editable .docx and a high-quality PDF, with clear sections. I'll put your data entry, transcription and Project Aether AI evaluation work front and centre so IT and AI recruiters see it fast. Would you like a quick look at my sample layout first?",
+    "ai": true
    },
    {
     "id": "40883544",
@@ -863,7 +897,7 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 96,
+    "bids": 106,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -897,7 +931,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 128,
+    "bids": 130,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -965,7 +999,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 30,
+    "bids": 31,
     "posted": "2026-12-21T16:15:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
@@ -999,7 +1033,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 165,
+    "bids": 166,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1035,16 +1069,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 19,
+    "bids": 24,
     "posted": "2026-12-26T10:57:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Caption-Instagram-Santai-dan-Reflektif",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a relaxed, personal Instagram caption from their paragraph about writing as a way to untangle thoughts, keeping the reflective tone.",
-    "lesson": "ig5",
-    "skill": "Keeping the message while changing the voice",
-    "pitch": "Hi! I read your brief and I can turn your paragraph into a relaxed, personal Instagram caption that keeps its reflective core about writing to untangle your thoughts. I'll deliver a ready-to-post version that still reads naturally. Would you like to see a sample first?",
     "practice": {
      "q": "What does the client REALLY need the caption to keep from the original paragraph?",
      "options": [
@@ -1060,7 +1090,11 @@
       "casual",
       "caption"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Keeping the message while changing the voice",
+    "pitch": "Hi! I read your brief and I can turn your paragraph into a relaxed, personal Instagram caption that keeps its reflective core about writing to untangle your thoughts. I'll deliver a ready-to-post version that still reads naturally. Would you like to see a sample first?",
+    "ai": true
    },
    {
     "id": "40884046",
@@ -1069,16 +1103,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 36,
+    "bids": 37,
     "posted": "2026-12-26T08:32:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants ongoing Instagram and Facebook management: regular images, videos, and stories with captions, planning, and scheduling.",
-    "lesson": "ig5",
-    "skill": "Planning consistent posts that keep accounts active",
-    "pitch": "I can keep your Instagram and Facebook active with a regular mix of images, short videos, stories, and captions, all planned and scheduled ahead. I'll send a simple monthly content calendar for your approval first. Would a posting schedule of three to four times a week work for you?",
     "practice": {
      "q": "What does the client REALLY need from this ongoing work?",
      "options": [
@@ -1094,7 +1124,11 @@
       "facebook",
       "scheduling"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Planning consistent posts that keep accounts active",
+    "pitch": "I can keep your Instagram and Facebook active with a regular mix of images, short videos, stories, and captions, all planned and scheduled ahead. I'll send a simple monthly content calendar for your approval first. Would a posting schedule of three to four times a week work for you?",
+    "ai": true
    },
    {
     "id": "40883791",
@@ -1103,7 +1137,7 @@
     "min": 135,
     "max": 405,
     "cur": "USD",
-    "bids": 69,
+    "bids": 83,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1131,47 +1165,13 @@
     "ai": true
    },
    {
-    "id": "40883347",
-    "title": "Modern Logo and Instagram Design",
-    "brief": "I need a clean, modern logo design that brings my brand idea to life and creates a strong visual identity. I also need an Instagram promotional post designed to promote a product or service. The design should be eye-catching, professional, and suitable for Instagram’s format. Please provide polished, editable design files along with ready-to-use final exports.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 79,
-    "posted": "2026-12-25T16:12:40.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/instagram-marketing/Modern-Logo-Instagram-Design",
-    "beginner": false,
-    "summary": "Client wants a clean modern logo for their brand idea plus an eye-catching Instagram promo post for a product or service, with editable files.",
-    "practice": {
-     "q": "What does the client really need delivered: a logo alone, or a logo plus an Instagram post that sells something?",
-     "options": [
-      "Just a logo, sent as a flat image",
-      "A logo plus one Instagram promo post, editable and exported",
-      "A full brand book with ten Instagram templates"
-     ],
-     "right": 1,
-     "why": "Both pieces are asked for, and the post must be sized for Instagram and ready to use. Editable source files plus clean exports cover the brief. A logo alone misses half of it, and a brand book goes beyond scope.",
-     "need": "I'll design a clean modern logo and an Instagram promo post, both editable and ready to post.",
-     "keys": [
-      "logo",
-      "instagram",
-      "editable"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a clean, modern logo for your brand and an eye-catching Instagram promo post sized for the feed. You'll get editable source files plus ready-to-post exports. Which product or service would you like the post to promote?",
-    "ai": true
-   },
-   {
     "id": "40883085",
     "title": "Ongoing Social Media Creative Support",
     "brief": "I need ongoing creative support focused on graphic design for social media and marketing. The work will include creating polished, engaging visual content along with social media posts and captions tailored for Instagram and Facebook. I want designs and copy that feel consistent with my brand, are ready to publish, and support ongoing marketing campaigns. Please be comfortable creating attention-grabbing social graphics and writing clear, audience-friendly captions for regular content needs.",
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 84,
+    "bids": 89,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1205,7 +1205,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 109,
+    "bids": 115,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1239,7 +1239,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 129,
+    "bids": 132,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1273,7 +1273,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 370,
+    "bids": 373,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1307,7 +1307,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 56,
+    "bids": 57,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1341,7 +1341,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 80,
+    "bids": 81,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1409,7 +1409,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-20T23:06:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-for-Four",
