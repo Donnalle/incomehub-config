@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 6
+    "got": 3
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 15
+    "got": 14
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 24
+    "got": 22
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 42
+    "got": 44
    },
    {
     "svc": "ig",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
+   "excluded": 132,
    "kept": 54,
-   "too big": 32,
-   "excluded": 108,
-   "not english": 7,
-   "off-topic": 788,
-   "old": 2,
-   "scam": 3,
+   "too big": 36,
+   "not english": 6,
+   "off-topic": 772,
+   "scam": 5,
    "expert": 1
   },
   "ownerKeys": null,
@@ -221,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 22,
+   "ok": 19,
    "fail": 0,
    "lastError": null,
-   "dropped": 18
+   "dropped": 17
   }
  },
- "updated": "2026-12-27T13:12:38.316Z",
+ "updated": "2026-12-27T22:14:41.170Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,9 +236,9 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 15,
+  "wf": 13,
   "cv": 6,
-  "ig": 12
+  "ig": 13
  },
  "services": {
   "wf": [
@@ -250,16 +249,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 72,
+    "bids": 92,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a clean, HD promotional poster for a product/service, optimized for WhatsApp Status and social media, delivered in 1-2 days.",
-    "lesson": "wf4",
-    "skill": "Briefing the client to get the right poster",
-    "pitch": "I'd love to design your HD promotional poster for WhatsApp Status and social media. I'll deliver a clean, well-lit layout with a clear offer, ready to publish within 48 hours. What product or service are we promoting?",
     "practice": {
      "q": "What does the client REALLY need from this poster?",
      "options": [
@@ -275,41 +270,11 @@
       "whatsapp",
       "poster"
      ]
-    }
-   },
-   {
-    "id": "40885354",
-    "title": "Financial Services Business Banner Design",
-    "brief": "I'm looking for a professional banner design for my financial services business. The primary goal of the banner is to get people to contact or sign up with us. It will be used on printed materials. Key Requirements: - Eye-catching and professional design - Clear and persuasive call to action - Brand-consistent colors and fonts - High-resolution for print quality Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in banner design - Familiarity with financial services branding - Attention to detail and creativity Please include samples of your previous work in your bids.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 35,
-    "posted": "2026-12-27T10:07:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/branding/Financial-Services-Business-Banner",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants a professional, high-res print banner for their financial services business that drives people to contact or sign up.",
+    },
     "lesson": "wf4",
-    "skill": "Briefing the client: finding the one goal the design must serve",
-    "pitch": "Hi, I'd love to create your financial services banner. I'll deliver a clean, high-resolution print file in your brand colors with a bold, easy-to-read call to action that gets people to contact or sign up. Would you like to share your logo and preferred fonts?",
-    "practice": {
-     "q": "What is the single most important result this banner must achieve?",
-     "options": [
-      "Make people admire the design",
-      "Get people to contact or sign up",
-      "Show the company's history"
-     ],
-     "right": 1,
-     "why": "Every choice on a banner should serve one action. Here that action is contact or sign-up, so the design must make that call to action obvious and easy to spot from a distance.",
-     "need": "I'll design a clear, print-ready banner in your brand colors with a bold call to action.",
-     "keys": [
-      "contact",
-      "sign up",
-      "call to action"
-     ]
-    }
+    "skill": "Briefing the client to get the right poster",
+    "pitch": "I'd love to design your HD promotional poster for WhatsApp Status and social media. I'll deliver a clean, well-lit layout with a clear offer, ready to publish within 48 hours. What product or service are we promoting?",
+    "ai": true
    },
    {
     "id": "40884575",
@@ -318,7 +283,7 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 160,
+    "bids": 166,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
@@ -352,7 +317,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 73,
+    "bids": 77,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -386,7 +351,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 73,
+    "bids": 74,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -420,7 +385,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 267,
+    "bids": 273,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -488,7 +453,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 78,
+    "bids": 81,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -522,7 +487,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 323,
+    "bids": 328,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -556,7 +521,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 179,
+    "bids": 178,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -590,7 +555,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 103,
+    "bids": 105,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -718,40 +683,6 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I read your brief for a promotional graphic and I can make a clean, eye-catching design that puts your offer front and centre, so it's readable at a glance on WhatsApp and in print. I'll deliver print-ready and screen-ready files in high-quality formats.",
     "ai": true
-   },
-   {
-    "id": "40876642",
-    "title": "Luxury Hijab Promotional Poster Design",
-    "brief": "# CLARA FASHION – Promotional Poster Design I am looking for a creative designer to create an attractive and professional promotional poster for my hijab business, **Clara Fashion**. **Business Details:** - Business Name: CLARA FASHION - Products: Shawls and Bawal Hijabs - Product Variety: Available in multiple beautiful colours. - Social Media: Instagram / TikTok – @clarafashion **Design Requirements:** - Elegant, modern, feminine and luxurious theme. - Colour palette: Black, beige and soft grey. - Include the Clara Fashion logo. - Showcase beautiful shawls and bawal hijabs in different colours. - Include the social media username @clarafashion. - Use attractive typography and a clean, prof",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 235,
-    "posted": "2026-12-20T18:23:35.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
-    "beginner": true,
-    "summary": "Client wants an elegant black, beige and grey promo poster for hijab brand Clara Fashion, with logo, product shots and @clarafashion.",
-    "practice": {
-     "q": "What does the client most need from this poster?",
-     "options": [
-      "A cheap, bright sale flyer full of discount text",
-      "An elegant, luxurious poster showcasing products and the brand handle",
-      "A video ad script for TikTok"
-     ],
-     "right": 1,
-     "why": "The brief stresses luxury, a restrained palette and showing the shawls and bawal hijabs, plus the handle. Cheap sale styling would clash with the premium brand. Lead with what the brand is selling, then the handle.",
-     "need": "I'll design a luxury poster for Clara Fashion in black, beige and grey, with your logo and @clarafashion.",
-     "keys": [
-      "luxurious",
-      "black beige grey",
-      "@clarafashion"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Matching the design tone to the client's brand",
-    "pitch": "Hi, I'd love to design your Clara Fashion poster. I'll create an elegant black, beige and grey layout that shows off your shawls and bawal hijabs in their colours, with your logo and @clarafashion clearly placed. Would you like to see a quick concept before I start the final version?",
-    "ai": true
    }
   ],
   "cv": [
@@ -762,7 +693,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 28,
+    "bids": 30,
     "posted": "2026-12-26T09:09:04.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
@@ -796,7 +727,7 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 112,
+    "bids": 119,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -830,7 +761,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 134,
+    "bids": 138,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -864,7 +795,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 54,
+    "bids": 55,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -932,7 +863,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 171,
+    "bids": 172,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -962,22 +893,86 @@
   ],
   "ig": [
    {
+    "id": "40885839",
+    "title": "Promosi Layanan di Media Sosial",
+    "brief": "Saya ingin mencoba pendekatan baru untuk mempromosikan layanan saya dan mendapatkan lebih banyak pelanggan baru melalui media sosial seperti Instagram, Facebook, atau TikTok. Saya membutuhkan bantuan untuk membuat strategi promosi yang sederhana namun efektif, termasuk ide konten dan materi visual yang sesuai dengan layanan saya. Hasilnya diharapkan dapat membantu layanan saya lebih menarik, mudah dikenal, dan mendorong calon pelanggan untuk menghubungi saya.",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 8,
+    "posted": "2026-12-27T17:46:01.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Promosi-Layanan-Media-Sosial",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants simple, effective Instagram/Facebook/TikTok promo ideas and visuals to attract new customers for their service.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read that you want social media promos that bring in new customers. I can create a simple plan with post ideas and matching visuals that show clearly what you offer and why people should message you. Would you like me to send a sample post for your service first?",
+    "practice": {
+     "q": "What does the client REALLY need most from this job?",
+     "options": [
+      "Just pretty photos to look nice",
+      "A simple promo plan that makes customers contact them",
+      "Running their ads and paying their bills"
+     ],
+     "right": 1,
+     "why": "Pretty posts alone won't bring customers. Focus on a simple plan: clear content ideas and visuals that make the service easy to understand and gives people a reason to message the client.",
+     "need": "I'll build a simple social media plan with post ideas and visuals that make your service easy to spot and ask about.",
+     "keys": [
+      "new",
+      "customers",
+      "visuals"
+     ]
+    }
+   },
+   {
+    "id": "40885693",
+    "title": "TikTok Edit & Enhancement Expert -- 2",
+    "brief": "I’m producing a series of TikTok shorts and need a creative editor who can weave smooth, eye-catching transitions into each clip while also polishing the source media before it ever hits the timeline. Here’s what the job involves: • TikTok edits focused on dynamic, seamless Transitions that keep viewers watching to the end. • Image / video prep that includes: – Color correction – Adding filters Footage will be supplied in batches of 3-5 clips (15–30 seconds each). I’ll pass along reference edits so you can match pacing and style. Final exports must be TikTok-ready (vertical, 1080 × 1920, h.264, max quality). When you reply, drop a link to past work that shows your transition game—especially ",
+    "min": 13,
+    "max": 26,
+    "cur": "USD",
+    "bids": 59,
+    "posted": "2026-12-27T15:40:28.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/after-effects/TikTok-Edit-Enhancement-Expert",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client needs a TikTok editor for 15-30s vertical shorts: smooth transitions, color correction, filters, exported 1080x1920 h.264.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help with your TikTok series. I'll add smooth, eye-catching transitions to each short, polish color and filters before editing, and export every clip at 1080x1920 h.264. Would you share one reference edit so I can match the pacing?",
+    "practice": {
+     "q": "What does the client REALLY need from this job?",
+     "options": [
+      "Only trimming clips into a single timeline",
+      "Smooth transitions plus polished color and filters",
+      "Filming new footage for each TikTok short"
+     ],
+     "right": 1,
+     "why": "The brief wants eye-catching transitions that keep viewers watching, plus color and filter prep before editing. Trimming alone misses the point, and filming is outside this service.",
+     "need": "I'll deliver smooth, eye-catching TikTok transitions with clean color correction and TikTok-ready 1080x1920 exports.",
+     "keys": [
+      "transitions",
+      "color",
+      "tiktok"
+     ]
+    }
+   },
+   {
     "id": "40885413",
     "title": "Dual Business Social Media Campaign",
     "brief": "I need engaging social media posts and ads for both a logistics company and a concierge business. The goal is to get more customer inquiries for both businesses. Requirements: - Separate designs for each business - Designs should be tailored to get more customer inquiries Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in social media ads/posts - Ability to create engaging, inquiry-driven content - Experience with logistics and concierge industries is a plus",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 84,
+    "bids": 112,
     "posted": "2026-12-27T11:24:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants separate Instagram posts and ads for a logistics firm and a concierge business, designed to drive customer inquiries.",
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your logistics and concierge campaigns. I'll design a separate set of posts and ads for each business, with one clear call to action per design that drives inquiries. Would you like to see a few samples of similar work first?",
     "practice": {
      "q": "What does the client REALLY need from these designs?",
      "options": [
@@ -993,7 +988,11 @@
       "logistics",
       "concierge"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help with your logistics and concierge campaigns. I'll design a separate set of posts and ads for each business, with one clear call to action per design that drives inquiries. Would you like to see a few samples of similar work first?",
+    "ai": true
    },
    {
     "id": "40885108",
@@ -1002,16 +1001,12 @@
     "min": 7,
     "max": 20,
     "cur": "USD",
-    "bids": 49,
+    "bids": 58,
     "posted": "2026-12-27T06:18:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/video-editing/Instagram-Reels-for-Local-Services",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants short, polished Instagram Reels promoting their local in-person services, with strong hooks and a clear call to action.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for Instagram Reels promoting your local services. I'll write short scripts with a hook in the first two seconds, a clear offer, and a call to action viewers can act on right away. Would you like to see a sample script for one of your services?",
     "practice": {
      "q": "What does the client REALLY need from these Reels?",
      "options": [
@@ -1027,7 +1022,11 @@
       "services",
       "action"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for Instagram Reels promoting your local services. I'll write short scripts with a hook in the first two seconds, a clear offer, and a call to action viewers can act on right away. Would you like to see a sample script for one of your services?",
+    "ai": true
    },
    {
     "id": "40884980",
@@ -1036,7 +1035,7 @@
     "min": 7,
     "max": 20,
     "cur": "USD",
-    "bids": 30,
+    "bids": 39,
     "posted": "2026-12-27T04:19:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/virtual-assistant/Skilled-for-Social-Media",
@@ -1104,7 +1103,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1138,7 +1137,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 90,
+    "bids": 91,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1172,7 +1171,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 125,
+    "bids": 128,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1206,7 +1205,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 141,
+    "bids": 144,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1240,7 +1239,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 380,
+    "bids": 386,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1274,7 +1273,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 58,
+    "bids": 61,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1308,7 +1307,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 82,
+    "bids": 83,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1333,40 +1332,6 @@
     "lesson": "ig5",
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I can script a clear, friendly narration for your AI tools video, with real-life examples of how ChatGPT, Gemini and Canva save time and boost creativity for beginners. I'll deliver a short script with scene notes ready for your recording. Would you like a sample intro first?",
-    "ai": true
-   },
-   {
-    "id": "40876851",
-    "title": "Social Media Outreach for Four Brands -- 2",
-    "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 56,
-    "posted": "2026-12-20T23:24:59.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-for-Four",
-    "beginner": false,
-    "summary": "Client wants Instagram, TikTok, Facebook and YouTube posts for 4 brands, aiming for maximum reach, for $47/month total.",
-    "practice": {
-     "q": "What does the client most need you to focus on?",
-     "options": [
-      "Maximum reach across all four platforms",
-      "Posting on the client's personal accounts",
-      "Filming video content for each brand"
-     ],
-     "right": 0,
-     "why": "The client says they want maximum reach, not personal account work. Read the goal first, then the scope. Video filming isn't part of this job.",
-     "need": "I'll plan and post reach-focused content for all four of your brands on Instagram.",
-     "keys": [
-      "maximum",
-      "reach",
-      "four"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Writing posts that reach the widest audience",
-    "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
     "ai": true
    }
   ]
