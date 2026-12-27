@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 8
+    "got": 6
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 25
+    "got": 23
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 14
+    "got": 15
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 23
+    "got": 24
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 47
+    "got": 42
    },
    {
     "svc": "ig",
@@ -172,14 +172,14 @@
    ]
   },
   "reasons": {
-   "excluded": 103,
-   "kept": 52,
+   "kept": 54,
+   "too big": 32,
+   "excluded": 108,
    "not english": 7,
-   "off-topic": 817,
-   "too big": 23,
+   "off-topic": 788,
    "old": 2,
-   "scam": 5,
-   "expert": 2
+   "scam": 3,
+   "expert": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -221,13 +221,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
+   "ok": 22,
    "fail": 0,
    "lastError": null,
-   "dropped": 17
+   "dropped": 18
   }
  },
- "updated": "2026-12-27T05:41:36.432Z",
+ "updated": "2026-12-27T13:12:38.316Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -237,12 +237,80 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 16,
+  "wf": 15,
   "cv": 6,
   "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40885376",
+    "title": "HD Promotional Poster Design",
+    "brief": "I need a clean, attractive business or promotional poster to promote a product or service. The design should include professional photo editing, an appealing background, balanced lighting, and polished finishing. Please deliver an HD-quality image optimized for WhatsApp Status and social media posting. The final design should look sharp, visually engaging, and ready to publish within 1–2 days.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 72,
+    "posted": "2026-12-27T10:32:44.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a clean, HD promotional poster for a product/service, optimized for WhatsApp Status and social media, delivered in 1-2 days.",
+    "lesson": "wf4",
+    "skill": "Briefing the client to get the right poster",
+    "pitch": "I'd love to design your HD promotional poster for WhatsApp Status and social media. I'll deliver a clean, well-lit layout with a clear offer, ready to publish within 48 hours. What product or service are we promoting?",
+    "practice": {
+     "q": "What does the client REALLY need from this poster?",
+     "options": [
+      "Fancy effects and many colours",
+      "A clear, eye-catching ad ready to share fast",
+      "A full marketing strategy and campaign plan"
+     ],
+     "right": 1,
+     "why": "Clients hiring for promo posters want one thing: a sharp, readable design that grabs attention on a phone screen quickly. Fancy effects and strategy are beyond this job. Focus on clarity, a strong offer, and a clean layout.",
+     "need": "I'll deliver a sharp, phone-ready HD poster for your WhatsApp Status within 48 hours.",
+     "keys": [
+      "hd",
+      "whatsapp",
+      "poster"
+     ]
+    }
+   },
+   {
+    "id": "40885354",
+    "title": "Financial Services Business Banner Design",
+    "brief": "I'm looking for a professional banner design for my financial services business. The primary goal of the banner is to get people to contact or sign up with us. It will be used on printed materials. Key Requirements: - Eye-catching and professional design - Clear and persuasive call to action - Brand-consistent colors and fonts - High-resolution for print quality Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in banner design - Familiarity with financial services branding - Attention to detail and creativity Please include samples of your previous work in your bids.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 35,
+    "posted": "2026-12-27T10:07:46.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/branding/Financial-Services-Business-Banner",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a professional, high-res print banner for their financial services business that drives people to contact or sign up.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: finding the one goal the design must serve",
+    "pitch": "Hi, I'd love to create your financial services banner. I'll deliver a clean, high-resolution print file in your brand colors with a bold, easy-to-read call to action that gets people to contact or sign up. Would you like to share your logo and preferred fonts?",
+    "practice": {
+     "q": "What is the single most important result this banner must achieve?",
+     "options": [
+      "Make people admire the design",
+      "Get people to contact or sign up",
+      "Show the company's history"
+     ],
+     "right": 1,
+     "why": "Every choice on a banner should serve one action. Here that action is contact or sign-up, so the design must make that call to action obvious and easy to spot from a distance.",
+     "need": "I'll design a clear, print-ready banner in your brand colors with a bold call to action.",
+     "keys": [
+      "contact",
+      "sign up",
+      "call to action"
+     ]
+    }
+   },
    {
     "id": "40884575",
     "title": "Luxury Nightclub Social Media Designer — 12 posts/month, ongoing",
@@ -250,7 +318,7 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 151,
+    "bids": 160,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
@@ -284,7 +352,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 72,
+    "bids": 73,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -318,7 +386,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 71,
+    "bids": 73,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -352,7 +420,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 262,
+    "bids": 267,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -420,7 +488,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 77,
+    "bids": 78,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -454,7 +522,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 317,
+    "bids": 323,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -488,7 +556,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 176,
+    "bids": 179,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -522,7 +590,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 101,
+    "bids": 103,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -658,7 +726,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 230,
+    "bids": 235,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -684,108 +752,6 @@
     "skill": "Matching the design tone to the client's brand",
     "pitch": "Hi, I'd love to design your Clara Fashion poster. I'll create an elegant black, beige and grey layout that shows off your shawls and bawal hijabs in their colours, with your logo and @clarafashion clearly placed. Would you like to see a quick concept before I start the final version?",
     "ai": true
-   },
-   {
-    "id": "40876174",
-    "title": "Professional Graphic Design & Social Media Branding Services",
-    "brief": "I am looking for professional and creative graphic design solutions to establish a strong, consistent, and recognizable brand identity across digital and print platforms. The project involves creating visually appealing social media graphics, promotional advertisements, marketing banners, flyers, brochures, and posters for platforms such as Instagram, Facebook, TikTok, and YouTube. The designs should reflect the brand's identity, communicate its message effectively, capture audience attention, and help increase brand awareness and engagement. The ideal designer should have a strong understanding of visual communication, typography, color combinations, branding, and modern design trends. **De",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 64,
-    "posted": "2026-12-20T11:26:34.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
-    "beginner": false,
-    "summary": "Client wants consistent branded graphics: social posts, banners, flyers and posters for Instagram, Facebook, TikTok and YouTube that boost awareness.",
-    "practice": {
-     "q": "Before designing anything, what does the client REALLY need from these graphics?",
-     "options": [
-      "Just pretty templates for posting",
-      "A consistent brand look that builds recognition",
-      "Lots of different styles to test"
-     ],
-     "right": 1,
-     "why": "The brief stresses a consistent, recognizable identity across platforms. Pretty one-off designs miss that. Ask about the brand's colors, fonts and tone first, then design a repeatable system.",
-     "need": "I'll build a consistent brand kit and social graphics that stay recognizable across Instagram, Facebook and TikTok.",
-     "keys": [
-      "consistent",
-      "brand identity",
-      "social media"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client before designing",
-    "pitch": "I'll create a simple brand kit first, with colors, fonts and layout rules, then turn it into social posts, banners and flyers that look consistent on Instagram, Facebook and TikTok. Would you like me to start with your logo and brand colors?",
-    "ai": true
-   },
-   {
-    "id": "40876036",
-    "title": "Luxury Apartment Sales Brochure Design",
-    "brief": "I need a modern and luxurious brochure to promote my apartments for sale. The brochure should include: - Apartment photos and key features - Floor plans and apartment sizes - Location map and nearby amenities Ideal skills and experience: - Graphic design expertise - Experience with luxury real estate marketing - Ability to create clean, modern layouts Please provide a portfolio with similar work. The selected freelancer will handle all design work for this brochure.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 86,
-    "posted": "2026-12-20T09:18:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
-    "beginner": false,
-    "summary": "Client wants a modern, luxurious sales brochure for apartments: photos, features, floor plans, sizes, and a location map with nearby amenities.",
-    "practice": {
-     "q": "Which part of the brief matters most for selling these apartments, and why?",
-     "options": [
-      "Floor plans and apartment sizes",
-      "Apartment photos and key features",
-      "Location map and nearby amenities"
-     ],
-     "right": 1,
-     "why": "Buyers decide on the feel of the place first. Lead with strong photos and key features, then support them with plans and location. Clean hierarchy sells.",
-     "need": "I'll design a clean, luxurious brochure with strong photos, floor plans, and a location map.",
-     "keys": [
-      "luxury",
-      "floor plans",
-      "location map"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Leading with the strongest selling point",
-    "pitch": "I'd love to design your luxury apartment brochure. I'll create a clean, modern layout that puts your best photos and key features first, with clear floor plans and a location map of nearby amenities. Would you like to share the photos and apartment details to get started?",
-    "ai": true
-   },
-   {
-    "id": "40875886",
-    "title": "Premium Cultural Arts Content",
-    "brief": "I need premium Reels and posters that build brand awareness around cultural arts, with a strong focus on music, dance, and live performances. The content should feel visually polished, creative, and engaging for an audience interested in cultural arts. Please create social-ready Reels and poster designs that capture the energy, identity, and storytelling of live artistic experiences while maintaining a consistent premium brand style.",
-    "min": 135,
-    "max": 404,
-    "cur": "USD",
-    "bids": 49,
-    "posted": "2026-12-20T06:51:19.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
-    "beginner": false,
-    "summary": "Client wants premium, polished Reels and posters for cultural arts brand awareness, focused on music, dance and live performances.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Generic event flyers with lots of text",
-      "Polished, on-brand Reels and posters that capture live energy",
-      "Long videos filmed on location"
-     ],
-     "right": 1,
-     "why": "The brief is about feeling premium and consistent, not about filming or long text. Focus on energy, identity and a repeatable brand style across Reels and posters. Filming is not part of this job.",
-     "need": "I'll create polished Reels and posters that capture live music and dance energy in one consistent brand style.",
-     "keys": [
-      "premium",
-      "live performances",
-      "brand style"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: turning a vague brief into a clear deliverable",
-    "pitch": "Hi, I saw you need premium Reels and posters that capture the energy of live music and dance. I can create polished, social-ready designs in one consistent brand style that feels true to your artists. Would you like to see a quick sample concept first?",
-    "ai": true
    }
   ],
   "cv": [
@@ -796,7 +762,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 27,
+    "bids": 28,
     "posted": "2026-12-26T09:09:04.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
@@ -830,7 +796,7 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 109,
+    "bids": 112,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -864,7 +830,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 132,
+    "bids": 134,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -898,7 +864,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 53,
+    "bids": 54,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -966,7 +932,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 167,
+    "bids": 171,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -996,22 +962,86 @@
   ],
   "ig": [
    {
+    "id": "40885413",
+    "title": "Dual Business Social Media Campaign",
+    "brief": "I need engaging social media posts and ads for both a logistics company and a concierge business. The goal is to get more customer inquiries for both businesses. Requirements: - Separate designs for each business - Designs should be tailored to get more customer inquiries Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in social media ads/posts - Ability to create engaging, inquiry-driven content - Experience with logistics and concierge industries is a plus",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 84,
+    "posted": "2026-12-27T11:24:39.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants separate Instagram posts and ads for a logistics firm and a concierge business, designed to drive customer inquiries.",
+    "lesson": "ig2",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help with your logistics and concierge campaigns. I'll design a separate set of posts and ads for each business, with one clear call to action per design that drives inquiries. Would you like to see a few samples of similar work first?",
+    "practice": {
+     "q": "What does the client REALLY need from these designs?",
+     "options": [
+      "Pretty designs that look premium",
+      "Posts that make people send an inquiry",
+      "Daily posting across many platforms"
+     ],
+     "right": 1,
+     "why": "Beautiful visuals alone don't pay the bills. Each design needs one clear action, like a message or call, so people know exactly what to do next.",
+     "need": "I'll create two separate Instagram post and ad sets that drive inquiries for your logistics and concierge brands.",
+     "keys": [
+      "inquiries",
+      "logistics",
+      "concierge"
+     ]
+    }
+   },
+   {
+    "id": "40885108",
+    "title": "Instagram Reels for Local Services",
+    "brief": "I need engaging Instagram Reels and short videos to promote my local in-person services. The content should be designed to showcase what I offer clearly, capture attention quickly, and encourage viewers to take action. I need polished, platform-ready videos with strong hooks, clear messaging, and an approach suited to Instagram audiences. Please share examples of relevant Reels or short-form promotional videos you have created.",
+    "min": 7,
+    "max": 20,
+    "cur": "USD",
+    "bids": 49,
+    "posted": "2026-12-27T06:18:23.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/video-editing/Instagram-Reels-for-Local-Services",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants short, polished Instagram Reels promoting their local in-person services, with strong hooks and a clear call to action.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I read your brief for Instagram Reels promoting your local services. I'll write short scripts with a hook in the first two seconds, a clear offer, and a call to action viewers can act on right away. Would you like to see a sample script for one of your services?",
+    "practice": {
+     "q": "What does the client REALLY need from these Reels?",
+     "options": [
+      "Pretty, cinematic footage with music",
+      "Quick hooks that show the offer and drive action",
+      "Long tutorials explaining the whole business"
+     ],
+     "right": 1,
+     "why": "Reels succeed when the offer is clear within the first seconds and the viewer knows exactly what to do next. Beauty matters less than clarity and a strong call to action.",
+     "need": "I'll script short Reels with hooks that show your offer and a clear next step.",
+     "keys": [
+      "local",
+      "services",
+      "action"
+     ]
+    }
+   },
+   {
     "id": "40884980",
     "title": "Skilled VA for Social Media",
     "brief": "I need a highly skilled, dependable virtual assistant who takes ownership of tasks and delivers consistently without excuses. Your main focus will be social media support, customer messages, and general administrative tasks. You will manage content creation and scheduling across LinkedIn, X, and YouTube, ensuring posts are professional, engaging, and published on time. I expect strong communication, excellent organization, attention to detail, and the ability to work independently.",
     "min": 7,
     "max": 20,
     "cur": "USD",
-    "bids": 18,
+    "bids": 30,
     "posted": "2026-12-27T04:19:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/virtual-assistant/Skilled-for-Social-Media",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a dependable VA to create and schedule posts on LinkedIn, X, and YouTube, handle customer messages, and do admin work.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to support your social media. I'll create and schedule your LinkedIn, X, and YouTube posts on time, and handle customer messages in a friendly, prompt way. Would you like a sample content calendar for next week?",
     "practice": {
      "q": "What does the client REALLY need from this VA?",
      "options": [
@@ -1027,40 +1057,10 @@
       "posts",
       "messages"
      ]
-    }
-   },
-   {
-    "id": "40882996",
-    "title": "Caption Instagram Santai dan Reflektif",
-    "brief": "Saya ingin mengembangkan paragraf yang saya berikan menjadi caption Instagram dengan gaya bahasa santai dan dekat. Inti pesannya tetap tentang menulis sebagai cara untuk mengurai pikiran, menguji gagasan, memahami sudut pandang lain, serta menyederhanakan hal-hal rumit menjadi cerita atau argumen yang mudah dipahami. Caption perlu terasa personal, natural, dan relatable untuk audiens Instagram, tanpa menghilangkan nuansa reflektif dari tulisan asli. Hasil akhir harus siap diposting dan tetap enak dibaca.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 27,
-    "posted": "2026-12-26T10:57:25.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/Caption-Instagram-Santai-dan-Reflektif",
-    "beginner": false,
-    "summary": "Client wants a relaxed, personal Instagram caption from their paragraph about writing as a way to untangle thoughts, keeping the reflective tone.",
-    "practice": {
-     "q": "What does the client REALLY need the caption to keep from the original paragraph?",
-     "options": [
-      "Only the facts and figures",
-      "The reflective tone and core message",
-      "A sales pitch to readers"
-     ],
-     "right": 1,
-     "why": "The brief asks for a casual, personal caption, but the reflective feel of the original must survive. Adding a hard sell or dropping the message misses the point.",
-     "need": "I'll turn your paragraph into a casual, reflective Instagram caption that keeps its core message.",
-     "keys": [
-      "reflective",
-      "casual",
-      "caption"
-     ]
     },
     "lesson": "ig5",
-    "skill": "Keeping the message while changing the voice",
-    "pitch": "Hi! I read your brief and I can turn your paragraph into a relaxed, personal Instagram caption that keeps its reflective core about writing to untangle your thoughts. I'll deliver a ready-to-post version that still reads naturally. Would you like to see a sample first?",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to support your social media. I'll create and schedule your LinkedIn, X, and YouTube posts on time, and handle customer messages in a friendly, prompt way. Would you like a sample content calendar for next week?",
     "ai": true
    },
    {
@@ -1104,7 +1104,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 83,
+    "bids": 85,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1172,7 +1172,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 119,
+    "bids": 125,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1206,7 +1206,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 135,
+    "bids": 141,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1240,7 +1240,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 376,
+    "bids": 380,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1367,40 +1367,6 @@
     "lesson": "ig5",
     "skill": "Writing posts that reach the widest audience",
     "pitch": "Hi, I can help your four brands grow reach on Instagram with a simple weekly posting plan and captions built to get shared. I'm newer to this but I'm reliable and organised. Would you like to see a sample post for one of your brands first?",
-    "ai": true
-   },
-   {
-    "id": "40876839",
-    "title": "Social Media Outreach for Four Brands",
-    "brief": "$47 to engage and do ourt reach for 4 brands u wont be posting on my socials for tik insta fb and yt u be getting me maximum rech the price is $47 dollars a month.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 49,
-    "posted": "2026-12-20T23:06:06.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Outreach-for-Four",
-    "beginner": false,
-    "summary": "Client wants Instagram/TikTok/Facebook/YouTube outreach for 4 brands at $47/month, aiming for maximum reach. No posting on their accounts.",
-    "practice": {
-     "q": "What does the client REALLY need you to deliver each month?",
-     "options": [
-      "Full posting on all four platforms",
-      "Reach and engagement for 4 brands",
-      "Running their ad budgets"
-     ],
-     "right": 1,
-     "why": "The brief says the client won't give you account access, so you can't post for them. What they want is reach and engagement across four brands. Be clear about what you can deliver for that price before you accept.",
-     "need": "I'll grow reach and engagement for your 4 brands on Instagram each month.",
-     "keys": [
-      "reach",
-      "engagement",
-      "four brands"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Scoping an offer to what you can deliver",
-    "pitch": "Hi, I can help your 4 brands get more reach and engagement on Instagram each month for $47. I'll plan and write posts for each brand and track what performs. Would you like me to send a sample plan for one brand first?",
     "ai": true
    }
   ]
