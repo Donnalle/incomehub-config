@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 9
+    "got": 8
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 26
+    "got": 25
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 17
+    "got": 14
    },
    {
     "svc": "cv",
@@ -172,12 +172,13 @@
    ]
   },
   "reasons": {
+   "excluded": 103,
    "kept": 52,
    "not english": 7,
-   "excluded": 97,
-   "off-topic": 810,
-   "too big": 22,
-   "scam": 11,
+   "off-topic": 817,
+   "too big": 23,
+   "old": 2,
+   "scam": 5,
    "expert": 2
   },
   "ownerKeys": null,
@@ -223,10 +224,10 @@
    "ok": 18,
    "fail": 0,
    "lastError": null,
-   "dropped": 16
+   "dropped": 17
   }
  },
- "updated": "2026-12-26T21:46:59.907Z",
+ "updated": "2026-12-27T05:41:36.432Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,46 +237,12 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 18,
+  "wf": 16,
   "cv": 6,
   "ig": 12
  },
  "services": {
   "wf": [
-   {
-    "id": "40884684",
-    "title": "Traditional Astrology Brochure Design",
-    "brief": "I need my ready brochure content designed into a professional, attractive A4 astrology consultation brochure that follows the colour theme of my visiting card. The visual style should feel Traditional and spiritual while remaining clear, polished, and suitable for prospective clients. Please use only copyright-free photos or images that complement the design. The final artwork must be fully print-ready, with appropriate print specifications such as high-resolution graphics, CMYK colour mode, bleed, margins, and correct file setup for professional printing. I would also welcome practical suggestions or improvement points that can enhance the brochure’s appearance and readability. The brochure",
-    "min": 8,
-    "max": 32,
-    "cur": "USD",
-    "bids": 36,
-    "posted": "2026-12-26T19:16:43.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Traditional-Astrology-Brochure-Design",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants an A4 traditional, spiritual astrology consultation brochure, print-ready in CMYK with bleed, matching their visiting card colours.",
-    "lesson": "wf4",
-    "skill": "Briefing the client on print specs and brand match",
-    "pitch": "Hi, I can design your A4 astrology consultation brochure to match your visiting card's colours, with a clean, traditional look that feels spiritual yet easy to read. I'll deliver a print-ready file in CMYK with bleed, margins and high-resolution, copyright-free images.",
-    "practice": {
-     "q": "What does the client REALLY need beyond a pretty brochure?",
-     "options": [
-      "Just a colourful A4 layout with any images",
-      "A print-ready file that matches the card and reads clearly",
-      "A website design with astrology animations"
-     ],
-     "right": 1,
-     "why": "The brief asks for more than decoration: it needs print specs (CMYK, bleed, margins, high-res) and a look that matches the visiting card. A pretty layout alone would fail at the printer. Check the print requirements first.",
-     "need": "I'll design your A4 astrology brochure to match your card, print-ready in CMYK with bleed.",
-     "keys": [
-      "a4",
-      "cmyk",
-      "bleed"
-     ]
-    }
-   },
    {
     "id": "40884575",
     "title": "Luxury Nightclub Social Media Designer — 12 posts/month, ongoing",
@@ -283,16 +250,12 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 143,
+    "bids": 151,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
     "beginner": false,
-    "ai": true,
     "summary": "Design 12 monthly luxury lounge posts (9:16 & 1:1) in black/gold Vegas style, all imagery sourced or AI-made.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and confirming deliverables",
-    "pitch": "I'd love to design Blondies Cabaret's monthly posts in the black-and-gold Vegas lounge style you described. I'll deliver each design in both 9:16 and 1:1 with layered Photoshop files, starting with the paid trial. Would you like to see a sample direction first?",
     "practice": {
      "q": "Which deliverable matters most to this client beyond just making the designs look good?",
      "options": [
@@ -308,7 +271,11 @@
       "layered",
       "gold"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client and confirming deliverables",
+    "pitch": "I'd love to design Blondies Cabaret's monthly posts in the black-and-gold Vegas lounge style you described. I'll deliver each design in both 9:16 and 1:1 with layered Photoshop files, starting with the paid trial. Would you like to see a sample direction first?",
+    "ai": true
    },
    {
     "id": "40883635",
@@ -317,7 +284,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 70,
+    "bids": 72,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -351,7 +318,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 68,
+    "bids": 71,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -385,7 +352,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 258,
+    "bids": 262,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -419,7 +386,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 32,
+    "bids": 34,
     "posted": "2026-12-24T16:03:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/technical-writing/Three-Wheeler-Vehicle-Catalogue-Design",
@@ -453,7 +420,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 75,
+    "bids": 77,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -487,7 +454,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 316,
+    "bids": 317,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -521,7 +488,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 172,
+    "bids": 176,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -555,7 +522,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 99,
+    "bids": 101,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -623,7 +590,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 54,
+    "bids": 56,
     "posted": "2026-12-22T12:35:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
@@ -657,7 +624,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 93,
+    "bids": 94,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -691,7 +658,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 228,
+    "bids": 230,
     "posted": "2026-12-20T18:23:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Hijab-Promotional-Poster-Design",
@@ -725,7 +692,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 63,
+    "bids": 64,
     "posted": "2026-12-20T11:26:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media",
@@ -759,7 +726,7 @@
     "min": 16,
     "max": 135,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-20T09:18:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Luxury-Apartment-Sales-Brochure-Design",
@@ -793,7 +760,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 48,
+    "bids": 49,
     "posted": "2026-12-20T06:51:19.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Premium-Cultural-Arts-Content",
@@ -819,40 +786,6 @@
     "skill": "Briefing the client: turning a vague brief into a clear deliverable",
     "pitch": "Hi, I saw you need premium Reels and posters that capture the energy of live music and dance. I can create polished, social-ready designs in one consistent brand style that feels true to your artists. Would you like to see a quick sample concept first?",
     "ai": true
-   },
-   {
-    "id": "40875791",
-    "title": "Design Two Instagram Awareness Posters",
-    "brief": "I need two eye-catching Instagram promotional posters designed to build awareness for a brand or event. The designs should feel polished, engaging, and optimized for Instagram, with a consistent visual style across both posts. Please provide the final high-resolution, ready-to-post files.",
-    "min": 16,
-    "max": 135,
-    "cur": "USD",
-    "bids": 97,
-    "posted": "2026-12-20T05:28:08.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Design-Two-Instagram-Awareness-Posters",
-    "beginner": false,
-    "summary": "Client wants two matching, polished Instagram awareness posters for a brand or event, delivered as ready-to-post high-res files.",
-    "practice": {
-     "q": "What does the client really need: the two posts to look like one matching set on Instagram, or just two separate pretty designs?",
-     "options": [
-      "Two unrelated designs, as long as they look nice",
-      "Two posts that clearly match in style and feel like one set",
-      "One poster repeated twice with the text swapped"
-     ],
-     "right": 1,
-     "why": "The brief stresses a consistent visual style across both posts. Matching colours, fonts and layout make them read as one campaign. Pretty alone misses the point.",
-     "need": "I'll design two matching Instagram posters with one shared colour, font and layout system for your brand.",
-     "keys": [
-      "consistent",
-      "visual",
-      "instagram"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making two designs read as one campaign",
-    "pitch": "Hi, I can design both Instagram posters so they share the same colours, fonts and layout, so they look like one campaign in the feed. I'll send you the final high-resolution files sized for Instagram, ready to post. Could you tell me the brand colours and the event or brand name you want featured?",
-    "ai": true
    }
   ],
   "cv": [
@@ -863,7 +796,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 26,
+    "bids": 27,
     "posted": "2026-12-26T09:09:04.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
@@ -897,7 +830,7 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 106,
+    "bids": 109,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -931,7 +864,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 130,
+    "bids": 132,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -1033,7 +966,7 @@
     "min": 10,
     "max": 200,
     "cur": "USD",
-    "bids": 166,
+    "bids": 167,
     "posted": "2026-12-21T14:22:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
@@ -1063,13 +996,47 @@
   ],
   "ig": [
    {
+    "id": "40884980",
+    "title": "Skilled VA for Social Media",
+    "brief": "I need a highly skilled, dependable virtual assistant who takes ownership of tasks and delivers consistently without excuses. Your main focus will be social media support, customer messages, and general administrative tasks. You will manage content creation and scheduling across LinkedIn, X, and YouTube, ensuring posts are professional, engaging, and published on time. I expect strong communication, excellent organization, attention to detail, and the ability to work independently.",
+    "min": 7,
+    "max": 20,
+    "cur": "USD",
+    "bids": 18,
+    "posted": "2026-12-27T04:19:50.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/virtual-assistant/Skilled-for-Social-Media",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a dependable VA to create and schedule posts on LinkedIn, X, and YouTube, handle customer messages, and do admin work.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to support your social media. I'll create and schedule your LinkedIn, X, and YouTube posts on time, and handle customer messages in a friendly, prompt way. Would you like a sample content calendar for next week?",
+    "practice": {
+     "q": "What does the client REALLY need from this VA?",
+     "options": [
+      "Someone to film and edit videos",
+      "Reliable scheduling and posting across platforms",
+      "A sales team to recruit new clients"
+     ],
+     "right": 1,
+     "why": "The brief is about consistent, on-time posting plus messages and admin. Filming, sales, and recruiting are not part of it. Read for what gets delivered every week, not just the job title.",
+     "need": "I'll keep your LinkedIn, X, and YouTube posts on schedule and answer messages promptly.",
+     "keys": [
+      "scheduling",
+      "posts",
+      "messages"
+     ]
+    }
+   },
+   {
     "id": "40882996",
     "title": "Caption Instagram Santai dan Reflektif",
     "brief": "Saya ingin mengembangkan paragraf yang saya berikan menjadi caption Instagram dengan gaya bahasa santai dan dekat. Inti pesannya tetap tentang menulis sebagai cara untuk mengurai pikiran, menguji gagasan, memahami sudut pandang lain, serta menyederhanakan hal-hal rumit menjadi cerita atau argumen yang mudah dipahami. Caption perlu terasa personal, natural, dan relatable untuk audiens Instagram, tanpa menghilangkan nuansa reflektif dari tulisan asli. Hasil akhir harus siap diposting dan tetap enak dibaca.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 24,
+    "bids": 27,
     "posted": "2026-12-26T10:57:25.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Caption-Instagram-Santai-dan-Reflektif",
@@ -1103,7 +1070,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 37,
+    "bids": 39,
     "posted": "2026-12-26T08:32:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046",
@@ -1135,7 +1102,7 @@
     "title": "Facebook Monetization Support",
     "brief": "I am originally from India and currently living in New Zealand. I am looking for an experienced and professional freelancer who specializes in Facebook (Meta) advertising, Facebook content monetization, AI-generated content production and audience growth. Please read the attached document carefully before submitting your proposal.",
     "min": 135,
-    "max": 405,
+    "max": 404,
     "cur": "USD",
     "bids": 83,
     "posted": "2026-12-26T04:33:35.000Z",
@@ -1171,7 +1138,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 89,
+    "bids": 90,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1205,7 +1172,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 115,
+    "bids": 119,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1239,7 +1206,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 132,
+    "bids": 135,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1273,7 +1240,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 373,
+    "bids": 376,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1307,7 +1274,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 57,
+    "bids": 58,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
@@ -1341,7 +1308,7 @@
     "min": 135,
     "max": 404,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
@@ -1434,40 +1401,6 @@
     "lesson": "ig2",
     "skill": "Scoping an offer to what you can deliver",
     "pitch": "Hi, I can help your 4 brands get more reach and engagement on Instagram each month for $47. I'll plan and write posts for each brand and track what performs. Would you like me to send a sample plan for one brand first?",
-    "ai": true
-   },
-   {
-    "id": "40876082",
-    "title": "Brand Awareness Social Media Ad",
-    "brief": "I need a compelling social media ad created to build awareness of my brand. The design should be visually engaging, clear, and suitable for attracting attention while communicating my brand message effectively. Please provide the final ad creative in a format that can be used across social media platforms.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 43,
-    "posted": "2026-12-20T10:00:32.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/advertisement-design/Brand-Awareness-Social-Media",
-    "beginner": true,
-    "summary": "Client wants one visually engaging social ad that builds brand awareness and clearly communicates their brand message, delivered in a cross-platform format.",
-    "practice": {
-     "q": "What does the client REALLY need from this ad?",
-     "options": [
-      "Many posts for every day of the week",
-      "One clear, eye-catching ad that makes the brand memorable",
-      "A long video showing the whole company story"
-     ],
-     "right": 1,
-     "why": "Awareness comes from one striking, clear visual with a simple message people remember. Volume and length dilute it. Build for the scroll: strong image first, brand name obvious, one idea only.",
-     "need": "I'll design one bold, clear ad that makes your brand unforgettable in the feed.",
-     "keys": [
-      "brand",
-      "awareness",
-      "visually"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the brand message impossible to miss",
-    "pitch": "Hi, I read your brief for a brand awareness ad and I can create one bold, clean design that puts your brand and core message front and center for social feeds. I'll deliver it sized for Instagram, Facebook, and Stories, ready to post. Which brand colours and logo should I work with?",
     "ai": true
    }
   ]
