@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 5
+    "got": 4
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 25
+    "got": 28
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 13
+    "got": 10
    },
    {
     "svc": "cv",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 20
+    "got": 15
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 50
+    "got": 41
    },
    {
     "svc": "ig",
@@ -172,12 +172,12 @@
    ]
   },
   "reasons": {
-   "off-topic": 802,
-   "excluded": 120,
-   "kept": 53,
-   "too big": 34,
-   "not english": 6,
-   "scam": 2
+   "too big": 43,
+   "kept": 46,
+   "off-topic": 825,
+   "excluded": 85,
+   "not english": 5,
+   "scam": 5
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 21,
+   "ok": 18,
    "fail": 0,
    "lastError": null,
-   "dropped": 16
+   "dropped": 13
   }
  },
- "updated": "2026-12-28T06:24:01.764Z",
+ "updated": "2026-12-28T22:24:59.012Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -235,12 +235,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 13,
-  "cv": 6,
-  "ig": 14
+  "wf": 14,
+  "cv": 4,
+  "ig": 15
  },
  "services": {
   "wf": [
+   {
+    "id": "40887242",
+    "title": "Canva Company Brochure Design",
+    "brief": "I need a professional business flyer or brochure designed in Canva to share company information clearly and attractively. The design should include our contact details and location, with a clean layout that is easy to read and suitable for sharing digitally or printing. Please provide the editable Canva design link or source file along with the final export-ready version.",
+    "min": 134,
+    "max": 401,
+    "cur": "USD",
+    "bids": 73,
+    "posted": "2026-12-28T16:25:26.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a clean, professional Canva brochure with company info, contact details and location, ready for digital sharing or print.",
+    "lesson": "wf4",
+    "skill": "Turning a vague brief into clear design needs",
+    "pitch": "Hi, I'd love to create your company brochure in Canva. I'll lay it out with a clean, easy-to-read structure so your contact details and location stand out whether shared on WhatsApp or printed. Could you tell me your preferred colours and whether you have a logo?",
+    "practice": {
+     "q": "What does the client REALLY need from this brochure?",
+     "options": [
+      "Flashy artwork with lots of graphics",
+      "Clear company info, contacts and location, easy to read",
+      "A full marketing strategy and campaign plan"
+     ],
+     "right": 1,
+     "why": "Clients asking for a brochure usually want information delivered clearly and quickly. Clean layout, readable hierarchy, and obvious contact details matter more than decoration. Start with what the reader must find in seconds.",
+     "need": "I'll design a clean, easy-to-read Canva brochure with your contact details and location clearly placed.",
+     "keys": [
+      "contact details",
+      "location",
+      "clean layout"
+     ]
+    }
+   },
    {
     "id": "40885376",
     "title": "HD Promotional Poster Design",
@@ -248,7 +282,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 101,
+    "bids": 116,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
@@ -282,7 +316,7 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 170,
+    "bids": 176,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
@@ -316,7 +350,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 77,
+    "bids": 82,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -350,7 +384,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 75,
+    "bids": 80,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -384,7 +418,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 275,
+    "bids": 282,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -450,9 +484,9 @@
     "title": "Event Poster Photo Update",
     "brief": "I need an existing event poster edited by replacing or adding photos. I will provide the new photos to use. Please integrate them cleanly into the current design while maintaining a polished, professional look.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 82,
+    "bids": 85,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -486,7 +520,7 @@
     "min": 21,
     "max": 174,
     "cur": "USD",
-    "bids": 332,
+    "bids": 337,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -520,7 +554,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 179,
+    "bids": 182,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -552,9 +586,9 @@
     "title": "Playful A3 Event Poster Design",
     "brief": "I need a beautiful, creative, and professional A3 poster designed to promote a music, party, or entertainment event. The design should feel playful and colourful, using bright, attractive colours that catch attention. Please make the event date, time, and location the most prominent information in the layout, while keeping the overall design clear, engaging, and ready for high-quality A3 printing.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 105,
+    "bids": 107,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -654,9 +688,9 @@
     "title": "Promotional Graphic Design Needed",
     "brief": "I need a compelling graphic design to promote my product or service. The final design should be visually appealing, clear, and aligned with the intended promotional message. Please share relevant examples of your previous promotional design work and deliver the final files in suitable high-quality formats.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 94,
+    "bids": 97,
     "posted": "2026-12-22T10:27:11.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
@@ -690,9 +724,9 @@
     "title": "Professional ATS-Friendly Resume Design and Formatting",
     "brief": "I am looking for an experienced freelancer to create a professional, modern, and ATS-friendly resume. Requirements: - Create a clean and professional resume design. - Highlight my education, skills, and work experience. - Include my six months of freelance computer experience. - Highlight data entry, data handling, transcription, and audio evaluation skills. - Include my AI data evaluation project experience (Project Aether). - Use professional formatting suitable for IT, data entry, and AI-related jobs. - Ensure the resume is ATS-friendly and recruiter-ready. Deliverables: - Editable Microsoft Word (.docx) file. - High-quality PDF file. - Professional formatting with clear sections. - Final",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 33,
+    "bids": 35,
     "posted": "2026-12-26T09:09:04.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
@@ -726,7 +760,7 @@
     "min": 9,
     "max": 32,
     "cur": "USD",
-    "bids": 122,
+    "bids": 128,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -760,7 +794,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 140,
+    "bids": 144,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -794,7 +828,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 56,
+    "bids": 60,
     "posted": "2026-12-22T00:08:05.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
@@ -820,77 +854,43 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I read your brief for a human-written PhD CV in Social Sciences or Humanities. I'll turn your work experience and skills into a clean, editable CV that presents you strongly without publications. Could you share your current CV and a short summary of your background?",
     "ai": true
-   },
-   {
-    "id": "40877948",
-    "title": "Professional Administrative Resume Creation",
-    "brief": "I need a polished, professional, and well-organized resume tailored for Administrative or office support positions. I am applying for my first office role, so the resume should present my transferable strengths honestly while making a strong first impression. Please emphasize my Office software and computer skills using clear, impactful language. The final resume should be accurate, easy to read, professionally formatted, and suitable for multiple office and business opportunities.",
-    "min": 134,
-    "max": 402,
-    "cur": "USD",
-    "bids": 31,
-    "posted": "2026-12-21T16:15:20.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/administrative-support/Professional-Administrative-Resume",
-    "beginner": false,
-    "summary": "Client wants a professional, well-organized first resume for admin/office support roles, highlighting office software and computer skills.",
-    "practice": {
-     "q": "What does the client most need from this resume?",
-     "options": [
-      "A resume that lists only past job titles",
-      "A clear, honest resume highlighting office software skills",
-      "A cover letter written in a formal tone"
-     ],
-     "right": 1,
-     "why": "Good work. The client wants transferable strengths shown honestly and office software skills front and center. Lead with those, and keep the layout clean and easy to scan.",
-     "need": "I'll build you a clean, honest first resume that puts your office software skills front and centre.",
-     "keys": [
-      "office software",
-      "computer skills",
-      "first office role"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Making your strongest skills impossible to miss",
-    "pitch": "Hi, I read your brief for a first admin resume that highlights office software and computer skills. I'll create a clean, honest one-page resume that puts your Word, Excel and computer strengths right at the top. Would you like me to start with your work history or your skills list?",
-    "ai": true
-   },
-   {
-    "id": "40877815",
-    "title": "Polish My Office Resume",
-    "brief": "I need help creating a polished, professional resume for office or business roles. I plan to use it for several jobs within the same field, so the content should be adaptable while clearly presenting my experience, skills, and value. The main focus is writing or improving the wording throughout the resume. I need clear, effective language that strengthens my professional summary, work experience, and achievements without overstating anything. The final deliverable should be a well-written, ready-to-use resume with a clean, logical structure.",
-    "min": 10,
-    "max": 200,
-    "cur": "USD",
-    "bids": 175,
-    "posted": "2026-12-21T14:22:23.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/Polish-Office-Resume",
-    "beginner": false,
-    "summary": "Client wants a polished, adaptable office/business resume that clearly shows experience and skills without overstating.",
-    "practice": {
-     "q": "What does the client REALLY need from this resume?",
-     "options": [
-      "A resume they can reuse across similar office roles",
-      "A fancy design with photos and graphics",
-      "A list of every job they have ever had"
-     ],
-     "right": 0,
-     "why": "The brief stresses reusability across several jobs in one field, clear wording, and no overstating. Design and listing everything miss the point. Read the brief for the real goal before you write a word.",
-     "need": "I'll polish your office resume into a clear, reusable version that presents your real experience with confidence.",
-     "keys": [
-      "office",
-      "resume",
-      "adaptable"
-     ]
-    },
-    "lesson": "cv2",
-    "skill": "Matching the resume to the job's real goal",
-    "pitch": "Hi, I read your brief and I can write a clean, adaptable office resume that shows your real experience and skills clearly, without overstating anything. I'll tighten your summary, work experience, and achievements so you can reuse it across roles.",
-    "ai": true
    }
   ],
   "ig": [
+   {
+    "id": "40887201",
+    "title": "Clean Aesthetic Social Media Photo Editing",
+    "brief": "I need professional editing for social media content photos using Adobe Lightroom Mobile. The preferred look is clean and aesthetic, with polished results that are ready to post. Please improve colors and lighting, enhance the overall visual balance, and remove or clean up unwanted background objects where possible. The final edits should maintain a natural, high-quality appearance while giving each image a refined social media-ready finish.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 46,
+    "posted": "2026-12-28T15:48:33.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/image-processing/Clean-Aesthetic-Social-Media-Photo",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants clean, natural-looking Lightroom Mobile edits for social posts: better color, lighting, balance, and removal of distracting background objects.",
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal; ready-to-post is",
+    "pitch": "Hi, I saw you need clean, natural edits for your social photos. I'll improve the color, lighting, and balance in Lightroom Mobile and clean up distracting background objects, so each image is ready to post. Would you like to send a sample photo so I can show you the direction first?",
+    "practice": {
+     "q": "What does the client REALLY need from these edits, beyond just making photos look prettier?",
+     "options": [
+      "Dramatic filters that make every photo look the same",
+      "Polished, natural-looking photos that are ready to post",
+      "Heavy retouching so the products look unrecognizable"
+     ],
+     "right": 1,
+     "why": "Clean and natural is the point: the photos should look refined but still real, and be ready to post as-is. Pretty isn't the goal; ready-to-post is. Heavy effects or altered products would miss the brief.",
+     "need": "I'll deliver clean, natural-looking Lightroom edits that are ready to post.",
+     "keys": [
+      "natural",
+      "ready",
+      "post"
+     ]
+    }
+   },
    {
     "id": "40886454",
     "title": "Instagram Post Designs for Beauty Contest",
@@ -898,16 +898,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 97,
+    "bids": 269,
     "posted": "2026-12-28T06:19:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants polished Instagram carousels, graphics, and Canva templates for a monthly online beauty contest launch.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help launch Face Card Queen. I'll design three pinned carousels that explain entering and voting step by step, plus editable Canva templates so your team can keep posting. Would you like to see a sample carousel first?",
     "practice": {
      "q": "What is the main thing the client needs from this Instagram work?",
      "options": [
@@ -923,25 +919,25 @@
       "canva",
       "entries"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help launch Face Card Queen. I'll design three pinned carousels that explain entering and voting step by step, plus editable Canva templates so your team can keep posting. Would you like to see a sample carousel first?",
+    "ai": true
    },
    {
     "id": "40886384",
     "title": "Skilled Social Media Virtual Assistant",
     "brief": "I need a skilled virtual assistant to support my social media presence. The work may include managing day-to-day social media activities, keeping content organized, and helping maintain a consistent, professional online presence. Please share your relevant experience, the social media tools you use, and examples of accounts or projects you have supported.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 32,
+    "bids": 48,
     "posted": "2026-12-28T05:20:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Skilled-Social-Media-Virtual-Assistant",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a virtual assistant to run daily social media tasks, keep content organized, and keep a consistent, professional online presence.",
-    "lesson": "ig5",
-    "skill": "Keeping the account consistent and organized",
-    "pitch": "Hi, I saw you need help keeping your social media consistent and organized day to day. I can plan your post calendar, write clear captions, and keep your feed looking professional each week. Would you like me to share a sample content plan for your account?",
     "practice": {
      "q": "What does the client REALLY need from this role?",
      "options": [
@@ -957,59 +953,25 @@
       "organized",
       "consistent"
      ]
-    }
-   },
-   {
-    "id": "40886369",
-    "title": "Organic Instagram Growth Expert Needed",
-    "brief": "Instagram growth specialist to increase organic reach",
-    "min": 16,
-    "max": 134,
-    "cur": "USD",
-    "bids": 46,
-    "posted": "2026-12-28T05:13:12.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/instagram-marketing/Organic-Instagram-Growth-Expert-Needed-40886369",
-    "beginner": false,
-    "ai": true,
-    "summary": "Client wants an Instagram growth specialist to increase organic (unpaid) reach on their account.",
+    },
     "lesson": "ig5",
-    "skill": "Making posts that earn reach without ads",
-    "pitch": "Hi, I'd love to help you grow your Instagram reach organically. I'll plan and design posts that people save and share, and show you what to post each week. Would you like to see a sample post idea for your account?",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Paid ads that boost follower count fast",
-      "Content and habits that get the account seen without paying",
-      "Someone to buy followers to look popular"
-     ],
-     "right": 1,
-     "why": "Organic means unpaid reach. Growth comes from posting content people save, share and respond to, not from ads or bought followers. Start there.",
-     "need": "I'll help grow your Instagram reach organically with posts people want to see.",
-     "keys": [
-      "organic",
-      "instagram",
-      "reach"
-     ]
-    }
+    "skill": "Keeping the account consistent and organized",
+    "pitch": "Hi, I saw you need help keeping your social media consistent and organized day to day. I can plan your post calendar, write clear captions, and keep your feed looking professional each week. Would you like me to share a sample content plan for your account?",
+    "ai": true
    },
    {
     "id": "40886341",
     "title": "Social Media Community Engagement VA",
     "brief": "I need support managing community engagement on my Instagram and Facebook accounts. The main task is replying to general comments and friendly conversations in a timely, professional, and approachable tone. Please keep interactions positive, encourage genuine engagement, and reflect my brand voice consistently across both platforms.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
-    "bids": 23,
+    "bids": 37,
     "posted": "2026-12-28T05:04:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/community-management/Social-Media-Community-Engagement",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a VA to reply to general Instagram and Facebook comments warmly and on-brand, keeping engagement positive.",
-    "lesson": "ig2",
-    "skill": "Replying to comments in a consistent brand voice",
-    "pitch": "I'd love to help you keep your Instagram and Facebook comments warm and responsive. I'll reply promptly in your brand voice, keep conversations positive, and flag anything that needs your attention. Would you like me to start with a sample of replies for your review?",
     "practice": {
      "q": "What is the real goal of this job: posting content, or keeping genuine conversations going with followers?",
      "options": [
@@ -1025,41 +987,11 @@
       "brand",
       "engagement"
      ]
-    }
-   },
-   {
-    "id": "40886194",
-    "title": "Travel Photo Editing for Instagram",
-    "brief": "I need a skilled photo editor to enhance my travel landscape photos. The goal is to make them bright and social-media-ready, specifically for Instagram Stories or Reels. Requirements: - Bright, eye-catching edits - Instagram Stories/Reels format - Focus on landscapes and scenery Ideal Skills: - Proficient in Photoshop/Lightroom - Experience with travel and landscape photos - Strong understanding of Instagram aesthetics Please provide a portfolio with similar work.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 23,
-    "posted": "2026-12-28T01:07:41.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/visual-design/Travel-Photo-Editing-for-Instagram",
-    "beginner": true,
-    "ai": true,
-    "summary": "Client wants bright, eye-catching edits of travel landscape photos formatted for Instagram Stories and Reels.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to brighten your travel landscapes so they stand out in Stories and Reels. I'll edit each shot in Lightroom, keep the colours vivid, and export in vertical 9:16 format ready to post. Would you like me to send a sample edit of one of your photos?",
-    "practice": {
-     "q": "What does the client REALLY need most from these edits?",
-     "options": [
-      "Dark, moody film-style edits",
-      "Bright, scroll-stopping edits sized for Stories/Reels",
-      "Full video montages with music"
-     ],
-     "right": 1,
-     "why": "The brief stresses bright, eye-catching, social-ready landscape edits in Story/Reel format. Focus on brightness and vertical framing, not moody styles or video production, which is outside this service.",
-     "need": "I'll make your landscape shots bright and scroll-stopping, sized for Stories and Reels.",
-     "keys": [
-      "bright",
-      "landscape",
-      "reels"
-     ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Replying to comments in a consistent brand voice",
+    "pitch": "I'd love to help you keep your Instagram and Facebook comments warm and responsive. I'll reply promptly in your brand voice, keep conversations positive, and flag anything that needs your attention. Would you like me to start with a sample of replies for your review?",
+    "ai": true
    },
    {
     "id": "40885839",
@@ -1068,7 +1000,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 11,
+    "bids": 12,
     "posted": "2026-12-27T17:46:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Promosi-Layanan-Media-Sosial",
@@ -1096,47 +1028,13 @@
     "ai": true
    },
    {
-    "id": "40885693",
-    "title": "TikTok Edit & Enhancement Expert -- 2",
-    "brief": "I’m producing a series of TikTok shorts and need a creative editor who can weave smooth, eye-catching transitions into each clip while also polishing the source media before it ever hits the timeline. Here’s what the job involves: • TikTok edits focused on dynamic, seamless Transitions that keep viewers watching to the end. • Image / video prep that includes: – Color correction – Adding filters Footage will be supplied in batches of 3-5 clips (15–30 seconds each). I’ll pass along reference edits so you can match pacing and style. Final exports must be TikTok-ready (vertical, 1080 × 1920, h.264, max quality). When you reply, drop a link to past work that shows your transition game—especially ",
-    "min": 13,
-    "max": 26,
-    "cur": "USD",
-    "bids": 70,
-    "posted": "2026-12-27T15:40:28.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/after-effects/TikTok-Edit-Enhancement-Expert",
-    "beginner": true,
-    "summary": "Client needs a TikTok editor for 15-30s vertical shorts: smooth transitions, color correction, filters, exported 1080x1920 h.264.",
-    "practice": {
-     "q": "What does the client REALLY need from this job?",
-     "options": [
-      "Only trimming clips into a single timeline",
-      "Smooth transitions plus polished color and filters",
-      "Filming new footage for each TikTok short"
-     ],
-     "right": 1,
-     "why": "The brief wants eye-catching transitions that keep viewers watching, plus color and filter prep before editing. Trimming alone misses the point, and filming is outside this service.",
-     "need": "I'll deliver smooth, eye-catching TikTok transitions with clean color correction and TikTok-ready 1080x1920 exports.",
-     "keys": [
-      "transitions",
-      "color",
-      "tiktok"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your TikTok series. I'll add smooth, eye-catching transitions to each short, polish color and filters before editing, and export every clip at 1080x1920 h.264. Would you share one reference edit so I can match the pacing?",
-    "ai": true
-   },
-   {
     "id": "40885413",
     "title": "Dual Business Social Media Campaign",
     "brief": "I need engaging social media posts and ads for both a logistics company and a concierge business. The goal is to get more customer inquiries for both businesses. Requirements: - Separate designs for each business - Designs should be tailored to get more customer inquiries Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in social media ads/posts - Ability to create engaging, inquiry-driven content - Experience with logistics and concierge industries is a plus",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 127,
+    "bids": 137,
     "posted": "2026-12-27T11:24:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
@@ -1162,6 +1060,40 @@
     "skill": "Making the offer impossible to miss",
     "pitch": "Hi, I'd love to help with your logistics and concierge campaigns. I'll design a separate set of posts and ads for each business, with one clear call to action per design that drives inquiries. Would you like to see a few samples of similar work first?",
     "ai": true
+   },
+   {
+    "id": "40884657",
+    "title": "Fast-Paced Instagram Travel Reel",
+    "brief": "I need a fast-paced, trendy travel reel for Instagram Reels that showcases beautiful places and scenery. The final video should be visually engaging, paced for social media viewing, and ready to post on Instagram.",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 17,
+    "posted": "2026-12-26T18:44:09.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/video-editing/Fast-Paced-Instagram-Travel-Reel",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a fast-paced, trendy travel Reel showing beautiful places and scenery, ready to post on Instagram.",
+    "lesson": "ig5",
+    "skill": "Matching the format to how people scroll Instagram",
+    "pitch": "Hi, I saw you need a fast-paced travel Reel full of beautiful scenery. I'll edit a trendy, quick-cut video with bold visuals and punchy pacing, built to hold attention in the first seconds. Would you like me to send a short style sample first?",
+    "practice": {
+     "q": "What does the client REALLY need from this Reel?",
+     "options": [
+      "A long, detailed documentary about each place",
+      "Eye-catching, quick-cut scenery that fits social media viewing",
+      "A written travel guide to post as captions"
+     ],
+     "right": 1,
+     "why": "The brief asks for speed, trendiness, and visual appeal for Reels. Long documentary footage or text-heavy content misses the point. Think scroll-stopping and quick.",
+     "need": "I'll cut a fast, trendy travel Reel with bold scenery shots, rhythm and text that fit Instagram viewing.",
+     "keys": [
+      "fast-paced",
+      "trendy",
+      "scenery"
+     ]
+    }
    },
    {
     "id": "40884046",
@@ -1204,7 +1136,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 86,
+    "bids": 88,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1236,7 +1168,7 @@
     "title": "Ongoing Social Media Creative Support",
     "brief": "I need ongoing creative support focused on graphic design for social media and marketing. The work will include creating polished, engaging visual content along with social media posts and captions tailored for Instagram and Facebook. I want designs and copy that feel consistent with my brand, are ready to publish, and support ongoing marketing campaigns. Please be comfortable creating attention-grabbing social graphics and writing clear, audience-friendly captions for regular content needs.",
     "min": 134,
-    "max": 402,
+    "max": 401,
     "cur": "USD",
     "bids": 91,
     "posted": "2026-12-25T11:23:17.000Z",
@@ -1272,7 +1204,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 131,
+    "bids": 140,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1306,7 +1238,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 145,
+    "bids": 150,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1340,7 +1272,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 387,
+    "bids": 389,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1366,6 +1298,74 @@
     "skill": "Following a layout spec exactly for print output",
     "pitch": "Hi! I can place all 24 illustrations into Canva following your page-by-page guide, exported as a print-ready 8.5 x 8.5 inch PDF with no text, page numbers, or cover. I'll check every page's sizing and clarity before delivery. Would you like me to start with a sample of the first three pages?",
     "ai": true
+   },
+   {
+    "id": "40879332",
+    "title": "Graphic designer Social Media Post Design Poster & Banner Design Adobe Photoshop CorelDraw InDesign AI illustration",
+    "brief": "More details: Is this project for business or personal use? Personal What information should successful freelancers include in their application? Past work How soon do you need your project completed? Within a month",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 66,
+    "posted": "2026-12-22T14:38:46.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client needs personal-use graphic designs (Instagram posts, posters, banners) delivered within a month, and wants to see past work.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your Instagram posts, posters and banners for your personal project, delivered within a month. I'll use Photoshop, CorelDraw or InDesign to keep each piece clean, bold and easy to read. Could I send you a few samples of my past work?",
+    "practice": {
+     "q": "What does the client really need from this brief?",
+     "options": [
+      "A large corporate brand identity system",
+      "Personal-use social posts, posters and banners, shown with past work",
+      "Running their Instagram account and ads for them"
+     ],
+     "right": 1,
+     "why": "The brief is personal use, not business, so keep the tone warm and simple. They want past work to judge you, and a one-month timeline means you should confirm you can deliver on schedule.",
+     "need": "I'll design clean, eye-catching Instagram posts, posters and banners for your personal project within a month.",
+     "keys": [
+      "personal",
+      "past work",
+      "month"
+     ]
+    }
+   },
+   {
+    "id": "40879244",
+    "title": "Create AI Tools Narrated Video",
+    "brief": "I need a video with narration introducing useful AI tools for beginners who want to learn about AI. The video should explore ChatGPT, Gemini and Canva, showing real-life examples of tasks each tool can help with. The content should communicate how AI can make everyday digital work easier, support creativity, save time, and help people build new technology and digital skills. Keep the presentation clear, engaging, and beginner-friendly, with a creative and educational feel.",
+    "min": 134,
+    "max": 401,
+    "cur": "USD",
+    "bids": 85,
+    "posted": "2026-12-22T13:37:46.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a narrated video introducing ChatGPT, Gemini and Canva to AI beginners, with real examples of everyday uses.",
+    "lesson": "ig5",
+    "skill": "Making the value of each example impossible to miss",
+    "pitch": "I can script a clear, friendly narration introducing ChatGPT, Gemini and Canva with real everyday examples for beginners. Each tool will show how it saves time and supports creativity. Would you like a short script outline first?",
+    "practice": {
+     "q": "What does the client REALLY need from this video?",
+     "options": [
+      "A technical deep-dive into how AI models are trained",
+      "Beginner-friendly tool demos showing practical everyday uses",
+      "A sales pitch selling paid AI subscriptions"
+     ],
+     "right": 1,
+     "why": "The brief asks for clear, beginner-friendly, educational content with real-life task examples. Focus on practical uses that save time and build skills, not on technical depth or selling.",
+     "need": "I'll create a clear, beginner-friendly narrated script on ChatGPT, Gemini and Canva with real examples.",
+     "keys": [
+      "beginners",
+      "real-life",
+      "creative"
+     ]
+    }
    }
   ]
  }
