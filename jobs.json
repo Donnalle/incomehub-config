@@ -9,7 +9,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 4
+    "got": 3
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 28
+    "got": 30
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 10
+    "got": 9
    },
    {
     "svc": "cv",
@@ -114,7 +114,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 41
+    "got": 40
    },
    {
     "svc": "ig",
@@ -172,12 +172,13 @@
    ]
   },
   "reasons": {
-   "too big": 43,
+   "too big": 31,
    "kept": 46,
-   "off-topic": 825,
-   "excluded": 85,
-   "not english": 5,
-   "scam": 5
+   "off-topic": 838,
+   "excluded": 91,
+   "not english": 9,
+   "old": 3,
+   "scam": 4
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
+   "ok": 14,
    "fail": 0,
    "lastError": null,
-   "dropped": 13
+   "dropped": 14
   }
  },
- "updated": "2026-12-28T22:24:59.012Z",
+ "updated": "2026-12-29T07:02:13.080Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,7 +237,7 @@
  },
  "counts": {
   "wf": 14,
-  "cv": 4,
+  "cv": 3,
   "ig": 15
  },
  "services": {
@@ -248,16 +249,12 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 73,
+    "bids": 94,
     "posted": "2026-12-28T16:25:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a clean, professional Canva brochure with company info, contact details and location, ready for digital sharing or print.",
-    "lesson": "wf4",
-    "skill": "Turning a vague brief into clear design needs",
-    "pitch": "Hi, I'd love to create your company brochure in Canva. I'll lay it out with a clean, easy-to-read structure so your contact details and location stand out whether shared on WhatsApp or printed. Could you tell me your preferred colours and whether you have a logo?",
     "practice": {
      "q": "What does the client REALLY need from this brochure?",
      "options": [
@@ -273,7 +270,11 @@
       "location",
       "clean layout"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Turning a vague brief into clear design needs",
+    "pitch": "Hi, I'd love to create your company brochure in Canva. I'll lay it out with a clean, easy-to-read structure so your contact details and location stand out whether shared on WhatsApp or printed. Could you tell me your preferred colours and whether you have a logo?",
+    "ai": true
    },
    {
     "id": "40885376",
@@ -282,7 +283,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 116,
+    "bids": 119,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
@@ -418,7 +419,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 282,
+    "bids": 283,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -486,7 +487,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-24T02:59:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
@@ -554,7 +555,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 182,
+    "bids": 185,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -622,7 +623,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 103,
+    "bids": 104,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -820,40 +821,6 @@
     "skill": "Structuring a CV that fits one page and gets skimmed",
     "pitch": "Hi, I read your brief for a student CV for business and finance internships. I'll turn your education, projects, and volunteer work into a clean one-page CV, delivered as an editable file and a PDF. Would you like me to start with a quick draft for your review?",
     "ai": true
-   },
-   {
-    "id": "40878365",
-    "title": "Human-Written PhD CV",
-    "brief": "I need my CV professionally drafted and refined for a Social Sciences or Humanities PhD application. This must be fully human-written, with no AI-generated content. I will share my current CV or resume and explain my background in detail. I need you to listen carefully to all the information I provide and turn it into a clear, polished, academically appropriate CV. Since I do not have publications, the CV should present my work experience and practical skills in the strongest possible way while maintaining an honest, professional format suitable for PhD applications. The final deliverable should be an editable, well-structured CV ready to submit with applications.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 60,
-    "posted": "2026-12-22T00:08:05.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/academic-writing/Human-Written-PhD",
-    "beginner": true,
-    "summary": "Client wants a fully human-written, editable CV for a Social Sciences/Humanities PhD application, with no publications, showcasing work experience and skills.",
-    "practice": {
-     "q": "What does the client REALLY need from this CV, given they have no publications?",
-     "options": [
-      "A fancy design with lots of colour",
-      "Work experience and skills shown honestly and strongly for PhD review",
-      "A list of publications written by AI"
-     ],
-     "right": 1,
-     "why": "Good catch. With no publications, your job is to make work experience and practical skills shine in a clean academic format. Design and invented credentials miss the point.",
-     "need": "I'll draft your PhD CV by hand, turning your work and skills into a clean, editable format.",
-     "keys": [
-      "phd",
-      "cv",
-      "human-written"
-     ]
-    },
-    "lesson": "cv3",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for a human-written PhD CV in Social Sciences or Humanities. I'll turn your work experience and skills into a clean, editable CV that presents you strongly without publications. Could you share your current CV and a short summary of your background?",
-    "ai": true
    }
   ],
   "ig": [
@@ -864,16 +831,12 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 46,
+    "bids": 53,
     "posted": "2026-12-28T15:48:33.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/image-processing/Clean-Aesthetic-Social-Media-Photo",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants clean, natural-looking Lightroom Mobile edits for social posts: better color, lighting, balance, and removal of distracting background objects.",
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal; ready-to-post is",
-    "pitch": "Hi, I saw you need clean, natural edits for your social photos. I'll improve the color, lighting, and balance in Lightroom Mobile and clean up distracting background objects, so each image is ready to post. Would you like to send a sample photo so I can show you the direction first?",
     "practice": {
      "q": "What does the client REALLY need from these edits, beyond just making photos look prettier?",
      "options": [
@@ -889,7 +852,11 @@
       "ready",
       "post"
      ]
-    }
+    },
+    "lesson": "ig2",
+    "skill": "Pretty isn't the goal; ready-to-post is",
+    "pitch": "Hi, I saw you need clean, natural edits for your social photos. I'll improve the color, lighting, and balance in Lightroom Mobile and clean up distracting background objects, so each image is ready to post. Would you like to send a sample photo so I can show you the direction first?",
+    "ai": true
    },
    {
     "id": "40886454",
@@ -898,7 +865,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 269,
+    "bids": 285,
     "posted": "2026-12-28T06:19:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
@@ -932,7 +899,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 48,
+    "bids": 57,
     "posted": "2026-12-28T05:20:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Skilled-Social-Media-Virtual-Assistant",
@@ -966,7 +933,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 37,
+    "bids": 39,
     "posted": "2026-12-28T05:04:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/community-management/Social-Media-Community-Engagement",
@@ -1000,7 +967,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 12,
+    "bids": 14,
     "posted": "2026-12-27T17:46:01.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Promosi-Layanan-Media-Sosial",
@@ -1034,7 +1001,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 137,
+    "bids": 139,
     "posted": "2026-12-27T11:24:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
@@ -1073,11 +1040,7 @@
     "country": "",
     "url": "https://www.freelancer.com/projects/video-editing/Fast-Paced-Instagram-Travel-Reel",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a fast-paced, trendy travel Reel showing beautiful places and scenery, ready to post on Instagram.",
-    "lesson": "ig5",
-    "skill": "Matching the format to how people scroll Instagram",
-    "pitch": "Hi, I saw you need a fast-paced travel Reel full of beautiful scenery. I'll edit a trendy, quick-cut video with bold visuals and punchy pacing, built to hold attention in the first seconds. Would you like me to send a short style sample first?",
     "practice": {
      "q": "What does the client REALLY need from this Reel?",
      "options": [
@@ -1093,7 +1056,11 @@
       "trendy",
       "scenery"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Matching the format to how people scroll Instagram",
+    "pitch": "Hi, I saw you need a fast-paced travel Reel full of beautiful scenery. I'll edit a trendy, quick-cut video with bold visuals and punchy pacing, built to hold attention in the first seconds. Would you like me to send a short style sample first?",
+    "ai": true
    },
    {
     "id": "40884046",
@@ -1136,7 +1103,7 @@
     "min": 134,
     "max": 403,
     "cur": "USD",
-    "bids": 88,
+    "bids": 87,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1170,7 +1137,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 91,
+    "bids": 92,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1272,7 +1239,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 389,
+    "bids": 390,
     "posted": "2026-12-22T18:36:06.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
@@ -1306,16 +1273,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 66,
+    "bids": 67,
     "posted": "2026-12-22T14:38:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
     "beginner": true,
-    "ai": true,
     "summary": "Client needs personal-use graphic designs (Instagram posts, posters, banners) delivered within a month, and wants to see past work.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your Instagram posts, posters and banners for your personal project, delivered within a month. I'll use Photoshop, CorelDraw or InDesign to keep each piece clean, bold and easy to read. Could I send you a few samples of my past work?",
     "practice": {
      "q": "What does the client really need from this brief?",
      "options": [
@@ -1331,7 +1294,11 @@
       "past work",
       "month"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to design your Instagram posts, posters and banners for your personal project, delivered within a month. I'll use Photoshop, CorelDraw or InDesign to keep each piece clean, bold and easy to read. Could I send you a few samples of my past work?",
+    "ai": true
    },
    {
     "id": "40879244",
@@ -1340,16 +1307,12 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 85,
+    "bids": 88,
     "posted": "2026-12-22T13:37:46.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a narrated video introducing ChatGPT, Gemini and Canva to AI beginners, with real examples of everyday uses.",
-    "lesson": "ig5",
-    "skill": "Making the value of each example impossible to miss",
-    "pitch": "I can script a clear, friendly narration introducing ChatGPT, Gemini and Canva with real everyday examples for beginners. Each tool will show how it saves time and supports creativity. Would you like a short script outline first?",
     "practice": {
      "q": "What does the client REALLY need from this video?",
      "options": [
@@ -1365,7 +1328,11 @@
       "real-life",
       "creative"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the value of each example impossible to miss",
+    "pitch": "I can script a clear, friendly narration introducing ChatGPT, Gemini and Canva with real everyday examples for beginners. Each tool will show how it saves time and supports creativity. Would you like a short script outline first?",
+    "ai": true
    }
   ]
  }
