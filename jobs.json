@@ -4,12 +4,12 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 50
+    "got": 46
    },
    {
     "svc": "wf",
     "skills": 4,
-    "got": 3
+    "got": 0
    },
    {
     "svc": "wf",
@@ -39,7 +39,7 @@
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 30
+    "got": 23
    },
    {
     "svc": "wf",
@@ -54,7 +54,7 @@
    {
     "svc": "cv",
     "skills": 3,
-    "got": 9
+    "got": 8
    },
    {
     "svc": "cv",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
-   "too big": 31,
-   "kept": 46,
-   "off-topic": 838,
-   "excluded": 91,
-   "not english": 9,
-   "old": 3,
-   "scam": 4
+   "kept": 42,
+   "off-topic": 798,
+   "excluded": 121,
+   "too big": 22,
+   "not english": 4,
+   "scam": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 14,
+   "ok": 16,
    "fail": 0,
    "lastError": null,
    "dropped": 14
   }
  },
- "updated": "2026-12-29T07:02:13.080Z",
+ "updated": "2026-12-29T19:55:46.788Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +235,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 14,
+  "wf": 13,
   "cv": 3,
-  "ig": 15
+  "ig": 12
  },
  "services": {
   "wf": [
+   {
+    "id": "40888751",
+    "title": "Traditional Blended Masala Pouch Designs",
+    "brief": "I need package designs for a range of blended masalas in stand-up pouch format. The designs should have a traditional and cultural style that feels authentic, appealing, and suitable for a food retail shelf. Please create cohesive pouch artwork that can be adapted across the masala range while allowing each product to remain clearly identifiable. The final deliverables should include print-ready design files and editable source files.",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 42,
+    "posted": "2026-12-29T17:23:21.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/packaging-design/Traditional-Blended-Masala-Pouch-Designs",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants traditional-style stand-up pouch designs for a masala range, cohesive but each product identifiable, print-ready and editable files.",
+    "lesson": "wf5",
+    "skill": "Shared style with clear product identity",
+    "pitch": "Hi, I'd love to design your traditional masala pouch range. I'll create one cohesive style with a distinct colour and motif for each blend, so every product stands out on the shelf. I'll deliver print-ready and editable source files. Would you like to see a sample concept first?",
+    "practice": {
+     "q": "What does the client REALLY need from this pouch range?",
+     "options": [
+      "One unique design for each masala",
+      "A shared look that still tells products apart",
+      "A single pouch used for every masala"
+     ],
+     "right": 1,
+     "why": "The brief asks for one cohesive system across the range. Shared style (colours, pattern, layout) ties them together, while a distinct colour, name, or icon per product keeps each one easy to spot on the shelf.",
+     "need": "I'll create a cohesive masala pouch system with a unique colour and icon per blend, plus print-ready files.",
+     "keys": [
+      "cohesive",
+      "identifiable",
+      "print-ready"
+     ]
+    }
+   },
    {
     "id": "40887242",
     "title": "Canva Company Brochure Design",
@@ -249,7 +282,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 94,
+    "bids": 110,
     "posted": "2026-12-28T16:25:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
@@ -283,7 +316,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 119,
+    "bids": 126,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
@@ -317,7 +350,7 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 176,
+    "bids": 177,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
@@ -385,7 +418,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 80,
+    "bids": 81,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -419,7 +452,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 283,
+    "bids": 288,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -519,9 +552,9 @@
     "title": "Modern Elegant Restaurant Menu Design",
     "brief": "I need a modern and elegant printed menu designed for restaurant tables. The design should look polished, easy to read, and suitable for a professional dining setting. Please include high-quality pictures only for food categories or featured dishes, while keeping the rest of the layout clean and well organized. The final design should be ready for print, with properly formatted files suitable for professional printing.",
     "min": 21,
-    "max": 174,
+    "max": 173,
     "cur": "USD",
-    "bids": 337,
+    "bids": 343,
     "posted": "2026-12-24T01:49:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
@@ -555,7 +588,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 185,
+    "bids": 189,
     "posted": "2026-12-24T01:28:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
@@ -589,7 +622,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 107,
+    "bids": 109,
     "posted": "2026-12-23T17:47:48.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Playful-Event-Poster-Design",
@@ -623,7 +656,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 104,
+    "bids": 106,
     "posted": "2026-12-23T15:00:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/advertising/Coaching-Institute-Brochure-Design",
@@ -648,74 +681,6 @@
     "lesson": "wf4",
     "skill": "Briefing the client on what the flyer must achieve",
     "pitch": "Hello, I'd like to design the brochure for your coaching institute. I'll create a clean layout that puts your exam courses and student success stories up front, so parents see the results and want to enrol. Would you like to share your course list and a few success stories to start?",
-    "ai": true
-   },
-   {
-    "id": "40879159",
-    "title": "Customer Product Catalogue PDF",
-    "brief": "I need a visually appealing and organized downloadable PDF product catalogue for my customers. The catalogue should include high-quality product photos and detailed descriptions. Requirements: - Create a comprehensive PDF layout - Include high-quality product images - Write detailed product descriptions - Ensure easy navigation and a professional look Ideal Skills: - Graphic design - Proficiency in PDF creation - Experience with product catalogues Looking for someone with a keen eye for design and attention to detail.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 57,
-    "posted": "2026-12-22T12:35:10.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-writing/Customer-Product-Catalogue-PDF",
-    "beginner": true,
-    "summary": "Client wants a visually polished, well-organized downloadable PDF catalogue with high-quality product photos and detailed descriptions.",
-    "practice": {
-     "q": "What does the client REALLY need from this catalogue?",
-     "options": [
-      "Just a list of product names and prices",
-      "An easy-to-browse, professional-looking PDF that sells the products",
-      "A website built from scratch with a shopping cart"
-     ],
-     "right": 1,
-     "why": "The brief is about a catalogue customers can browse easily and that looks professional. Prices alone or a full website miss the point. Focus on layout, clear photos and descriptions that make buyers want to order.",
-     "need": "I'll design a clean, easy-to-browse PDF catalogue with sharp product photos and clear descriptions.",
-     "keys": [
-      "pdf",
-      "product",
-      "professional"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Understanding what the client really needs before designing",
-    "pitch": "Hi, I read your brief for a product catalogue PDF and I can help. I'll lay out a clean, easy-to-navigate PDF with sharp product photos and clear, detailed descriptions that make customers want to buy. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40878988",
-    "title": "Promotional Graphic Design Needed",
-    "brief": "I need a compelling graphic design to promote my product or service. The final design should be visually appealing, clear, and aligned with the intended promotional message. Please share relevant examples of your previous promotional design work and deliver the final files in suitable high-quality formats.",
-    "min": 134,
-    "max": 401,
-    "cur": "USD",
-    "bids": 97,
-    "posted": "2026-12-22T10:27:11.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/advertisement-design/Promotional-Graphic-Design-Needed",
-    "beginner": false,
-    "summary": "Client needs a visually appealing, clear promo graphic that matches their promotional message, delivered in high-quality files.",
-    "practice": {
-     "q": "What does the client REALLY need from this design?",
-     "options": [
-      "A fancy, artistic poster with lots of colour",
-      "A clear design that makes the offer and message obvious at a glance",
-      "A full brand identity with logo and colour guide"
-     ],
-     "right": 1,
-     "why": "Clients hire promo design to get attention and a clear message fast. Beauty matters, but if the offer isn't obvious in seconds, the design has failed its job.",
-     "need": "I'll create a clear, eye-catching promo design that puts your offer front and centre.",
-     "keys": [
-      "promotional",
-      "clear",
-      "high-quality"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for a promotional graphic and I can make a clean, eye-catching design that puts your offer front and centre, so it's readable at a glance on WhatsApp and in print. I'll deliver print-ready and screen-ready files in high-quality formats.",
     "ai": true
    }
   ],
@@ -758,10 +723,10 @@
     "id": "40883544",
     "title": "Student Resume for Business Internship",
     "brief": "I need a polished student or internship resume tailored for Business, marketing, or finance opportunities. I already have my education details, projects, and volunteer work ready to share. Please create a clear, professional, applicant-friendly resume that highlights my relevant skills, academic background, projects, and volunteer experience in a strong format suitable for internship applications. The final deliverable should be an editable resume file and a PDF version.",
-    "min": 9,
+    "min": 8,
     "max": 32,
     "cur": "USD",
-    "bids": 128,
+    "bids": 132,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -795,7 +760,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 144,
+    "bids": 147,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -825,48 +790,48 @@
   ],
   "ig": [
    {
-    "id": "40887201",
-    "title": "Clean Aesthetic Social Media Photo Editing",
-    "brief": "I need professional editing for social media content photos using Adobe Lightroom Mobile. The preferred look is clean and aesthetic, with polished results that are ready to post. Please improve colors and lighting, enhance the overall visual balance, and remove or clean up unwanted background objects where possible. The final edits should maintain a natural, high-quality appearance while giving each image a refined social media-ready finish.",
-    "min": 10,
-    "max": 30,
+    "id": "40888866",
+    "title": "Bold Social Posts for Brand Awareness -- 2",
+    "brief": "I need engaging Instagram or Facebook posts designed to build brand awareness and make my content stand out in busy feeds. The visuals should feel Bold and energetic while staying aligned with my brand message. I want scroll-stopping designs that connect with my audience and support a consistent, recognizable social media presence.",
+    "min": 134,
+    "max": 401,
     "cur": "USD",
-    "bids": 53,
-    "posted": "2026-12-28T15:48:33.000Z",
+    "bids": 34,
+    "posted": "2026-12-29T19:19:24.000Z",
     "country": "",
-    "url": "https://www.freelancer.com/projects/image-processing/Clean-Aesthetic-Social-Media-Photo",
-    "beginner": true,
-    "summary": "Client wants clean, natural-looking Lightroom Mobile edits for social posts: better color, lighting, balance, and removal of distracting background objects.",
+    "url": "https://www.freelancer.com/projects/content-creation/Bold-Social-Posts-for-Brand",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants bold, scroll-stopping Instagram/Facebook posts that build brand awareness and stay on-brand.",
+    "lesson": "ig2",
+    "skill": "Stopping the scroll while staying on-brand",
+    "pitch": "Hi, I saw you need bold Instagram posts that stop the scroll and stay recognizable to your brand. I'll design a set of eye-catching posts using your brand colours and message so your feed looks consistent and stands out.",
     "practice": {
-     "q": "What does the client REALLY need from these edits, beyond just making photos look prettier?",
+     "q": "What does the client REALLY need from these posts?",
      "options": [
-      "Dramatic filters that make every photo look the same",
-      "Polished, natural-looking photos that are ready to post",
-      "Heavy retouching so the products look unrecognizable"
+      "Pretty designs that look nice alone",
+      "Bold posts that stop scrolling and stay on-brand",
+      "Long captions explaining the whole company"
      ],
      "right": 1,
-     "why": "Clean and natural is the point: the photos should look refined but still real, and be ready to post as-is. Pretty isn't the goal; ready-to-post is. Heavy effects or altered products would miss the brief.",
-     "need": "I'll deliver clean, natural-looking Lightroom edits that are ready to post.",
+     "why": "The brief asks for bold, energetic visuals that stop the scroll while keeping a recognizable brand. Pretty isn't the goal; being noticed and remembered is.",
+     "need": "I'll create bold, scroll-stopping posts that keep your brand instantly recognizable.",
      "keys": [
-      "natural",
-      "ready",
-      "post"
+      "bold",
+      "brand",
+      "scroll-stopping"
      ]
-    },
-    "lesson": "ig2",
-    "skill": "Pretty isn't the goal; ready-to-post is",
-    "pitch": "Hi, I saw you need clean, natural edits for your social photos. I'll improve the color, lighting, and balance in Lightroom Mobile and clean up distracting background objects, so each image is ready to post. Would you like to send a sample photo so I can show you the direction first?",
-    "ai": true
+    }
    },
    {
     "id": "40886454",
     "title": "Instagram Post Designs for Beauty Contest",
-    "brief": "Instagram Designer for Face Card Queen Launch I’m hiring a designer to create polished Instagram graphics and write clear, punchy captions for Face Card Queen, a monthly online beauty competition. Think high-end beauty campaign with a modern edge: bold typography, striking visuals, and a look that feels cool on Instagram. The account, bio, and logo are ready. Deliverables • Three pinned carousels introducing the contest, explaining how to enter, and showing how to vote. • Two standalone graphics: an entries-open announcement and a deadline reminder. • Reusable Canva templates for Stories, finalist features, and winner announcements. • A simple posting schedule, editable Canva links, and read",
+    "brief": "Instagram Designer for Face Card Queen Launch I’m hiring a designer to create polished Instagram graphics and write clear, punchy captions for Face Card Queen, a monthly online beauty competition. Think high-end beauty campaign with a modern edge: bold typography, striking visuals, and a look that feels cool on Instagram. The account, bio, and logo are ready. Deliverables • Three carousels introducing the contest, explaining how to enter, and showing how to vote. • Two standalone graphics: an entries-open announcement and a deadline reminder. • Reusable Canva templates for Stories, finalist features, and winner announcements. I’ll provide the logo, brand references, and contest details. Plea",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 285,
-    "posted": "2026-12-28T06:19:03.000Z",
+    "bids": 370,
+    "posted": "2026-12-29T14:27:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
     "beginner": false,
@@ -899,7 +864,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 57,
+    "bids": 63,
     "posted": "2026-12-28T05:20:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Skilled-Social-Media-Virtual-Assistant",
@@ -933,7 +898,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 39,
+    "bids": 46,
     "posted": "2026-12-28T05:04:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/community-management/Social-Media-Community-Engagement",
@@ -1001,7 +966,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 139,
+    "bids": 140,
     "posted": "2026-12-27T11:24:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
@@ -1101,9 +1066,9 @@
     "title": "Facebook Monetization Support",
     "brief": "I am originally from India and currently living in New Zealand. I am looking for an experienced and professional freelancer who specializes in Facebook (Meta) advertising, Facebook content monetization, AI-generated content production and audience growth. Please read the attached document carefully before submitting your proposal.",
     "min": 134,
-    "max": 403,
+    "max": 402,
     "cur": "USD",
-    "bids": 87,
+    "bids": 88,
     "posted": "2026-12-26T04:33:35.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
@@ -1137,7 +1102,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 92,
+    "bids": 95,
     "posted": "2026-12-25T11:23:17.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support",
@@ -1171,7 +1136,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 140,
+    "bids": 142,
     "posted": "2026-12-25T10:36:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
@@ -1205,7 +1170,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 150,
+    "bids": 156,
     "posted": "2026-12-24T19:44:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/instagram/Free-Instagram-Carousel-Designer-for",
@@ -1230,108 +1195,6 @@
     "lesson": "ig2",
     "skill": "Making the teaching clear, not just pretty",
     "pitch": "I'd like to design clean, consistent educational carousels for Harvestina, starting with a 6-slide post on processing methods that walks readers from farm to cup. Each slide will have one clear idea, a readable hierarchy, and a consistent visual style. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40879631",
-    "title": "Canva Children’s Book PDF Layout",
-    "brief": "I will send 24 illustrations along with a page-by-page layout guide. Please place them in Canva and create a print-ready 8.5 × 8.5 inch PDF for a children’s book. The PDF should include only the 24 illustration pages, with no story text, page numbers, or cover page. Please follow my layout guide carefully and ensure every page is correctly sized, clear, and ready for printing.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 390,
-    "posted": "2026-12-22T18:36:06.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/canva/Canva-Children-Book-PDF-Layout",
-    "beginner": false,
-    "summary": "Client wants 24 illustrations placed into Canva as a print-ready 8.5x8.5 in children's book PDF, illustrations only, no text or cover.",
-    "practice": {
-     "q": "What does the client actually need delivered?",
-     "options": [
-      "A full book with story text and a cover",
-      "A 24-page 8.5x8.5 in print PDF, illustrations only",
-      "Edited illustrations with a new art style"
-     ],
-     "right": 1,
-     "why": "The brief is precise: only the 24 illustration pages, no text, page numbers, or cover, sized 8.5x8.5 in and print-ready. Follow the layout guide page by page and double-check sizing before exporting.",
-     "need": "I'll lay out all 24 illustrations in Canva to your guide as a print-ready 8.5x8.5 in PDF.",
-     "keys": [
-      "24 illustrations",
-      "print-ready",
-      "8.5x8.5"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Following a layout spec exactly for print output",
-    "pitch": "Hi! I can place all 24 illustrations into Canva following your page-by-page guide, exported as a print-ready 8.5 x 8.5 inch PDF with no text, page numbers, or cover. I'll check every page's sizing and clarity before delivery. Would you like me to start with a sample of the first three pages?",
-    "ai": true
-   },
-   {
-    "id": "40879332",
-    "title": "Graphic designer Social Media Post Design Poster & Banner Design Adobe Photoshop CorelDraw InDesign AI illustration",
-    "brief": "More details: Is this project for business or personal use? Personal What information should successful freelancers include in their application? Past work How soon do you need your project completed? Within a month",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 67,
-    "posted": "2026-12-22T14:38:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/poster-design/Graphic-designer-Social-Media-Post",
-    "beginner": true,
-    "summary": "Client needs personal-use graphic designs (Instagram posts, posters, banners) delivered within a month, and wants to see past work.",
-    "practice": {
-     "q": "What does the client really need from this brief?",
-     "options": [
-      "A large corporate brand identity system",
-      "Personal-use social posts, posters and banners, shown with past work",
-      "Running their Instagram account and ads for them"
-     ],
-     "right": 1,
-     "why": "The brief is personal use, not business, so keep the tone warm and simple. They want past work to judge you, and a one-month timeline means you should confirm you can deliver on schedule.",
-     "need": "I'll design clean, eye-catching Instagram posts, posters and banners for your personal project within a month.",
-     "keys": [
-      "personal",
-      "past work",
-      "month"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your Instagram posts, posters and banners for your personal project, delivered within a month. I'll use Photoshop, CorelDraw or InDesign to keep each piece clean, bold and easy to read. Could I send you a few samples of my past work?",
-    "ai": true
-   },
-   {
-    "id": "40879244",
-    "title": "Create AI Tools Narrated Video",
-    "brief": "I need a video with narration introducing useful AI tools for beginners who want to learn about AI. The video should explore ChatGPT, Gemini and Canva, showing real-life examples of tasks each tool can help with. The content should communicate how AI can make everyday digital work easier, support creativity, save time, and help people build new technology and digital skills. Keep the presentation clear, engaging, and beginner-friendly, with a creative and educational feel.",
-    "min": 134,
-    "max": 401,
-    "cur": "USD",
-    "bids": 88,
-    "posted": "2026-12-22T13:37:46.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/ai-chatbot/Create-Tools-Narrated-Video",
-    "beginner": false,
-    "summary": "Client wants a narrated video introducing ChatGPT, Gemini and Canva to AI beginners, with real examples of everyday uses.",
-    "practice": {
-     "q": "What does the client REALLY need from this video?",
-     "options": [
-      "A technical deep-dive into how AI models are trained",
-      "Beginner-friendly tool demos showing practical everyday uses",
-      "A sales pitch selling paid AI subscriptions"
-     ],
-     "right": 1,
-     "why": "The brief asks for clear, beginner-friendly, educational content with real-life task examples. Focus on practical uses that save time and build skills, not on technical depth or selling.",
-     "need": "I'll create a clear, beginner-friendly narrated script on ChatGPT, Gemini and Canva with real examples.",
-     "keys": [
-      "beginners",
-      "real-life",
-      "creative"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the value of each example impossible to miss",
-    "pitch": "I can script a clear, friendly narration introducing ChatGPT, Gemini and Canva with real everyday examples for beginners. Each tool will show how it saves time and supports creativity. Would you like a short script outline first?",
     "ai": true
    }
   ]
