@@ -4,7 +4,7 @@
    {
     "svc": "wf",
     "skills": 4,
-    "got": 46
+    "got": 45
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 13
+    "got": 12
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 1
+    "got": 5
    },
    {
     "svc": "ig",
@@ -172,12 +172,13 @@
    ]
   },
   "reasons": {
+   "too big": 26,
+   "kept": 48,
    "excluded": 127,
-   "kept": 50,
-   "off-topic": 773,
-   "too big": 25,
-   "not english": 6,
-   "scam": 1
+   "off-topic": 789,
+   "not english": 5,
+   "scam": 1,
+   "old": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 18,
+   "ok": 15,
    "fail": 0,
    "lastError": null,
    "dropped": 13
   }
  },
- "updated": "2026-12-30T19:29:07.661Z",
+ "updated": "2026-12-31T06:16:06.768Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -235,12 +236,46 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 15,
+  "wf": 12,
   "cv": 3,
   "ig": 18
  },
  "services": {
   "wf": [
+   {
+    "id": "40890513",
+    "title": "Creative Poster Design",
+    "brief": "We currently need a qualified graphic designer to create a marketing poster. Here are the requirements: The color must be orange with a green border. At the top in dark blue letters must be the words NEW COURSE. The words must be centered, bold, in Times New Roman Font. The client requests unlimited revisions until satisfied. The fee is $20. Thank you for your consideration.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 146,
+    "posted": "2026-12-30T22:05:28.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/adobe-illustrator/Creative-Poster-Design-40890513",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a poster: orange background, green border, NEW COURSE in bold dark blue Times New Roman at top, centered, for $20 with unlimited revisions.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: reading the real goal behind the specs",
+    "pitch": "Hi, I can create your NEW COURSE poster exactly to brief: orange background, green border, and bold centred dark blue Times New Roman at the top. I'll make the headline easy to read from a distance, and I'm happy to refine it until you're satisfied. Would you like to see a draft first?",
+    "practice": {
+     "q": "What is the one thing the client needs most from this poster, and how does the brief show it?",
+     "options": [
+      "Unlimited revisions, so they can tweak endlessly",
+      "A bold, centered NEW COURSE headline that is easy to read",
+      "A cheap design that fits a $20 budget only"
+     ],
+     "right": 1,
+     "why": "The brief spells out exact colours, placement and font, but the real goal is a headline people notice at a glance. Make the message impossible to miss first; the styling rules support that goal.",
+     "need": "I'll deliver a bold, centred NEW COURSE poster exactly as briefed, with clear, readable text.",
+     "keys": [
+      "new course",
+      "centered",
+      "bold"
+     ]
+    }
+   },
    {
     "id": "40890254",
     "title": "Instagram Social Media Poster Design",
@@ -248,16 +283,12 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 56,
+    "bids": 66,
     "posted": "2026-12-30T17:02:09.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Social-Media-Poster-Design",
     "beginner": true,
-    "ai": true,
     "summary": "Client wants a visually engaging, clear Instagram post design in Instagram's format, delivered as a high-res ready-to-post file plus an editable source file.",
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design your Instagram poster so the main message is clear within a second of scrolling. You'll get a high-resolution file sized correctly for Instagram, plus an editable source file so you can reuse it. Would you like me to send a quick draft for your approval?",
     "practice": {
      "q": "What does the client REALLY need from this post?",
      "options": [
@@ -273,7 +304,11 @@
       "editable",
       "engaging"
      ]
-    }
+    },
+    "lesson": "wf5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can design your Instagram poster so the main message is clear within a second of scrolling. You'll get a high-resolution file sized correctly for Instagram, plus an editable source file so you can reuse it. Would you like me to send a quick draft for your approval?",
+    "ai": true
    },
    {
     "id": "40890220",
@@ -282,16 +317,12 @@
     "min": 133,
     "max": 400,
     "cur": "USD",
-    "bids": 44,
+    "bids": 53,
     "posted": "2026-12-30T16:35:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Kintsugi-Inspired-Healing-Poster",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a print-ready watercolor poster of a broken vase repaired with gold cracks, showing resilience and renewal (Kintsugi).",
-    "lesson": "wf4",
-    "skill": "Turning a client's message into a visual concept",
-    "pitch": "Hi! I read your Kintsugi poster brief and I'd love to help. I'll paint a warm watercolor of the broken vase made whole again, with the gold cracks glowing as the focal point, and deliver a high-resolution print-ready file. Would you like to see a rough sketch first?",
     "practice": {
      "q": "What does the client REALLY need from this poster?",
      "options": [
@@ -307,7 +338,11 @@
       "healing",
       "gold"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Turning a client's message into a visual concept",
+    "pitch": "Hi! I read your Kintsugi poster brief and I'd love to help. I'll paint a warm watercolor of the broken vase made whole again, with the gold cracks glowing as the focal point, and deliver a high-resolution print-ready file. Would you like to see a rough sketch first?",
+    "ai": true
    },
    {
     "id": "40889337",
@@ -316,7 +351,7 @@
     "min": 16,
     "max": 133,
     "cur": "USD",
-    "bids": 57,
+    "bids": 63,
     "posted": "2026-12-30T05:19:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Design-International-Teaching-Portfolio",
@@ -344,47 +379,13 @@
     "ai": true
    },
    {
-    "id": "40888940",
-    "title": "Trifold Self-Mailer Design",
-    "brief": "I need a trifold self-mailer that folds into thirds. This mailer will be used to announce an event or special offer. The design should be engaging and clear, prompting recipients to call, email, or visit a location for more information. Ideal skills and experience: - Graphic design proficiency - Experience with trifold mailer layouts - Strong communication to convey event/special offer details",
-    "min": 125,
-    "max": 150,
-    "cur": "USD",
-    "bids": 183,
-    "posted": "2026-12-29T20:41:43.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Trifold-Self-Mailer-Design",
-    "beginner": false,
-    "summary": "Design a trifold self-mailer folding into thirds to announce an event or offer, prompting calls, emails, or visits.",
-    "practice": {
-     "q": "What is the main action the client wants recipients to take after reading the mailer?",
-     "options": [
-      "Buy a product right away",
-      "Call, email, or visit for more info",
-      "Sign up for a newsletter"
-     ],
-     "right": 1,
-     "why": "Read the brief for the goal, not just the format. A trifold mailer exists to announce something and drive a specific response, so every panel should lead toward that call, email, or visit.",
-     "need": "I'll design a clear, eye-catching trifold mailer that makes your offer and contact details easy to act on.",
-     "keys": [
-      "event",
-      "special offer",
-      "call"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to design your trifold self-mailer for the event and special offer. I'll create a clean, eye-catching layout that folds neatly into thirds and makes your call, email, and visit details easy to spot. Would you like to share the event details and any brand colours or logo?",
-    "ai": true
-   },
-   {
     "id": "40888751",
     "title": "Traditional Blended Masala Pouch Designs",
     "brief": "I need package designs for a range of blended masalas in stand-up pouch format. The designs should have a traditional and cultural style that feels authentic, appealing, and suitable for a food retail shelf. Please create cohesive pouch artwork that can be adapted across the masala range while allowing each product to remain clearly identifiable. The final deliverables should include print-ready design files and editable source files.",
     "min": 16,
     "max": 133,
     "cur": "USD",
-    "bids": 57,
+    "bids": 59,
     "posted": "2026-12-29T17:23:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/packaging-design/Traditional-Blended-Masala-Pouch-Designs",
@@ -418,7 +419,7 @@
     "min": 133,
     "max": 400,
     "cur": "USD",
-    "bids": 126,
+    "bids": 127,
     "posted": "2026-12-28T16:25:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
@@ -452,7 +453,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 130,
+    "bids": 131,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
@@ -520,7 +521,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 85,
+    "bids": 86,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -554,7 +555,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 81,
+    "bids": 82,
     "posted": "2026-12-25T00:08:10.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
@@ -588,7 +589,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 296,
+    "bids": 299,
     "posted": "2026-12-24T18:00:28.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Elegant-Clinic-Booklet-Design-Canva",
@@ -647,108 +648,6 @@
     "lesson": "wf4",
     "skill": "Briefing the client: reading what the catalogue must achieve",
     "pitch": "Hi, I read your brief for the three-wheeler catalogue and I understand it needs to help dealers sell with clear specs, models and options. I'll deliver a clean, easy-to-scan layout that presents engine, load and colour details attractively. Would you like to see a sample page first?",
-    "ai": true
-   },
-   {
-    "id": "40881407",
-    "title": "Event Poster Photo Update",
-    "brief": "I need an existing event poster edited by replacing or adding photos. I will provide the new photos to use. Please integrate them cleanly into the current design while maintaining a polished, professional look.",
-    "min": 133,
-    "max": 400,
-    "cur": "USD",
-    "bids": 87,
-    "posted": "2026-12-24T02:59:20.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-photoshop/Event-Poster-Photo-Update",
-    "beginner": false,
-    "summary": "Client wants an existing event poster updated by swapping in or adding their own new photos, cleanly integrated with a polished look.",
-    "practice": {
-     "q": "What is the client REALLY asking for when they send the new photos?",
-     "options": [
-      "Create a brand new poster design from scratch",
-      "Replace or add their photos into the existing layout",
-      "Rewrite the event text and dates on the poster"
-     ],
-     "right": 1,
-     "why": "They already have a design they like. Your job is to slot their new photos into it neatly, matching lighting, crop and spacing, not to redesign it. Ask for the original file and keep the layout intact.",
-     "need": "I'll swap in your new photos and keep your poster's layout looking clean and professional.",
-     "keys": [
-      "new photos",
-      "existing poster",
-      "polished look"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client: confirming exactly what to change and what to keep",
-    "pitch": "Hi, I saw you need new photos placed into your existing event poster. I can swap them in while keeping your layout, spacing and text exactly as they are, so it looks polished and professional. Could you send the original poster file and the new photos?",
-    "ai": true
-   },
-   {
-    "id": "40881349",
-    "title": "Modern Elegant Restaurant Menu Design",
-    "brief": "I need a modern and elegant printed menu designed for restaurant tables. The design should look polished, easy to read, and suitable for a professional dining setting. Please include high-quality pictures only for food categories or featured dishes, while keeping the rest of the layout clean and well organized. The final design should be ready for print, with properly formatted files suitable for professional printing.",
-    "min": 21,
-    "max": 173,
-    "cur": "USD",
-    "bids": 354,
-    "posted": "2026-12-24T01:49:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Modern-Elegant-Restaurant-Menu-Design",
-    "beginner": false,
-    "summary": "Client wants a modern, elegant printed restaurant menu for dining tables, with food photos only for categories or featured dishes, print-ready files.",
-    "practice": {
-     "q": "What does the client REALLY need from this menu design?",
-     "options": [
-      "Fancy decoration on every page",
-      "Clean, easy-to-read layout that sells the food",
-      "Lots of photos of every single dish"
-     ],
-     "right": 1,
-     "why": "The brief asks for polished, easy to read, and well organized. Photos are limited to featured dishes, so restraint and clarity matter more than decoration. Print-ready files matter too.",
-     "need": "I'll design a clean, elegant print-ready menu with photos only for featured dishes.",
-     "keys": [
-      "elegant",
-      "print-ready",
-      "featured dishes"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client and reading what they actually need",
-    "pitch": "Hi, I'd love to design your restaurant menu. I'll create a clean, elegant layout with photos only for your featured dishes, so it's easy to read at the table. I'll deliver print-ready files ready for your printer. Would you like to see a sample layout first?",
-    "ai": true
-   },
-   {
-    "id": "40881330",
-    "title": "Modern Birthday Flyer Design",
-    "brief": "I need a modern and simple birthday flyer designed. The flyer should clearly include the name, age, date, time, and location. Please provide a polished, visually appealing design suitable for sharing digitally or printing.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 195,
-    "posted": "2026-12-24T01:28:28.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-illustrator/Modern-Birthday-Flyer-Design-40881330",
-    "beginner": true,
-    "summary": "Client wants a modern, simple birthday flyer with name, age, date, time and location, polished for digital sharing or print.",
-    "practice": {
-     "q": "Which detail is most important to make the flyer useful to guests?",
-     "options": [
-      "The client's favourite colour",
-      "Date, time and location clearly visible",
-      "A long paragraph about the party"
-     ],
-     "right": 1,
-     "why": "Guests need the date, time and place fast. Make those the largest, clearest text so the flyer does its job at a glance.",
-     "need": "I'll design a clean birthday flyer with name, age, date, time and location easy to read.",
-     "keys": [
-      "name",
-      "date",
-      "location"
-     ]
-    },
-    "lesson": "wf4",
-    "skill": "Briefing the client",
-    "pitch": "Hi! I'd love to design your modern birthday flyer. I'll make the name, age, date, time and location clear and easy to read, in a clean layout ready for WhatsApp or print. Would you like a colour theme that matches the party?",
     "ai": true
    }
   ],
@@ -828,7 +727,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 150,
+    "bids": 149,
     "posted": "2026-12-24T11:56:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/business-writing/Student-Resume-for-Business-Internship",
@@ -858,22 +757,52 @@
   ],
   "ig": [
    {
+    "id": "40890704",
+    "title": "Admin Chat WhatsApp dan Instagram",
+    "brief": "Saya membutuhkan bantuan untuk menangani chat jualan online melalui WhatsApp dan Instagram. Tugas utama mencakup membalas pertanyaan pelanggan dengan cepat, sopan, dan informatif, serta membantu menjaga komunikasi agar calon pembeli mendapatkan respons yang baik. Saya mengutamakan komunikasi yang ramah, teliti, dan responsif.",
+    "min": 10,
+    "max": 30,
+    "cur": "USD",
+    "bids": 20,
+    "posted": "2026-12-31T03:17:44.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/customer-service/Admin-Chat-WhatsApp-dan-Instagram-40890704",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants help replying quickly, politely, and informatively to online sales chats on WhatsApp and Instagram.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can take over your WhatsApp and Instagram sales chats and reply quickly with friendly, clear answers so buyers always feel looked after. I'll keep every conversation moving toward a sale and flag anything that needs your attention. Would you like me to start with a trial day of chats?",
+    "practice": {
+     "q": "What does the client most need to keep buyers engaged while chatting on WhatsApp and Instagram?",
+     "options": [
+      "Fast, polite, informative replies that keep buyers engaged",
+      "Running paid ads to bring in more chat leads",
+      "Designing new product photos for the shop feed"
+     ],
+     "right": 0,
+     "why": "The brief is about the chat itself: quick, courteous, informative replies so prospective buyers feel looked after. Ads and photos are different jobs. Focus on response speed, tone, and clear answers.",
+     "need": "I'll handle your WhatsApp and Instagram sales chats with fast, friendly, informative replies.",
+     "keys": [
+      "whatsapp",
+      "instagram",
+      "responsive"
+     ]
+    }
+   },
+   {
     "id": "40890325",
     "title": "Drive Massage therapist Bookings on Social Media",
     "brief": "I need social media posts and advertising that help generate more massage therapist bookings. The focus should be on reaching new clients through TikTok and Instagram with engaging, professional content tailored to a massage therapy audience. Please create a clear content and advertising approach that encourages enquiries and appointment bookings while presenting my services in a trustworthy, appealing way.",
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 80,
+    "bids": 110,
     "posted": "2026-12-30T18:07:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants Instagram and TikTok posts and ads to bring in new massage therapy bookings and enquiries.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "I can create Instagram and TikTok posts and ads that turn local viewers into massage bookings. Each post will have a clear offer, trust-building details, and a direct call to book or enquire. Would you like to see a sample post for your services?",
     "practice": {
      "q": "What does the client REALLY need from these posts?",
      "options": [
@@ -889,7 +818,11 @@
       "tiktok",
       "enquiries"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "I can create Instagram and TikTok posts and ads that turn local viewers into massage bookings. Each post will have a clear offer, trust-building details, and a direct call to book or enquire. Would you like to see a sample post for your services?",
+    "ai": true
    },
    {
     "id": "40889780",
@@ -898,16 +831,12 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 113,
+    "bids": 118,
     "posted": "2026-12-30T10:28:20.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Create-Engaging-Social-Media-Content-40889780",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants visually engaging, clear social media posts or short video content aligned with their project goals, with examples and a planning-to-delivery approach.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can help you create clear, eye-catching Instagram posts that stay true to your project goals. I'll plan each post around one main message and a clear next step, then deliver polished designs with captions. What goal matters most for your next posts?",
     "practice": {
      "q": "What does the client REALLY need beyond just 'pretty' posts?",
      "options": [
@@ -923,7 +852,11 @@
       "clear",
       "engaging"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can help you create clear, eye-catching Instagram posts that stay true to your project goals. I'll plan each post around one main message and a clear next step, then deliver polished designs with captions. What goal matters most for your next posts?",
+    "ai": true
    },
    {
     "id": "40889659",
@@ -932,16 +865,12 @@
     "min": 16,
     "max": 133,
     "cur": "USD",
-    "bids": 12,
+    "bids": 13,
     "posted": "2026-12-30T08:53:32.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Proofread-Gujarati-Articles-Posts",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants Gujarati articles, books, or social posts proofread for spelling and grammar in Standard Gujarati, keeping meaning and style intact.",
-    "lesson": "ig5",
-    "skill": "Matching the deliverable to exactly what was asked",
-    "pitch": "Hi, I can proofread your Gujarati post or article for spelling and grammar, following Standard Gujarati and keeping your original meaning and style intact. I'll send back a clean corrected version you can publish right away. Would you like to share a sample so I can see the length and format?",
     "practice": {
      "q": "What does the client REALLY need delivered for this job?",
      "options": [
@@ -957,7 +886,11 @@
       "spelling",
       "grammar"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Matching the deliverable to exactly what was asked",
+    "pitch": "Hi, I can proofread your Gujarati post or article for spelling and grammar, following Standard Gujarati and keeping your original meaning and style intact. I'll send back a clean corrected version you can publish right away. Would you like to share a sample so I can see the length and format?",
+    "ai": true
    },
    {
     "id": "40889344",
@@ -966,7 +899,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 61,
+    "bids": 70,
     "posted": "2026-12-30T05:23:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Instagram-Reels-Scripts-for-Beauty",
@@ -1000,7 +933,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 147,
+    "bids": 155,
     "posted": "2026-12-30T03:35:00.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/google-ads/Generate-Local-Business-Enquiries",
@@ -1034,7 +967,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 65,
+    "bids": 69,
     "posted": "2026-12-29T20:30:02.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-photoshop/Premium-WhatsApp-Promotional-Post-Design",
@@ -1068,7 +1001,7 @@
     "min": 133,
     "max": 400,
     "cur": "USD",
-    "bids": 79,
+    "bids": 80,
     "posted": "2026-12-29T19:19:24.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Bold-Social-Posts-for-Brand",
@@ -1102,7 +1035,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 401,
+    "bids": 411,
     "posted": "2026-12-29T14:27:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
@@ -1433,40 +1366,6 @@
     "lesson": "ig5",
     "skill": "Making every post ready to publish and on-brand",
     "pitch": "Hi, I'd love to support your ongoing social content. I'll create on-brand Instagram and Facebook graphics with clear, friendly captions you can publish on schedule, and I'll keep your look consistent from post to post. Would it help if I sent a sample set of three posts first?",
-    "ai": true
-   },
-   {
-    "id": "40882978",
-    "title": "Improve Canva Text Clarity",
-    "brief": "I need the existing design at https://canva.link/g1qjw4x85z3fwmz edited and improved, with the main focus on text, wording, and readability. Please refine the copy so it explains the product or service clearly while remaining easy to read within the current Canva design. The updated text should feel polished, concise, and visually suitable for the layout.",
-    "min": 10,
-    "max": 30,
-    "cur": "USD",
-    "bids": 147,
-    "posted": "2026-12-25T10:36:34.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/adobe-illustrator/Improve-Canva-Text-Clarity",
-    "beginner": true,
-    "summary": "Client wants existing Canva Instagram design's text rewritten for clarity, readability, and concise polish.",
-    "practice": {
-     "q": "What does the client most need from this job?",
-     "options": [
-      "Add new graphics and colours to the design",
-      "Rewrite the text so the offer is clear and easy to read",
-      "Write a full Instagram content calendar"
-     ],
-     "right": 1,
-     "why": "The brief focuses on text, wording, and readability inside the existing layout. Redesigning visuals or planning content goes beyond what was asked. Stay on the words and make them fit.",
-     "need": "I'll tighten your Canva post copy so the offer reads clearly at a glance.",
-     "keys": [
-      "text",
-      "readability",
-      "canva"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read your brief for clearer text on your Canva post. I can tighten the wording so your product or service is clear at a glance and fits the layout without crowding. Would you like me to send a revised version for your review?",
     "ai": true
    }
   ]
