@@ -34,7 +34,7 @@
    {
     "svc": "wf",
     "q": "event flyer",
-    "got": 48
+    "got": 46
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 11
+    "got": 12
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 1
+    "got": 0
    },
    {
     "svc": "ig",
@@ -172,12 +172,13 @@
    ]
   },
   "reasons": {
-   "kept": 48,
-   "excluded": 118,
-   "off-topic": 769,
-   "too big": 26,
+   "kept": 50,
+   "excluded": 124,
+   "off-topic": 760,
+   "too big": 24,
    "not english": 4,
-   "scam": 1
+   "scam": 1,
+   "old": 2
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -219,13 +220,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 14,
+   "ok": 16,
    "fail": 0,
    "lastError": null,
-   "dropped": 13
+   "dropped": 14
   }
  },
- "updated": "2026-12-31T23:34:19.012Z",
+ "updated": "2027-01-01T06:50:31.299Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -235,7 +236,7 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 13,
+  "wf": 12,
   "cv": 2,
   "ig": 18
  },
@@ -248,16 +249,12 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 53,
+    "bids": 60,
     "posted": "2026-12-31T17:48:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Party-Poster-Photo-Template-EST",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants a festive party poster plus a matching editable photo template, both high-quality and print-ready, for a 31 Dec 2026 celebration.",
-    "lesson": "wf4",
-    "skill": "Briefing the client and reading the real need",
-    "pitch": "I'd love to design your New Year's Eve party poster and a matching editable photo template with one cohesive festive look. I'll deliver both in high-resolution files ready for WhatsApp sharing and printing. What are the party name, venue, and time I should include?",
     "practice": {
      "q": "What does the client REALLY need beyond just 'a poster'?",
      "options": [
@@ -273,7 +270,11 @@
       "festive",
       "photo template"
      ]
-    }
+    },
+    "lesson": "wf4",
+    "skill": "Briefing the client and reading the real need",
+    "pitch": "I'd love to design your New Year's Eve party poster and a matching editable photo template with one cohesive festive look. I'll deliver both in high-resolution files ready for WhatsApp sharing and printing. What are the party name, venue, and time I should include?",
+    "ai": true
    },
    {
     "id": "40891348",
@@ -282,7 +283,7 @@
     "min": 200,
     "max": 500,
     "cur": "USD",
-    "bids": 200,
+    "bids": 213,
     "posted": "2026-12-31T14:01:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Rustic-Restaurant-Menu-Design-EST",
@@ -316,7 +317,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 122,
+    "bids": 126,
     "posted": "2026-12-31T13:39:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Modern-New-Year-Poster-Edit",
@@ -350,7 +351,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 73,
+    "bids": 83,
     "posted": "2026-12-31T08:12:54.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Minimalist-Cafe-Menu-Design",
@@ -384,7 +385,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 72,
+    "bids": 75,
     "posted": "2026-12-30T17:02:09.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Social-Media-Poster-Design",
@@ -452,7 +453,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 69,
+    "bids": 70,
     "posted": "2026-12-30T05:19:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Design-International-Teaching-Portfolio",
@@ -520,7 +521,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 134,
+    "bids": 135,
     "posted": "2026-12-28T16:25:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
@@ -622,7 +623,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 88,
+    "bids": 89,
     "posted": "2026-12-25T23:33:55.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/product-design/Modern-Pink-Tumbler-Design",
@@ -647,40 +648,6 @@
     "lesson": "wf4",
     "skill": "Briefing the client: turning a request into the exact deliverable",
     "pitch": "Hi, I can create a modern pink tumbler design with a pink keychain and ribbon, sized for your online listings and print. You'll get a high-resolution print-ready file plus the editable source so you can make changes later. Would you like a quick preview before I finish?",
-    "ai": true
-   },
-   {
-    "id": "40882573",
-    "title": "Cafe Lightbox Dessert Advertisement",
-    "brief": "I need a professionally designed advertisement for a cafe lightbox display, focused on promoting a specific food or dessert item. The design should be visually appealing from a distance and suitable for illuminated lightbox printing. Please create a polished, high-quality layout that highlights the featured item clearly while fitting a cafe environment. I will provide the product details, images, branding, and any required text. The final deliverable should include a print-ready, high-resolution design file suitable for the lightbox dimensions, along with the editable source file.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 82,
-    "posted": "2026-12-25T00:08:10.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/print-design/Cafe-Lightbox-Dessert-Advertisement",
-    "beginner": true,
-    "summary": "Client wants a print-ready, high-res lightbox ad for a cafe promoting one dessert, legible from a distance.",
-    "practice": {
-     "q": "What matters most on a lightbox ad seen from across the street?",
-     "options": [
-      "A long list of every menu item",
-      "One featured dessert, large and clear",
-      "Small text with the cafe's full history"
-     ],
-     "right": 1,
-     "why": "Lightbox ads get a few seconds of attention from a distance. One big, clear featured item with minimal text works; crowded menus and tiny text get ignored.",
-     "need": "I'll design a bold, readable lightbox ad that makes your featured dessert the star.",
-     "keys": [
-      "lightbox",
-      "dessert",
-      "distance"
-     ]
-    },
-    "lesson": "wf5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I can design a lightbox ad that makes your featured dessert the clear focal point, readable from across the street. You'll get a print-ready high-res file sized to your box plus the editable source. Would you like to send the dessert photo and brand colours?",
     "ai": true
    }
   ],
@@ -726,7 +693,7 @@
     "min": 8,
     "max": 32,
     "cur": "USD",
-    "bids": 141,
+    "bids": 143,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -756,13 +723,81 @@
   ],
   "ig": [
    {
+    "id": "40891955",
+    "title": "Create and Post Social Reels",
+    "brief": "I need ongoing support with both creating short-form videos and posting them to my social media accounts. The focus will be on Instagram and Facebook, with content centered on engaging short videos such as Reels. You will edit the videos into platform-ready Reels and handle posting them to both pages. Content should be optimized for each platform, with clean edits, suitable captions, and consistent presentation.",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 47,
+    "posted": "2027-01-01T06:13:13.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-management/Create-Post-Social-Reels",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants ongoing editing of short-form videos into Reels and posting them to their Instagram and Facebook pages.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need short-form videos edited into Reels and posted to Instagram and Facebook. I'll deliver clean, platform-optimized edits with captions that fit each page and keep your posting schedule consistent. Would you like to see a sample edit first?",
+    "practice": {
+     "q": "What does the client REALLY need from this job, beyond just making videos?",
+     "options": [
+      "Fancy cinematic filming and effects",
+      "Consistent, platform-ready Reels that are posted reliably",
+      "Writing a full marketing strategy for them"
+     ],
+     "right": 1,
+     "why": "Clean edits and regular posting matter more than flashy effects. The brief asks for platform-optimized Reels, suitable captions, and consistent presentation across both pages. Filming and strategy are outside this job.",
+     "need": "I'll edit your videos into clean, platform-ready Reels and post them consistently to Instagram and Facebook.",
+     "keys": [
+      "reels",
+      "instagram",
+      "facebook"
+     ]
+    }
+   },
+   {
+    "id": "40891878",
+    "title": "Veterinary Social Media Content",
+    "brief": "I need engaging veterinary social media posts and captions designed to encourage potential clients to book appointments or services. The content will be created for Facebook and LinkedIn, with messaging that is clear, professional, approachable, and suitable for a veterinary audience. Please provide polished, platform-appropriate copy that promotes our services while building confidence in our veterinary care.",
+    "min": 173,
+    "max": 519,
+    "cur": "USD",
+    "bids": 87,
+    "posted": "2027-01-01T04:26:23.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/copywriting/Veterinary-Social-Media-Content",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants engaging Facebook and LinkedIn posts and captions for a vet clinic that drive appointment bookings, in a professional, approachable tone.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help your clinic attract more bookings. I'll write clear, approachable Facebook and LinkedIn posts and captions, each ending with a simple call to book an appointment. Would you like a sample post for one of your services first?",
+    "practice": {
+     "q": "What does the client REALLY need from these posts?",
+     "options": [
+      "Pretty photos to fill the feed",
+      "Posts that make booking an appointment the obvious next step",
+      "Long articles explaining veterinary science"
+     ],
+     "right": 1,
+     "why": "The brief is about conversion, not decoration. Every post should lead the reader toward one clear action: booking. Beauty matters less than a clear call to action.",
+     "need": "I'll write Facebook and LinkedIn posts for your clinic with captions that build trust and end in a clear booking call to action.",
+     "keys": [
+      "booking",
+      "appointments",
+      "professional"
+     ]
+    }
+   },
+   {
     "id": "40891295",
     "title": "Clean Social Media Photo Post",
     "brief": "I need a clean, professional photo post designed for use on Instagram or Facebook. Please create a polished, visually appealing final image that is properly sized and ready to publish on social media.",
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 73,
+    "bids": 74,
     "posted": "2026-12-31T12:38:41.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Clean-Social-Media-Photo-Post",
@@ -796,7 +831,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 86,
+    "bids": 88,
     "posted": "2026-12-31T06:51:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Social-Media-Post-40890942",
@@ -830,7 +865,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 67,
+    "bids": 72,
     "posted": "2026-12-31T06:29:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Feed-Content-Creation",
@@ -864,7 +899,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 30,
+    "bids": 33,
     "posted": "2026-12-31T03:17:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/customer-service/Admin-Chat-WhatsApp-dan-Instagram-40890704",
@@ -898,7 +933,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 122,
+    "bids": 124,
     "posted": "2026-12-30T18:07:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social",
@@ -932,7 +967,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 80,
+    "bids": 81,
     "posted": "2026-12-30T05:23:12.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-writing/Instagram-Reels-Scripts-for-Beauty",
@@ -1068,7 +1103,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 421,
+    "bids": 424,
     "posted": "2026-12-29T14:27:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
@@ -1297,74 +1332,6 @@
     "lesson": "ig5",
     "skill": "Matching the format to how people scroll Instagram",
     "pitch": "Hi, I saw you need a fast-paced travel Reel full of beautiful scenery. I'll edit a trendy, quick-cut video with bold visuals and punchy pacing, built to hold attention in the first seconds. Would you like me to send a short style sample first?",
-    "ai": true
-   },
-   {
-    "id": "40884046",
-    "title": "Social Media Content Management",
-    "brief": "I need ongoing social media management for Instagram and Facebook, including creating and scheduling regular content. The content should be a mix of images, videos, and stories that keeps both accounts active, consistent, and engaging. Please handle post creation, captions, basic content planning, scheduling, and day-to-day account management.",
-    "min": 6,
-    "max": 16,
-    "cur": "USD",
-    "bids": 40,
-    "posted": "2026-12-26T08:32:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Management-40884046",
-    "beginner": true,
-    "summary": "Client wants ongoing Instagram and Facebook management: regular images, videos, and stories with captions, planning, and scheduling.",
-    "practice": {
-     "q": "What does the client REALLY need from this ongoing work?",
-     "options": [
-      "One viral post to go big once",
-      "Steady, consistent posting that keeps both accounts active",
-      "A full paid ad campaign with budget"
-     ],
-     "right": 1,
-     "why": "Ongoing management means consistency. Keeping both accounts active and engaging on a regular schedule matters more than a single big post, and ads or strategy are outside this brief.",
-     "need": "I'll keep your Instagram and Facebook active with scheduled posts, stories, and captions.",
-     "keys": [
-      "instagram",
-      "facebook",
-      "scheduling"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Planning consistent posts that keep accounts active",
-    "pitch": "I can keep your Instagram and Facebook active with a regular mix of images, short videos, stories, and captions, all planned and scheduled ahead. I'll send a simple monthly content calendar for your approval first. Would a posting schedule of three to four times a week work for you?",
-    "ai": true
-   },
-   {
-    "id": "40883791",
-    "title": "Facebook Monetization Support",
-    "brief": "I am originally from India and currently living in New Zealand. I am looking for an experienced and professional freelancer who specializes in Facebook (Meta) advertising, Facebook content monetization, AI-generated content production and audience growth. Please read the attached document carefully before submitting your proposal.",
-    "min": 133,
-    "max": 399,
-    "cur": "USD",
-    "bids": 90,
-    "posted": "2026-12-26T04:33:35.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/ai-content-creation/Facebook-Monetization-Support",
-    "beginner": false,
-    "summary": "Client needs a freelancer for Facebook ads, content monetization, AI-generated content, and audience growth, with a document to read first.",
-    "practice": {
-     "q": "Which part of the brief matters most before you bid: the ads, the monetization, or reading the attached document?",
-     "options": [
-      "Running Facebook ads only",
-      "Reading the attached document first",
-      "Writing AI content for free"
-     ],
-     "right": 1,
-     "why": "The brief says to read the attached document carefully before submitting. Clients often bury key requirements there, so skipping it gets you rejected even with good skills.",
-     "need": "I'll read your attached document first, then outline how I'd grow your Facebook audience and monetization.",
-     "keys": [
-      "facebook",
-      "monetization",
-      "audience"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Reading the whole brief before bidding",
-    "pitch": "Hi, I'd love to help with your Facebook monetization and audience growth. I've read your brief and will follow the attached document closely, starting with how your current content is performing. Would it be helpful if I sent a short plan for your first two weeks?",
     "ai": true
    }
   ]
