@@ -34,12 +34,12 @@
    {
     "svc": "wf",
     "q": "event flyer",
-    "got": 46
+    "got": 44
    },
    {
     "svc": "wf",
     "q": "canva flyer",
-    "got": 19
+    "got": 18
    },
    {
     "svc": "wf",
@@ -84,7 +84,7 @@
    {
     "svc": "cv",
     "q": "resume",
-    "got": 12
+    "got": 13
    },
    {
     "svc": "cv",
@@ -119,7 +119,7 @@
    {
     "svc": "ig",
     "skills": 4,
-    "got": 0
+    "got": 5
    },
    {
     "svc": "ig",
@@ -172,13 +172,12 @@
    ]
   },
   "reasons": {
-   "kept": 50,
-   "excluded": 124,
-   "off-topic": 760,
-   "too big": 24,
+   "excluded": 110,
+   "off-topic": 783,
+   "kept": 57,
+   "too big": 27,
    "not english": 4,
-   "scam": 1,
-   "old": 2
+   "scam": 1
   },
   "ownerKeys": null,
   "ownerLocation": null,
@@ -220,13 +219,13 @@
   ],
   "claude": {
    "keyPresent": true,
-   "ok": 16,
+   "ok": 20,
    "fail": 0,
    "lastError": null,
    "dropped": 14
   }
  },
- "updated": "2027-01-01T06:50:31.299Z",
+ "updated": "2027-01-01T19:49:54.734Z",
  "source": "freelancer.com",
  "fx": {
   "USD": 1,
@@ -236,12 +235,80 @@
   "UGX": 3700
  },
  "counts": {
-  "wf": 12,
+  "wf": 14,
   "cv": 2,
   "ig": 18
  },
  "services": {
   "wf": [
+   {
+    "id": "40892054",
+    "title": "Modern Academy Brochure Design -- 2",
+    "brief": "I need a modern and energetic brochure to get new student enrollments for our academy. The brochure should be visually appealing and include: - Course names, schedules, and entry requirements - Eye-catching photos of the academy and activities Ideal skills and experience: - Graphic design proficiency - Experience with brochure layouts - Ability to create modern, energetic designs Please provide samples of previous work.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 37,
+    "posted": "2027-01-01T08:25:10.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/creative-design/Modern-Academy-Brochure-Design-40892054",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a modern, energetic brochure for academy enrollments, with course names, schedules, entry requirements, and eye-catching photos.",
+    "lesson": "wf4",
+    "skill": "Briefing the client and finding the real goal",
+    "pitch": "Hi, I'm Amina and I'd love to design your academy brochure. Since your goal is new enrollments, I'll make the courses, schedules and entry requirements stand out clearly, with bold photos of your activities. Would you like a WhatsApp-ready version as well as print?",
+    "practice": {
+     "q": "Which piece of information should the brochure make easiest to find so students actually enroll?",
+     "options": [
+      "The academy's founding history",
+      "Courses, schedules, and entry requirements",
+      "The names of the staff members"
+     ],
+     "right": 1,
+     "why": "The client's goal is enrollments, so the brochure must make courses, schedules, and entry requirements clear at a glance. Photos support that, but the decision-making info comes first.",
+     "need": "I'll design a bold, easy-to-scan brochure that puts your courses, schedules and entry requirements front and centre.",
+     "keys": [
+      "enrollments",
+      "courses",
+      "schedules"
+     ]
+    }
+   },
+   {
+    "id": "40892053",
+    "title": "Modern Academy Brochure Design",
+    "brief": "I need a modern and energetic brochure to get new student enrollments for our academy. The brochure should be visually appealing and include: - Course names, schedules, and entry requirements - Eye-catching photos of the academy and activities Ideal skills and experience: - Graphic design proficiency - Experience with brochure layouts - Ability to create modern, energetic designs Please provide samples of previous work.",
+    "min": 6,
+    "max": 16,
+    "cur": "USD",
+    "bids": 37,
+    "posted": "2027-01-01T08:25:07.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/creative-design/Modern-Academy-Brochure-Design",
+    "beginner": true,
+    "ai": true,
+    "summary": "Client wants a modern, energetic academy brochure with course names, schedules, entry requirements, and eye-catching photos to attract new students.",
+    "lesson": "wf4",
+    "skill": "Briefing the client: finding the real goal behind the request",
+    "pitch": "Hi, I read your brief and I understand the goal is getting new students to enroll. I'll create a modern, energetic brochure with clear course names, schedules and entry requirements, plus eye-catching academy photos placed for impact.",
+    "practice": {
+     "q": "Which part of the brochure matters most to the client's goal of getting new enrollments?",
+     "options": [
+      "The company logo and colour palette",
+      "Course names, schedules, and entry requirements",
+      "A long history of the academy's founders"
+     ],
+     "right": 1,
+     "why": "The brief is about enrollments, so the info a prospective student needs to act (courses, schedule, how to join) must be easy to find. Design serves that goal.",
+     "need": "I'll design a bold, easy-to-scan brochure that puts courses, schedules and entry requirements front and centre.",
+     "keys": [
+      "enrollments",
+      "courses",
+      "schedules"
+     ]
+    }
+   },
    {
     "id": "40891534",
     "title": "Party Poster and Photo Template - 31/12/2026 12:34 EST",
@@ -249,7 +316,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 60,
+    "bids": 77,
     "posted": "2026-12-31T17:48:18.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-illustrator/Party-Poster-Photo-Template-EST",
@@ -283,7 +350,7 @@
     "min": 200,
     "max": 500,
     "cur": "USD",
-    "bids": 213,
+    "bids": 240,
     "posted": "2026-12-31T14:01:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/adobe-creative-suite/Rustic-Restaurant-Menu-Design-EST",
@@ -317,7 +384,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 126,
+    "bids": 136,
     "posted": "2026-12-31T13:39:36.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/poster-design/Modern-New-Year-Poster-Edit",
@@ -351,7 +418,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 83,
+    "bids": 89,
     "posted": "2026-12-31T08:12:54.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/print-design/Modern-Minimalist-Cafe-Menu-Design",
@@ -385,7 +452,7 @@
     "min": 6,
     "max": 16,
     "cur": "USD",
-    "bids": 75,
+    "bids": 82,
     "posted": "2026-12-30T17:02:09.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Social-Media-Poster-Design",
@@ -419,7 +486,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 62,
+    "bids": 64,
     "posted": "2026-12-30T16:35:22.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/creative-design/Kintsugi-Inspired-Healing-Poster",
@@ -453,7 +520,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 70,
+    "bids": 73,
     "posted": "2026-12-30T05:19:03.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/indesign/Design-International-Teaching-Portfolio",
@@ -487,7 +554,7 @@
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 60,
+    "bids": 63,
     "posted": "2026-12-29T17:23:21.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/packaging-design/Traditional-Blended-Masala-Pouch-Designs",
@@ -521,7 +588,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 135,
+    "bids": 139,
     "posted": "2026-12-28T16:25:26.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/canva/Canva-Company-Brochure-Design",
@@ -555,7 +622,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 132,
+    "bids": 137,
     "posted": "2026-12-27T10:32:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/photo-editing/Promotional-Poster-Design",
@@ -589,7 +656,7 @@
     "min": 100,
     "max": 250,
     "cur": "USD",
-    "bids": 185,
+    "bids": 188,
     "posted": "2026-12-26T17:15:52.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Luxury-Nightclub-Social-Media-Designer",
@@ -693,7 +760,7 @@
     "min": 8,
     "max": 32,
     "cur": "USD",
-    "bids": 143,
+    "bids": 145,
     "posted": "2026-12-25T20:20:14.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/academic-writing/Student-Resume-for-Business-Internship",
@@ -723,22 +790,154 @@
   ],
   "ig": [
    {
+    "id": "40892581",
+    "title": "Social Media Marketing Content",
+    "brief": "I need engaging social media or marketing content created to support my brand and communication goals. The work should be tailored to the intended audience, use clear and persuasive messaging, and be suitable for use across relevant social platforms or marketing channels. Please share examples of similar content you have created, along with your approach to developing on-brand, effective copy and visuals where needed.",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 39,
+    "posted": "2027-01-01T18:38:19.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/content-writing/Social-Media-Marketing-Content-40892581",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants engaging, on-brand social media copy and visuals that speak to their audience with clear, persuasive messaging across platforms.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need engaging, on-brand social copy that persuades your audience. I'll write a set of Instagram posts with clear messages and a strong call to action for your brand. Would it help if I sent you three sample posts first?",
+    "practice": {
+     "q": "What does the client REALLY need from this job?",
+     "options": [
+      "Pretty photos with no clear message",
+      "Persuasive copy tailored to the audience and brand",
+      "A full marketing strategy and ad budget plan"
+     ],
+     "right": 1,
+     "why": "The brief asks for copy that is tailored, clear, and persuasive for a specific audience. Pretty visuals alone miss the point, and strategy is out of scope for a beginner.",
+     "need": "I'll write clear, on-brand Instagram posts that speak to your audience and drive action.",
+     "keys": [
+      "engaging",
+      "on-brand",
+      "persuasive"
+     ]
+    }
+   },
+   {
+    "id": "40892284",
+    "title": "Facebook Post for Local Taxi Bookings",
+    "brief": "I need a compelling Facebook post for my local rides and taxi service, designed to generate more booking enquiries. The post should clearly encourage people to book a ride using my phone call or WhatsApp number. Please create engaging, easy-to-read copy with a strong call to action that suits a professional transport business.",
+    "min": 134,
+    "max": 401,
+    "cur": "USD",
+    "bids": 59,
+    "posted": "2027-01-01T13:23:38.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/advertising/Facebook-Post-for-Local-Taxi",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants a Facebook post for their local taxi service that drives booking enquiries via phone or WhatsApp.",
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I can write a Facebook post for your local taxi service that makes the call-or-WhatsApp booking step impossible to miss. It will be short, easy to read, and end with a strong call to action that gets people messaging you. Would you like to see a sample draft for your service?",
+    "practice": {
+     "q": "What must this post make the reader do right away?",
+     "options": [
+      "Admire the photos and the brand look",
+      "Call or WhatsApp to book a ride",
+      "Follow the page for future updates"
+     ],
+     "right": 1,
+     "why": "The client measures success by booking enquiries, so the post should be built around one clear action: calling or WhatsApping to book. Beauty and follows matter less here. Make the number easy to spot and the next step obvious.",
+     "need": "I'll write a clear Facebook post that turns readers into booking calls and WhatsApp messages.",
+     "keys": [
+      "taxi",
+      "booking",
+      "whatsapp"
+     ]
+    }
+   },
+   {
+    "id": "40892277",
+    "title": "Social Media Outreach & Network Growth -- 2",
+    "brief": "somone to out reach for 4 four brands and do engagement on socials. and buld network! as well as this ad hoc duties uploading videos to tik shopand creting some videos paid weekly 50 usd",
+    "min": 30,
+    "max": 250,
+    "cur": "USD",
+    "bids": 62,
+    "posted": "2027-01-01T13:11:35.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/twitter/Social-Media-Outreach-Network-Growth",
+    "beginner": false,
+    "ai": true,
+    "summary": "Reach out to 4 brands and engage on socials to grow their network; also upload videos to TikTok Shop and create paid videos weekly at $50.",
+    "lesson": "ig3",
+    "skill": "Matching the offer to what you can actually deliver",
+    "pitch": "Hi, I can reach out to your four brands and run daily engagement to grow your network on Instagram. I'll focus on meaningful comments, DMs to potential partners, and keeping your posts active. Would you like me to start with a short trial on two brands first?",
+    "practice": {
+     "q": "Which part of this brief is the core work a beginner can realistically deliver, and what should they avoid promising?",
+     "options": [
+      "Outreach and engagement on socials, not filming videos",
+      "Filming and editing all the videos themselves",
+      "Hiring staff for the four brands"
+     ],
+     "right": 0,
+     "why": "Outreach, engagement and network building are the core of this role. Filming and editing videos is outside the Instagram-posts skill set, so be clear about what you'll handle and what you won't.",
+     "need": "I'll grow your brands' networks through outreach and daily engagement on socials.",
+     "keys": [
+      "outreach",
+      "engagement",
+      "network"
+     ]
+    }
+   },
+   {
+    "id": "40891982",
+    "title": "Daily Social Media Design Support",
+    "brief": "I need ongoing part-time graphic design support for daily social media content on Instagram and Facebook. You will create 10 branded image posts and 1 reel each day, consistently using my logo, brand colors, and fonts. The designs should be visually engaging, polished, and ready to publish across both platforms. Please ensure every post and reel follows a consistent brand style while keeping the content fresh and varied. I have a budget of 10,000 INR Monthly",
+    "min": 16,
+    "max": 134,
+    "cur": "USD",
+    "bids": 70,
+    "posted": "2027-01-01T06:52:39.000Z",
+    "country": "",
+    "url": "https://www.freelancer.com/projects/social-media-marketing/Daily-Social-Media-Design-Support",
+    "beginner": false,
+    "ai": true,
+    "summary": "Client wants 10 branded Instagram/Facebook image posts and 1 reel daily, consistent with their logo, colors and fonts, for 10,000 INR/month.",
+    "lesson": "ig4",
+    "skill": "Keeping every post consistently on-brand",
+    "pitch": "I'd love to help with your daily Instagram and Facebook designs. I'll deliver 10 branded image posts and a reel each day, all using your logo, colors and fonts so your feed stays consistent. Could you share your brand files and a sample post you already like?",
+    "practice": {
+     "q": "Which part of this brief is the real deliverable a beginner must nail to keep the client happy?",
+     "options": [
+      "Making each post look unique every day",
+      "Keeping every post on-brand with logo, colors, fonts",
+      "Filming and editing the reel myself"
+     ],
+     "right": 1,
+     "why": "Volume and variety matter, but the client's core ask is consistency: same logo, colors and fonts everywhere. Nail that first, then add freshness. Filming is not part of this job.",
+     "need": "I'll keep your logo, colors and fonts consistent across every daily post and reel you need.",
+     "keys": [
+      "logo",
+      "brand",
+      "consistent"
+     ]
+    }
+   },
+   {
     "id": "40891955",
     "title": "Create and Post Social Reels",
     "brief": "I need ongoing support with both creating short-form videos and posting them to my social media accounts. The focus will be on Instagram and Facebook, with content centered on engaging short videos such as Reels. You will edit the videos into platform-ready Reels and handle posting them to both pages. Content should be optimized for each platform, with clean edits, suitable captions, and consistent presentation.",
     "min": 16,
     "max": 134,
     "cur": "USD",
-    "bids": 47,
+    "bids": 68,
     "posted": "2027-01-01T06:13:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-management/Create-Post-Social-Reels",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants ongoing editing of short-form videos into Reels and posting them to their Instagram and Facebook pages.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I saw you need short-form videos edited into Reels and posted to Instagram and Facebook. I'll deliver clean, platform-optimized edits with captions that fit each page and keep your posting schedule consistent. Would you like to see a sample edit first?",
     "practice": {
      "q": "What does the client REALLY need from this job, beyond just making videos?",
      "options": [
@@ -754,7 +953,11 @@
       "instagram",
       "facebook"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I saw you need short-form videos edited into Reels and posted to Instagram and Facebook. I'll deliver clean, platform-optimized edits with captions that fit each page and keep your posting schedule consistent. Would you like to see a sample edit first?",
+    "ai": true
    },
    {
     "id": "40891878",
@@ -763,16 +966,12 @@
     "min": 173,
     "max": 519,
     "cur": "USD",
-    "bids": 87,
+    "bids": 135,
     "posted": "2027-01-01T04:26:23.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/copywriting/Veterinary-Social-Media-Content",
     "beginner": false,
-    "ai": true,
     "summary": "Client wants engaging Facebook and LinkedIn posts and captions for a vet clinic that drive appointment bookings, in a professional, approachable tone.",
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help your clinic attract more bookings. I'll write clear, approachable Facebook and LinkedIn posts and captions, each ending with a simple call to book an appointment. Would you like a sample post for one of your services first?",
     "practice": {
      "q": "What does the client REALLY need from these posts?",
      "options": [
@@ -788,7 +987,11 @@
       "appointments",
       "professional"
      ]
-    }
+    },
+    "lesson": "ig5",
+    "skill": "Making the offer impossible to miss",
+    "pitch": "Hi, I'd love to help your clinic attract more bookings. I'll write clear, approachable Facebook and LinkedIn posts and captions, each ending with a simple call to book an appointment. Would you like a sample post for one of your services first?",
+    "ai": true
    },
    {
     "id": "40891295",
@@ -797,7 +1000,7 @@
     "min": 134,
     "max": 401,
     "cur": "USD",
-    "bids": 74,
+    "bids": 85,
     "posted": "2026-12-31T12:38:41.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-creation/Clean-Social-Media-Photo-Post",
@@ -831,7 +1034,7 @@
     "min": 6,
     "max": 11,
     "cur": "USD",
-    "bids": 88,
+    "bids": 98,
     "posted": "2026-12-31T06:51:13.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Eye-Catching-Social-Media-Post-40890942",
@@ -865,7 +1068,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 72,
+    "bids": 82,
     "posted": "2026-12-31T06:29:39.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/social-media-marketing/Instagram-Feed-Content-Creation",
@@ -899,7 +1102,7 @@
     "min": 10,
     "max": 30,
     "cur": "USD",
-    "bids": 33,
+    "bids": 34,
     "posted": "2026-12-31T03:17:44.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/customer-service/Admin-Chat-WhatsApp-dan-Instagram-40890704",
@@ -933,7 +1136,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 124,
+    "bids": 128,
     "posted": "2026-12-30T18:07:34.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/content-marketing/Drive-Massage-therapist-Bookings-Social",
@@ -1001,7 +1204,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 159,
+    "bids": 160,
     "posted": "2026-12-30T03:35:00.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/google-ads/Generate-Local-Business-Enquiries",
@@ -1103,7 +1306,7 @@
     "min": 30,
     "max": 250,
     "cur": "USD",
-    "bids": 424,
+    "bids": 430,
     "posted": "2026-12-29T14:27:50.000Z",
     "country": "",
     "url": "https://www.freelancer.com/projects/graphic-design/Instagram-Post-Designs-for-Beauty",
@@ -1196,142 +1399,6 @@
     "lesson": "ig2",
     "skill": "Replying to comments in a consistent brand voice",
     "pitch": "I'd love to help you keep your Instagram and Facebook comments warm and responsive. I'll reply promptly in your brand voice, keep conversations positive, and flag anything that needs your attention. Would you like me to start with a sample of replies for your review?",
-    "ai": true
-   },
-   {
-    "id": "40885839",
-    "title": "Promosi Layanan di Media Sosial",
-    "brief": "Saya ingin mencoba pendekatan baru untuk mempromosikan layanan saya dan mendapatkan lebih banyak pelanggan baru melalui media sosial seperti Instagram, Facebook, atau TikTok. Saya membutuhkan bantuan untuk membuat strategi promosi yang sederhana namun efektif, termasuk ide konten dan materi visual yang sesuai dengan layanan saya. Hasilnya diharapkan dapat membantu layanan saya lebih menarik, mudah dikenal, dan mendorong calon pelanggan untuk menghubungi saya.",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 15,
-    "posted": "2026-12-27T17:46:01.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/social-media-marketing/Promosi-Layanan-Media-Sosial",
-    "beginner": false,
-    "summary": "Client wants simple, effective Instagram/Facebook/TikTok promo ideas and visuals to attract new customers for their service.",
-    "practice": {
-     "q": "What does the client REALLY need most from this job?",
-     "options": [
-      "Just pretty photos to look nice",
-      "A simple promo plan that makes customers contact them",
-      "Running their ads and paying their bills"
-     ],
-     "right": 1,
-     "why": "Pretty posts alone won't bring customers. Focus on a simple plan: clear content ideas and visuals that make the service easy to understand and gives people a reason to message the client.",
-     "need": "I'll build a simple social media plan with post ideas and visuals that make your service easy to spot and ask about.",
-     "keys": [
-      "new",
-      "customers",
-      "visuals"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I read that you want social media promos that bring in new customers. I can create a simple plan with post ideas and matching visuals that show clearly what you offer and why people should message you. Would you like me to send a sample post for your service first?",
-    "ai": true
-   },
-   {
-    "id": "40885413",
-    "title": "Dual Business Social Media Campaign",
-    "brief": "I need engaging social media posts and ads for both a logistics company and a concierge business. The goal is to get more customer inquiries for both businesses. Requirements: - Separate designs for each business - Designs should be tailored to get more customer inquiries Ideal Skills and Experience: - Proven graphic design experience - Strong portfolio in social media ads/posts - Ability to create engaging, inquiry-driven content - Experience with logistics and concierge industries is a plus",
-    "min": 30,
-    "max": 250,
-    "cur": "USD",
-    "bids": 143,
-    "posted": "2026-12-27T11:24:39.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/content-creation/Dual-Business-Social-Media-Campaign",
-    "beginner": false,
-    "summary": "Client wants separate Instagram posts and ads for a logistics firm and a concierge business, designed to drive customer inquiries.",
-    "practice": {
-     "q": "What does the client REALLY need from these designs?",
-     "options": [
-      "Pretty designs that look premium",
-      "Posts that make people send an inquiry",
-      "Daily posting across many platforms"
-     ],
-     "right": 1,
-     "why": "Beautiful visuals alone don't pay the bills. Each design needs one clear action, like a message or call, so people know exactly what to do next.",
-     "need": "I'll create two separate Instagram post and ad sets that drive inquiries for your logistics and concierge brands.",
-     "keys": [
-      "inquiries",
-      "logistics",
-      "concierge"
-     ]
-    },
-    "lesson": "ig2",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help with your logistics and concierge campaigns. I'll design a separate set of posts and ads for each business, with one clear call to action per design that drives inquiries. Would you like to see a few samples of similar work first?",
-    "ai": true
-   },
-   {
-    "id": "40885349",
-    "title": "Social Media Design and Video Content",
-    "brief": "I need engaging social media graphics and videos to promote my business or product on Instagram and Facebook. The content should be visually polished, aligned with my brand, and formatted appropriately for both platforms. Deliverables should include ready-to-post graphics and video content that can help increase visibility and engagement.",
-    "min": 16,
-    "max": 134,
-    "cur": "USD",
-    "bids": 66,
-    "posted": "2026-12-27T10:03:40.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Design-Video-Content",
-    "beginner": false,
-    "summary": "Client wants polished, on-brand Instagram and Facebook graphics and videos to boost visibility and engagement for their business.",
-    "practice": {
-     "q": "What does the client REALLY need from this brief?",
-     "options": [
-      "Pretty graphics that match their brand",
-      "Ready-to-post content sized for each platform",
-      "A full marketing strategy and ad budget"
-     ],
-     "right": 1,
-     "why": "They asked for ready-to-post graphics and videos formatted for both platforms. Brand polish matters, but the deliverable is files they can publish right away. Strategy and ads are outside this job.",
-     "need": "I'll deliver ready-to-post graphics and short videos sized for both Instagram and Facebook, matched to your brand.",
-     "keys": [
-      "ready-to-post",
-      "brand",
-      "both platforms"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Making the offer impossible to miss",
-    "pitch": "Hi, I'd love to help promote your business. I'll create ready-to-post graphics and short videos in your brand colours, sized correctly for both Instagram and Facebook. Would it help if I sent you two sample post ideas first?",
-    "ai": true
-   },
-   {
-    "id": "40884657",
-    "title": "Fast-Paced Instagram Travel Reel",
-    "brief": "I need a fast-paced, trendy travel reel for Instagram Reels that showcases beautiful places and scenery. The final video should be visually engaging, paced for social media viewing, and ready to post on Instagram.",
-    "min": 16,
-    "max": 134,
-    "cur": "USD",
-    "bids": 19,
-    "posted": "2026-12-26T18:44:09.000Z",
-    "country": "",
-    "url": "https://www.freelancer.com/projects/video-editing/Fast-Paced-Instagram-Travel-Reel",
-    "beginner": false,
-    "summary": "Client wants a fast-paced, trendy travel Reel showing beautiful places and scenery, ready to post on Instagram.",
-    "practice": {
-     "q": "What does the client REALLY need from this Reel?",
-     "options": [
-      "A long, detailed documentary about each place",
-      "Eye-catching, quick-cut scenery that fits social media viewing",
-      "A written travel guide to post as captions"
-     ],
-     "right": 1,
-     "why": "The brief asks for speed, trendiness, and visual appeal for Reels. Long documentary footage or text-heavy content misses the point. Think scroll-stopping and quick.",
-     "need": "I'll cut a fast, trendy travel Reel with bold scenery shots, rhythm and text that fit Instagram viewing.",
-     "keys": [
-      "fast-paced",
-      "trendy",
-      "scenery"
-     ]
-    },
-    "lesson": "ig5",
-    "skill": "Matching the format to how people scroll Instagram",
-    "pitch": "Hi, I saw you need a fast-paced travel Reel full of beautiful scenery. I'll edit a trendy, quick-cut video with bold visuals and punchy pacing, built to hold attention in the first seconds. Would you like me to send a short style sample first?",
     "ai": true
    }
   ]
